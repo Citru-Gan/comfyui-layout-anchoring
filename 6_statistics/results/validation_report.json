@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "summary": {
+    "experiment_a_comparisons": 12,
+    "experiment_a_unique_images": 800,
+    "experiment_a_pair_decisions": 600,
+    "experiment_c1_comparisons": 2,
+    "experiment_c1_images": 100,
+    "method_images": 1400,
+    "method_pairs": 700,
+    "method_comparisons": 32,
+    "method_estimable": 30,
+    "method_not_estimable": 2,
+    "method_pair_decisions": 1600,
+    "family_sizes": [
+      4,
+      8,
+      2,
+      32
+    ],
+    "full50_image_states": 1400,
+    "full50_paired_states": 700,
+    "full50_side_summaries": 28,
+    "full50_transition_tables": 14
+  },
+  "input_sha256": {
+    "data/experiment_a_pairs.json": "1b36fa89a190f2daf319b71f9d510dcb8adbd984a10cfb35b2996409a504ce4f",
+    "data/experiment_c1_outcomes.json": "b31b1e5cd948b8abe65c99ba6b55234fbf6a484b1fddf175faf828c139633a78",
+    "data/evaluation_master.csv": "229a20ccf17337668a4b2757dc47edc7b617c816c264ab400cdb0e3b8dce5797",
+    "data/method_pairs.csv": "0ebc804fcf9d137aae74b6e99f8b5369a1c862b3cb9445ce41462ee881b20509",
+    "data/analysis_plan.json": "5b3b7e5f5ce622fc56c936382d135952688c37f7e67aa9bdaded6a7a1b4b8b34"
+  },
+  "reference_sha256": {
+    "expected/experiment_a_statistics.json": "ada9969a99540b5e1f062de19ba078864b71f2dac36da380df426e880151d264",
+    "expected/experiment_c1_statistics.json": "bbd61c6b9ab6b515fbd602eb94700a6a75be60c7e94afc0fe9aa06d056b44f09",
+    "expected/method_comparisons_32.json": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e",
+    "expected/full50_image_states_1400.json": "2ec9bc693aa4064debd874ea8ce872244c6a7c66cf816a1f321b452c678b79d0",
+    "expected/full50_paired_states_700.json": "3f955629eafb1fa905fab3e12884a3acbeaa38c34ccb27b2b6f6b113574d8aee",
+    "expected/full50_side_summary_28.json": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78",
+    "expected/full50_transition_tables_14.json": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586"
+  },
+  "script_sha256": "1b2f4bd9b185eadd06340dc0fc77f4390a67ad8391a100f34b69d68ae5008c14",
+  "scalar_checks": 127095,
+  "difference_count": 0,
+  "absolute_tolerances": {
+    "percentage_points": 1e-10,
+    "probabilities": 1e-12,
+    "other_floats": 1e-12
+  },
+  "relative_tolerance": 0.0,
+  "max_absolute_error": {
+    "percentage_points": 0.0,
+    "probabilities": 0.0,
+    "other_floats": 0.0
+  },
+  "max_error_location": {
+    "percentage_points": null,
+    "probabilities": null,
+    "other_floats": null
+  },
+  "sections": {
+    "A_input": {
+      "checks": 3299,
+      "differences": 0
+    },
+    "A_image_reuse": {
+      "checks": 5200,
+      "differences": 0
+    },
+    "A_group_reuse": {
+      "checks": 5200,
+      "differences": 0
+    },
+    "A_seed_sets": {
+      "checks": 1515,
+      "differences": 0
+    },
+    "C1_input": {
+      "checks": 200,
+      "differences": 0
+    },
+    "method_master": {
+      "checks": 2800,
+      "differences": 0
+    },
+    "method_pairs": {
+      "checks": 59500,
+      "differences": 0
+    },
+    "experiment_a_statistics": {
+      "checks": 1841,
+      "differences": 0
+    },
+    "experiment_c1_statistics": {
+      "checks": 117,
+      "differences": 0
+    },
+    "method_comparisons_32": {
+      "checks": 2145,
+      "differences": 0
+    },
+    "full50_image_states_1400": {
+      "checks": 32201,
+      "differences": 0
+    },
+    "full50_paired_states_700": {
+      "checks": 11901,
+      "differences": 0
+    },
+    "full50_side_summary_28": {
+      "checks": 645,
+      "differences": 0
+    },
+    "full50_transition_tables_14": {
+      "checks": 519,
+      "differences": 0
+    },
+    "file_integrity": {
+      "checks": 12,
+      "differences": 0
+    }
+  },
+  "differences": [],
+  "output_sha256": {
+    "experiment_a_comparisons_12.csv": "b6c72ba95e76c15d647cce197e2f53711e7cd86df4272ffc5504d93fbd7d51c0",
+    "experiment_a_comparisons_12.json": "8696ce8a692ad129c2fcc5ac068e836e8fb59ec7bc4ced37235ddac1cf5e0470",
+    "experiment_a_condition_summary_16.csv": "450087fa8f562bdc2b4157748119316fea72111efee5132084b19ab740bd1fc1",
+    "experiment_a_condition_summary_16.json": "18b454a54d25f208f46ea2f7ea0d619a8058e7cbeee08a8c21aac7921e7b6667",
+    "experiment_a_pair_eligibility_600.csv": "bc42be5e7136097f30768b37e6ff8064ee26ad0437e57f0899f5f60888d5b6f5",
+    "experiment_a_pair_eligibility_600.json": "032a64f216b4d5bbd4547067a5dd774f5c77e9ecd24f87f45c30f6d9fb80502d",
+    "experiment_a_statistics.json": "2c1c60ceea6a4f8282ebcce36356ad7f1080765175a66760a9b0e0139b911379",
+    "experiment_c1_conditions_2.csv": "5812734e7e9b243267a5bca06c57de16ea3b6621630ce3ce798fe9c64599f384",
+    "experiment_c1_conditions_2.json": "e998c1b2b79ca8ead8e1ccabff41f110258e2ff9c5b0a4e23919d761cd558781",
+    "experiment_c1_image_eligibility_100.csv": "90e7da0270e898c573458b9637e6df5cdde963264cd25a86271c74e43d14fe1e",
+    "experiment_c1_image_eligibility_100.json": "63f6673cbb09f129ce81f0d48fda6341822e83b2de4b7c1d4197873f19fd1bfc",
+    "experiment_c1_statistics.json": "adefef7582a69d9ce02a72e42e972355ee5eac8130b8c415e54bd5db9580974b",
+    "full50_image_states_1400.csv": "ba65e149026d3fb9469ebf244ef69a41ca7ff43a9b04768233d6921cbc5e41ef",
+    "full50_image_states_1400.json": "26e5feb32cdf0e9493b842e848130b167fb9ce3a597b232495030b228dc7179e",
+    "full50_paired_states_700.csv": "4107b6354fe77a12fae91e32d6222be01ef5ea6e3a0229246a29669b2006c840",
+    "full50_paired_states_700.json": "e71ad26ada95418e48a1b98d2057d67266124805bd35c71ced76ea6f2f29ed5b",
+    "full50_side_summary_28.csv": "2012611fe924ec032032c1a91a5e57c636d641f80958ae1fa6cffe8e5bf555f3",
+    "full50_side_summary_28.json": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78",
+    "full50_transition_tables_14.csv": "44d67c3b250e0952ef7bfb4324d46e9994be410fc8b279da721a34d80f50c65c",
+    "full50_transition_tables_14.json": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586",
+    "holm_correction_trace_46.csv": "c73833376e6c48351e2da9c2dc6412b92038b2eb247f2eebbc552f3b08130e00",
+    "holm_correction_trace_46.json": "936b73b82957ed45b9f31ff0a35c89a86c443e6c17d48f18362c815298782ceb",
+    "method_comparisons_32.csv": "bc2700a9d0a8280911383702d2b4c28ed551994cd8fcf30d0667675170ef3307",
+    "method_comparisons_32.json": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e",
+    "method_pair_eligibility_1600.csv": "12b2d7a3cd21335c5acc53acf42b09f7b38794262246ad7c8af5b3c89ceaba48",
+    "method_pair_eligibility_1600.json": "dc3f8eb5a191f5368dad16851072f2013f27a20f1b91b5d8c3c2e6beb0986875",
+    "method_pairs_reconstructed_700.csv": "6f210dca4c049912e60d835c657fcd0034752e59a86aaf1d79c4c635ae70d39d",
+    "method_pairs_reconstructed_700.json": "20737c0721584cb49ea0153bd7b2638a95fbb9635161720e9b7c80c70c309c42",
+    "statistical_conventions.json": "8ec13767173d7be130096f6d5d9a1f7469bf31a7710a8e29c24d04e95172e996"
+  }
+}

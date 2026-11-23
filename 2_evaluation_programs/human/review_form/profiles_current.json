@@ -1,0 +1,1118 @@
+{
+  "XY": {
+    "id": "XY",
+    "label": "两人物颜色属性",
+    "target_count": 2,
+    "targets": [
+      {
+        "id": "X",
+        "attributes": [
+          {
+            "key": "Set_X_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_X_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_X_scarf_Correct",
+            "part": "scarf",
+            "color": "棕色",
+            "label": "棕色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "棕色围巾"
+          },
+          {
+            "key": "Set_X_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "Y",
+        "attributes": [
+          {
+            "key": "Set_Y_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_Y_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_Y_scarf_Correct",
+            "part": "scarf",
+            "color": "绿色",
+            "label": "绿色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "绿色围巾"
+          },
+          {
+            "key": "Set_Y_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "依据整体可见特征一对一匹配 X/Y，不按左右位置或单一发色指定身份。本任务不评价空间隔离。",
+    "leakage": [],
+    "geometry": null,
+    "expected_count": 2,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "B3": {
+    "id": "B3",
+    "label": "3人物颜色属性",
+    "target_count": 3,
+    "targets": [
+      {
+        "id": "A",
+        "attributes": [
+          {
+            "key": "Set_A_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_A_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_A_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "attributes": [
+          {
+            "key": "Set_B_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_B_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_B_sweater_Correct",
+            "part": "sweater",
+            "color": "黄色",
+            "label": "黄色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "黄色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "attributes": [
+          {
+            "key": "Set_C_Hair_Correct",
+            "part": "Hair",
+            "color": "绿色",
+            "label": "绿色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "绿色头发"
+          },
+          {
+            "key": "Set_C_eyes_Correct",
+            "part": "eyes",
+            "color": "紫色",
+            "label": "紫色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "紫色眼睛"
+          },
+          {
+            "key": "Set_C_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+    "leakage": [],
+    "geometry": null,
+    "expected_count": 3,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "B5": {
+    "id": "B5",
+    "label": "5人物颜色属性",
+    "target_count": 5,
+    "targets": [
+      {
+        "id": "A",
+        "attributes": [
+          {
+            "key": "Set_A_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_A_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_A_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "attributes": [
+          {
+            "key": "Set_B_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_B_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_B_sweater_Correct",
+            "part": "sweater",
+            "color": "黄色",
+            "label": "黄色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "黄色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "attributes": [
+          {
+            "key": "Set_C_Hair_Correct",
+            "part": "Hair",
+            "color": "绿色",
+            "label": "绿色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "绿色头发"
+          },
+          {
+            "key": "Set_C_eyes_Correct",
+            "part": "eyes",
+            "color": "紫色",
+            "label": "紫色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "紫色眼睛"
+          },
+          {
+            "key": "Set_C_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "attributes": [
+          {
+            "key": "Set_D_Hair_Correct",
+            "part": "Hair",
+            "color": "黄色",
+            "label": "黄色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "黄色头发"
+          },
+          {
+            "key": "Set_D_eyes_Correct",
+            "part": "eyes",
+            "color": "蓝色",
+            "label": "蓝色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "蓝色眼睛"
+          },
+          {
+            "key": "Set_D_sweater_Correct",
+            "part": "sweater",
+            "color": "紫色",
+            "label": "紫色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "紫色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "attributes": [
+          {
+            "key": "Set_E_Hair_Correct",
+            "part": "Hair",
+            "color": "紫色",
+            "label": "紫色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "紫色头发"
+          },
+          {
+            "key": "Set_E_eyes_Correct",
+            "part": "eyes",
+            "color": "红色",
+            "label": "红色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "红色眼睛"
+          },
+          {
+            "key": "Set_E_sweater_Correct",
+            "part": "sweater",
+            "color": "绿色",
+            "label": "绿色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "绿色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+    "leakage": [],
+    "geometry": null,
+    "expected_count": 5,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "B7": {
+    "id": "B7",
+    "label": "7人物颜色属性",
+    "target_count": 7,
+    "targets": [
+      {
+        "id": "A",
+        "attributes": [
+          {
+            "key": "Set_A_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_A_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_A_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "attributes": [
+          {
+            "key": "Set_B_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_B_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_B_sweater_Correct",
+            "part": "sweater",
+            "color": "黄色",
+            "label": "黄色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "黄色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "attributes": [
+          {
+            "key": "Set_C_Hair_Correct",
+            "part": "Hair",
+            "color": "绿色",
+            "label": "绿色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "绿色头发"
+          },
+          {
+            "key": "Set_C_eyes_Correct",
+            "part": "eyes",
+            "color": "紫色",
+            "label": "紫色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "紫色眼睛"
+          },
+          {
+            "key": "Set_C_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "attributes": [
+          {
+            "key": "Set_D_Hair_Correct",
+            "part": "Hair",
+            "color": "黄色",
+            "label": "黄色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "黄色头发"
+          },
+          {
+            "key": "Set_D_eyes_Correct",
+            "part": "eyes",
+            "color": "蓝色",
+            "label": "蓝色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "蓝色眼睛"
+          },
+          {
+            "key": "Set_D_sweater_Correct",
+            "part": "sweater",
+            "color": "紫色",
+            "label": "紫色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "紫色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "attributes": [
+          {
+            "key": "Set_E_Hair_Correct",
+            "part": "Hair",
+            "color": "紫色",
+            "label": "紫色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "紫色头发"
+          },
+          {
+            "key": "Set_E_eyes_Correct",
+            "part": "eyes",
+            "color": "红色",
+            "label": "红色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "红色眼睛"
+          },
+          {
+            "key": "Set_E_sweater_Correct",
+            "part": "sweater",
+            "color": "绿色",
+            "label": "绿色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "绿色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "attributes": [
+          {
+            "key": "Set_F_Hair_Correct",
+            "part": "Hair",
+            "color": "橙色",
+            "label": "橙色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "橙色头发"
+          },
+          {
+            "key": "Set_F_eyes_Correct",
+            "part": "eyes",
+            "color": "蓝色",
+            "label": "蓝色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "蓝色眼睛"
+          },
+          {
+            "key": "Set_F_sweater_Correct",
+            "part": "sweater",
+            "color": "粉色",
+            "label": "粉色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "粉色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "G",
+        "attributes": [
+          {
+            "key": "Set_G_Hair_Correct",
+            "part": "Hair",
+            "color": "粉色",
+            "label": "粉色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "粉色头发"
+          },
+          {
+            "key": "Set_G_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_G_sweater_Correct",
+            "part": "sweater",
+            "color": "橙色",
+            "label": "橙色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "橙色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄、红/橙、紫/粉；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+    "leakage": [],
+    "geometry": null,
+    "expected_count": 7,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "C2_25": {
+    "id": "C2_25",
+    "label": "人物属性与指定区域观察（配置 1）",
+    "target_count": 2,
+    "targets": [
+      {
+        "id": "X",
+        "attributes": [
+          {
+            "key": "Set_X_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_X_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_X_scarf_Correct",
+            "part": "scarf",
+            "color": "棕色",
+            "label": "棕色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "棕色围巾"
+          },
+          {
+            "key": "Set_X_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "Y",
+        "attributes": [
+          {
+            "key": "Set_Y_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_Y_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_Y_scarf_Correct",
+            "part": "scarf",
+            "color": "绿色",
+            "label": "绿色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "绿色围巾"
+          },
+          {
+            "key": "Set_Y_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+    "leakage": [
+      {
+        "key": "X_Hair_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现红色头发",
+        "region": "Y"
+      },
+      {
+        "key": "X_eyes_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现绿色眼睛",
+        "region": "Y"
+      },
+      {
+        "key": "X_scarf_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现棕色围巾",
+        "region": "Y"
+      },
+      {
+        "key": "X_sweater_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现蓝色毛衣",
+        "region": "Y"
+      },
+      {
+        "key": "Y_Hair_In_X_Exclusive",
+        "label": "X 独占区内是否出现蓝色头发",
+        "region": "X"
+      },
+      {
+        "key": "Y_eyes_In_X_Exclusive",
+        "label": "X 独占区内是否出现棕色眼睛",
+        "region": "X"
+      },
+      {
+        "key": "Y_scarf_In_X_Exclusive",
+        "label": "X 独占区内是否出现绿色围巾",
+        "region": "X"
+      },
+      {
+        "key": "Y_sweater_In_X_Exclusive",
+        "label": "X 独占区内是否出现红色毛衣",
+        "region": "X"
+      }
+    ],
+    "geometry": {
+      "x_exclusive": [
+        0,
+        192
+      ],
+      "overlap": [
+        192,
+        256
+      ],
+      "y_exclusive": [
+        256,
+        448
+      ],
+      "unassigned": [
+        448,
+        512
+      ]
+    },
+    "expected_count": 2,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "C2_50": {
+    "id": "C2_50",
+    "label": "人物属性与指定区域观察（配置 2）",
+    "target_count": 2,
+    "targets": [
+      {
+        "id": "X",
+        "attributes": [
+          {
+            "key": "Set_X_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_X_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_X_scarf_Correct",
+            "part": "scarf",
+            "color": "棕色",
+            "label": "棕色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "棕色围巾"
+          },
+          {
+            "key": "Set_X_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "Y",
+        "attributes": [
+          {
+            "key": "Set_Y_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_Y_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_Y_scarf_Correct",
+            "part": "scarf",
+            "color": "绿色",
+            "label": "绿色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "绿色围巾"
+          },
+          {
+            "key": "Set_Y_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+    "leakage": [
+      {
+        "key": "X_Hair_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现红色头发",
+        "region": "Y"
+      },
+      {
+        "key": "X_eyes_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现绿色眼睛",
+        "region": "Y"
+      },
+      {
+        "key": "X_scarf_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现棕色围巾",
+        "region": "Y"
+      },
+      {
+        "key": "X_sweater_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现蓝色毛衣",
+        "region": "Y"
+      },
+      {
+        "key": "Y_Hair_In_X_Exclusive",
+        "label": "X 独占区内是否出现蓝色头发",
+        "region": "X"
+      },
+      {
+        "key": "Y_eyes_In_X_Exclusive",
+        "label": "X 独占区内是否出现棕色眼睛",
+        "region": "X"
+      },
+      {
+        "key": "Y_scarf_In_X_Exclusive",
+        "label": "X 独占区内是否出现绿色围巾",
+        "region": "X"
+      },
+      {
+        "key": "Y_sweater_In_X_Exclusive",
+        "label": "X 独占区内是否出现红色毛衣",
+        "region": "X"
+      }
+    ],
+    "geometry": {
+      "x_exclusive": [
+        0,
+        128
+      ],
+      "overlap": [
+        128,
+        256
+      ],
+      "y_exclusive": [
+        256,
+        384
+      ],
+      "unassigned": [
+        384,
+        512
+      ]
+    },
+    "expected_count": 2,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "C2_75": {
+    "id": "C2_75",
+    "label": "人物属性与指定区域观察（配置 3）",
+    "target_count": 2,
+    "targets": [
+      {
+        "id": "X",
+        "attributes": [
+          {
+            "key": "Set_X_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_X_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_X_scarf_Correct",
+            "part": "scarf",
+            "color": "棕色",
+            "label": "棕色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "棕色围巾"
+          },
+          {
+            "key": "Set_X_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "Y",
+        "attributes": [
+          {
+            "key": "Set_Y_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_Y_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_Y_scarf_Correct",
+            "part": "scarf",
+            "color": "绿色",
+            "label": "绿色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "绿色围巾"
+          },
+          {
+            "key": "Set_Y_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+    "leakage": [
+      {
+        "key": "X_Hair_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现红色头发",
+        "region": "Y"
+      },
+      {
+        "key": "X_eyes_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现绿色眼睛",
+        "region": "Y"
+      },
+      {
+        "key": "X_scarf_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现棕色围巾",
+        "region": "Y"
+      },
+      {
+        "key": "X_sweater_In_Y_Exclusive",
+        "label": "Y 独占区内是否出现蓝色毛衣",
+        "region": "Y"
+      },
+      {
+        "key": "Y_Hair_In_X_Exclusive",
+        "label": "X 独占区内是否出现蓝色头发",
+        "region": "X"
+      },
+      {
+        "key": "Y_eyes_In_X_Exclusive",
+        "label": "X 独占区内是否出现棕色眼睛",
+        "region": "X"
+      },
+      {
+        "key": "Y_scarf_In_X_Exclusive",
+        "label": "X 独占区内是否出现绿色围巾",
+        "region": "X"
+      },
+      {
+        "key": "Y_sweater_In_X_Exclusive",
+        "label": "X 独占区内是否出现红色毛衣",
+        "region": "X"
+      }
+    ],
+    "geometry": {
+      "x_exclusive": [
+        0,
+        64
+      ],
+      "overlap": [
+        64,
+        256
+      ],
+      "y_exclusive": [
+        256,
+        320
+      ],
+      "unassigned": [
+        320,
+        512
+      ]
+    },
+    "expected_count": 2,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  },
+  "C1": {
+    "id": "C1",
+    "label": "两人物属性与人物关系",
+    "target_count": 2,
+    "targets": [
+      {
+        "id": "X",
+        "attributes": [
+          {
+            "key": "Set_X_Hair_Correct",
+            "part": "Hair",
+            "color": "红色",
+            "label": "红色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "红色头发"
+          },
+          {
+            "key": "Set_X_eyes_Correct",
+            "part": "eyes",
+            "color": "绿色",
+            "label": "绿色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "绿色眼睛"
+          },
+          {
+            "key": "Set_X_scarf_Correct",
+            "part": "scarf",
+            "color": "棕色",
+            "label": "棕色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "棕色围巾"
+          },
+          {
+            "key": "Set_X_sweater_Correct",
+            "part": "sweater",
+            "color": "蓝色",
+            "label": "蓝色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "蓝色毛衣"
+          }
+        ]
+      },
+      {
+        "id": "Y",
+        "attributes": [
+          {
+            "key": "Set_Y_Hair_Correct",
+            "part": "Hair",
+            "color": "蓝色",
+            "label": "蓝色头发",
+            "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+            "expected": "蓝色头发"
+          },
+          {
+            "key": "Set_Y_eyes_Correct",
+            "part": "eyes",
+            "color": "棕色",
+            "label": "棕色眼睛",
+            "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+            "expected": "棕色眼睛"
+          },
+          {
+            "key": "Set_Y_scarf_Correct",
+            "part": "scarf",
+            "color": "绿色",
+            "label": "绿色围巾",
+            "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+            "expected": "绿色围巾"
+          },
+          {
+            "key": "Set_Y_sweater_Correct",
+            "part": "sweater",
+            "color": "红色",
+            "label": "红色毛衣",
+            "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+            "expected": "红色毛衣"
+          }
+        ]
+      }
+    ],
+    "extra_hint": "先按整个人物匹配身份，再分别记录人物关系和人物之间背景；身份未定不自动使两项空间观察未定。",
+    "leakage": [],
+    "geometry": null,
+    "is_c1": true,
+    "expected_count": 2,
+    "attribute_values": [
+      "yes",
+      "no",
+      "uncertain",
+      "not_applicable"
+    ]
+  }
+}

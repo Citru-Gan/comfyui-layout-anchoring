@@ -1,0 +1,17 @@
+﻿model,group,condition,N,composition_valid,composition_invalid,composition_uncertain,attribute_success,attribute_failure,attribute_uncertain,D_attr
+Illustrious XL v0.1,Baseline,illustrious_Baseline,50,42,8,0,1,35,6,36
+Illustrious XL v0.1,COUPLE,illustrious_COUPLE,50,39,11,0,12,24,3,36
+Illustrious XL v0.1,MASK,illustrious_MASK,50,27,22,1,5,18,4,23
+Illustrious XL v0.1,AREA,illustrious_AREA,50,10,36,4,6,3,1,9
+WAI v17,Baseline,WAI_Baseline,50,50,0,0,0,46,4,46
+WAI v17,COUPLE,WAI_COUPLE,50,50,0,0,49,1,0,50
+WAI v17,MASK,WAI_MASK,50,45,5,0,31,12,2,43
+WAI v17,AREA,WAI_AREA,50,28,19,3,26,2,0,28
+Hassaku XL v3.4,Baseline,Hassaku_Baseline,50,45,5,0,3,41,1,44
+Hassaku XL v3.4,COUPLE,Hassaku_COUPLE,50,46,4,0,33,13,0,46
+Hassaku XL v3.4,MASK,Hassaku_MASK,50,26,24,0,8,13,5,21
+Hassaku XL v3.4,AREA,Hassaku_AREA,50,15,34,1,11,4,0,15
+JANKU v7.77,Baseline,JANKU_Baseline,50,50,0,0,2,43,5,45
+JANKU v7.77,COUPLE,JANKU_COUPLE,50,50,0,0,44,5,1,49
+JANKU v7.77,MASK,JANKU_MASK,50,36,14,0,19,15,2,34
+JANKU v7.77,AREA,JANKU_AREA,50,17,33,0,14,0,3,14

@@ -1,0 +1,4 @@
+# Tested auxiliary Python dependencies. Use the existing ComfyUI PyTorch environment for nodes.
+jsonschema==4.20.0
+numpy==1.26.4
+Pillow==10.3.0

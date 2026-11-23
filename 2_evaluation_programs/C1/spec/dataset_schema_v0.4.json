@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "C1 v0.4 offline dataset envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol_version", "protocol_sha256", "instruction_sha256", "schema_sha256", "data_kind", "source", "source_id", "run_id", "expected_image_ids", "records"],
+  "properties": {
+    "protocol_version": {"const": "common-rules-v0.4"},
+    "protocol_sha256": {"$ref": "#/definitions/hash"},
+    "instruction_sha256": {"$ref": "#/definitions/hash"},
+    "schema_sha256": {"$ref": "#/definitions/hash"},
+    "data_kind": {"enum": ["SYNTHETIC", "REAL"]},
+    "source": {"enum": ["VLM", "HUMAN"]},
+    "source_id": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "run_id": {"type": "string", "minLength": 1, "pattern": "^[A-Za-z0-9_-]+$"},
+    "expected_image_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "records": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/record"}}
+  },
+  "definitions": {
+    "hash": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["image_id", "image_sha256", "condition", "transport_status", "raw_response"],
+      "properties": {
+        "image_id": {"type": "string", "minLength": 1, "pattern": "\\S"},
+        "image_sha256": {"$ref": "#/definitions/hash"},
+        "condition": {"type": "string", "minLength": 1, "pattern": "\\S"},
+        "transport_status": {"enum": ["returned", "not_attempted", "refused", "timeout", "transport_error", "image_unavailable"]},
+        "raw_response": {"type": ["string", "null"]}
+      },
+      "allOf": [{"if": {"properties": {"transport_status": {"const": "returned"}}}, "then": {"properties": {"raw_response": {"type": "string"}}}, "else": {"properties": {"raw_response": {"type": "null"}}}}]
+    }
+  }
+}

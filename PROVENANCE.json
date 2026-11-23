@@ -1,0 +1,2929 @@
+{
+  "format_version": "1.0",
+  "package": "comfyui-layout-anchoring",
+  "file_count": 228,
+  "policy": "Source aliases are per-file provenance references, not evaluation-batch identifiers. Private filesystem locations and old-public ID crosswalks are retained separately.",
+  "original_records_unchanged": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": ".gitignore",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "149b40a2128a72bc057bd0965a4a86235f8853eef11cd73e85b5512689258a61",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "1_evaluation_specs/C1_common_rules/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "bbbe3752b536123ef7a2df17f031353490ee33c8a05381ef03640db59aaf434e",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "1_evaluation_specs/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "d832fbb89cddf5edf64e2d0f0865ec212403c362bcf079c850fe76ce89bd1d4c",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "1_evaluation_specs/S2/response_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_001",
+          "sha256": "6c01350e2f00a8b75e8f645c7b71b34bd3c518db4389caefb0e810ef7c4f37b9"
+        }
+      ],
+      "published_sha256": "6c01350e2f00a8b75e8f645c7b71b34bd3c518db4389caefb0e810ef7c4f37b9",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/S2/vlm_prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_002",
+          "sha256": "f110881f154e102cca32cc551c7876439381a3f358395a8d058f113d69dac76e"
+        }
+      ],
+      "published_sha256": "f110881f154e102cca32cc551c7876439381a3f358395a8d058f113d69dac76e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/A_S1/response_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_003",
+          "sha256": "54f4d981e5ab921443622d373fa5602e383b7fad67bbc81b66b9120b38b0c4fc"
+        }
+      ],
+      "published_sha256": "54f4d981e5ab921443622d373fa5602e383b7fad67bbc81b66b9120b38b0c4fc",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/A_S1/vlm_prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_004",
+          "sha256": "9f05bcc022aa5479ded001f5c4bc0d792a507ae6789b4be4023cb855a67f2f27"
+        }
+      ],
+      "published_sha256": "9f05bcc022aa5479ded001f5c4bc0d792a507ae6789b4be4023cb855a67f2f27",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B3/B3_VLM_prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_005",
+          "sha256": "734110c1863cf5be141c9e0b4233a143c15f92a1d49db98367b877f4d5b4687d"
+        }
+      ],
+      "published_sha256": "734110c1863cf5be141c9e0b4233a143c15f92a1d49db98367b877f4d5b4687d",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B3/B3_VLM_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_006",
+          "sha256": "0a4a57ef10068c719e45d0810b820240490155d0bbbb86750af8cae46475e20e"
+        }
+      ],
+      "published_sha256": "0a4a57ef10068c719e45d0810b820240490155d0bbbb86750af8cae46475e20e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B5/B5_VLM_prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_007",
+          "sha256": "5273215474fcc48a6a73a24e4195296d135612371abf68740653f8b5c27399de"
+        }
+      ],
+      "published_sha256": "5273215474fcc48a6a73a24e4195296d135612371abf68740653f8b5c27399de",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B5/B5_VLM_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_008",
+          "sha256": "b5fea998e70110e5360bb12041132fab713466139b55aba4ae875bed5aa29c32"
+        }
+      ],
+      "published_sha256": "b5fea998e70110e5360bb12041132fab713466139b55aba4ae875bed5aa29c32",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B7/B7_VLM_prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_009",
+          "sha256": "f69f0e4aab6814a8e9c7891358d0812a227ad82b35a1f2d8e349329371df028b"
+        }
+      ],
+      "published_sha256": "f69f0e4aab6814a8e9c7891358d0812a227ad82b35a1f2d8e349329371df028b",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/B7/B7_VLM_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_010",
+          "sha256": "d2b2c905034181bf79f1eb8946c5f3ff30bd69cec239ee38fe76f23e8bd56bfa"
+        }
+      ],
+      "published_sha256": "d2b2c905034181bf79f1eb8946c5f3ff30bd69cec239ee38fe76f23e8bd56bfa",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/C1/c1_prompt_v0.4.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_011",
+          "sha256": "14e03c6485e4c7f0ffb82d731fa112adc47e68ad062559f04b08ff3f5d9be4f8"
+        }
+      ],
+      "published_sha256": "14e03c6485e4c7f0ffb82d731fa112adc47e68ad062559f04b08ff3f5d9be4f8",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_CRLF/C1/c1_response_schema_v0.4.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_012",
+          "sha256": "e9bca6067d54ccf78d04c00b8630d6897d07267f3923b66e87fe4c1d76eae0ae"
+        }
+      ],
+      "published_sha256": "e9bca6067d54ccf78d04c00b8630d6897d07267f3923b66e87fe4c1d76eae0ae",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/A_S1/prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_013",
+          "sha256": "486150496cbd087b37acd021e594dfa20c73b2abc6c64ebfc9d06110d8971044"
+        }
+      ],
+      "published_sha256": "486150496cbd087b37acd021e594dfa20c73b2abc6c64ebfc9d06110d8971044",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/A_S1/schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_014",
+          "sha256": "97eaff9c1485ac2557fec15ccc26b992a8cfa4d20acd4adeb779a53c3da9ce70"
+        }
+      ],
+      "published_sha256": "97eaff9c1485ac2557fec15ccc26b992a8cfa4d20acd4adeb779a53c3da9ce70",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B3/prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_015",
+          "sha256": "7e03c95ced353917eaa008f9ad88bfcaef7e1f78d218e42e2f67f6647e1d64a3"
+        }
+      ],
+      "published_sha256": "7e03c95ced353917eaa008f9ad88bfcaef7e1f78d218e42e2f67f6647e1d64a3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B3/schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_016",
+          "sha256": "71076eaf92e6c64fd5fba5c4b91be2ca07bc216367b3040242cca597d7a18042"
+        }
+      ],
+      "published_sha256": "71076eaf92e6c64fd5fba5c4b91be2ca07bc216367b3040242cca597d7a18042",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B5/prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_017",
+          "sha256": "26a3bdecbda144bbdff89513b75da4b63c2ebcb21b36351a36670f31ccbeb12e"
+        }
+      ],
+      "published_sha256": "26a3bdecbda144bbdff89513b75da4b63c2ebcb21b36351a36670f31ccbeb12e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B5/schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_018",
+          "sha256": "e25a9078dc2d3554d2def92473eaa6a3e5410d6455fecd5d2db506afa7c59018"
+        }
+      ],
+      "published_sha256": "e25a9078dc2d3554d2def92473eaa6a3e5410d6455fecd5d2db506afa7c59018",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B7/prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_019",
+          "sha256": "9b3a49f32d3bd62b339f017562e549b46e324a88b544ef0b3695753abe37e1ae"
+        }
+      ],
+      "published_sha256": "9b3a49f32d3bd62b339f017562e549b46e324a88b544ef0b3695753abe37e1ae",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/B7/schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_020",
+          "sha256": "73aed2c5c2164ac1459c87e71ca8fe9257f5eb491a7ad2b193c5b0112375cb16"
+        }
+      ],
+      "published_sha256": "73aed2c5c2164ac1459c87e71ca8fe9257f5eb491a7ad2b193c5b0112375cb16",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C1/observer_rules.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_021",
+          "sha256": "18c4eb76f6cd58efc8f8e15bf4ee35405e755fe8a2946d1287a83922887945cd"
+        }
+      ],
+      "published_sha256": "18c4eb76f6cd58efc8f8e15bf4ee35405e755fe8a2946d1287a83922887945cd",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C1/prompt.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_022",
+          "sha256": "990decefb9008f20cfee366341fe58280b42798e6e2618db92789c39af49afe6"
+        }
+      ],
+      "published_sha256": "990decefb9008f20cfee366341fe58280b42798e6e2618db92789c39af49afe6",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C1/schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_023",
+          "sha256": "d29aea9d2d43c3b2f0007e8cc505fc07d58b5406316e6ab53ebac6bec5b93c30"
+        }
+      ],
+      "published_sha256": "d29aea9d2d43c3b2f0007e8cc505fc07d58b5406316e6ab53ebac6bec5b93c30",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/geometry.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_024",
+          "sha256": "b5e4cda0d3dfa24ff2a48c67ac651de4d0afb98aec515f2e9bf61fb5d643201c"
+        }
+      ],
+      "published_sha256": "b5e4cda0d3dfa24ff2a48c67ac651de4d0afb98aec515f2e9bf61fb5d643201c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/prompt_25.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_025",
+          "sha256": "f7e99f5e52fe344023136881d84e0d4a73db4c390b122936f36e7017dd242745"
+        }
+      ],
+      "published_sha256": "f7e99f5e52fe344023136881d84e0d4a73db4c390b122936f36e7017dd242745",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/prompt_50.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_026",
+          "sha256": "d82b897ae0f5aab6a27bd1091e32858aa20cf38de7fc1ad092ae3ffb487a29dc"
+        }
+      ],
+      "published_sha256": "d82b897ae0f5aab6a27bd1091e32858aa20cf38de7fc1ad092ae3ffb487a29dc",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/prompt_75.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_027",
+          "sha256": "cb253efda2064e2dbab01995729169fe9ce4edc7b4e32fe89cff7323ad7cc55e"
+        }
+      ],
+      "published_sha256": "cb253efda2064e2dbab01995729169fe9ce4edc7b4e32fe89cff7323ad7cc55e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/schema_25.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_028",
+          "sha256": "9e6c6b65250c84bc917b3e329e5f7bb508ca36571a683a2aaa6c9388c996bb7a"
+        }
+      ],
+      "published_sha256": "9e6c6b65250c84bc917b3e329e5f7bb508ca36571a683a2aaa6c9388c996bb7a",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/schema_50.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_029",
+          "sha256": "3fe5bad2f6bf93e1ae6357eda4487627cf96a436c3731c67808969a9015a7936"
+        }
+      ],
+      "published_sha256": "3fe5bad2f6bf93e1ae6357eda4487627cf96a436c3731c67808969a9015a7936",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/C2/schema_75.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_030",
+          "sha256": "a50d6f80fcb093c3cd30a8169a5160d3739a90dce8db6fd5919367f15ed27ee9"
+        }
+      ],
+      "published_sha256": "a50d6f80fcb093c3cd30a8169a5160d3739a90dce8db6fd5919367f15ed27ee9",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "1_evaluation_specs/protocols_LF/protocol_manifest_subset.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_031",
+          "sha256": "f1ab7bae54bf0e6e9f903d4547b481fa0421036bc31d8bce814712ce2d2b2079"
+        }
+      ],
+      "published_sha256": "8e7a766d47514cc8dfe8e73978e7896b9fa2ae902c48c9824670cb44ff51e639",
+      "change": "Neutral source references and portable public paths; evaluation text and schema payload hashes preserved."
+    },
+    {
+      "path": "2_evaluation_programs/B/b_report.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_032",
+          "sha256": "e90c0d2cf31c3616b353464047fc241ee7bb4d6d2a071196f848ea0e8158edad"
+        }
+      ],
+      "published_sha256": "2a57bbd287fe19b9281258d49c3d0caaefddc43c8a0e0328f109002bfff98ff7",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "2_evaluation_programs/B/b_validation.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_033",
+          "sha256": "f03cf6da68536df3ace4716f4041fae54ac993d6587ad96c22a05f1c632405c0"
+        }
+      ],
+      "published_sha256": "f03cf6da68536df3ace4716f4041fae54ac993d6587ad96c22a05f1c632405c0",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_034",
+          "sha256": "2a30eafff6d239a5553b2ad6e362294453410a825419efc4d2db6e9bb6c15643"
+        }
+      ],
+      "published_sha256": "2a30eafff6d239a5553b2ad6e362294453410a825419efc4d2db6e9bb6c15643",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/__main__.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_035",
+          "sha256": "6992599c1723c48b018f19d16ce4595d9338198da356fc3fc2b57a9f2afd6009"
+        }
+      ],
+      "published_sha256": "3261da401d72270c6f573d9dda424755f07627064dbb2b83a1d0482a27304f1c",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/analysis.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_036",
+          "sha256": "677b484fc6e307831b801698f156f242be418538411b2d5fab9c455d36456956"
+        }
+      ],
+      "published_sha256": "cda199a6d655b863c0aec4f5ef86864b58c20d6632b687361bddd47ee0a37f45",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/common.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_037",
+          "sha256": "20f2cf3d34ce234e1557f1434ddbc64276029d0e47b005ca0562edc6f8c2c996"
+        }
+      ],
+      "published_sha256": "20f2cf3d34ce234e1557f1434ddbc64276029d0e47b005ca0562edc6f8c2c996",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/compare.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_038",
+          "sha256": "668ab249be77e9bf560699c7d8ea6e590e99ed62255180277b10514c1bab20f7"
+        }
+      ],
+      "published_sha256": "668ab249be77e9bf560699c7d8ea6e590e99ed62255180277b10514c1bab20f7",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/derive.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_039",
+          "sha256": "ac70ceb7d0d052f4c111ff89206672c26cc024ae4aa16d639de4920bdaa91119"
+        }
+      ],
+      "published_sha256": "ac70ceb7d0d052f4c111ff89206672c26cc024ae4aa16d639de4920bdaa91119",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/human.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_040",
+          "sha256": "0379b49f859ad4e1c14c7b1200ce2df9da018e2771d967f2a49265882bb9fb7c"
+        }
+      ],
+      "published_sha256": "0379b49f859ad4e1c14c7b1200ce2df9da018e2771d967f2a49265882bb9fb7c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/summarize.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_041",
+          "sha256": "32a9705b5f2e116511181a68954875418a3c96c8e5cd25ce00ab4a322c60e7a6"
+        }
+      ],
+      "published_sha256": "32a9705b5f2e116511181a68954875418a3c96c8e5cd25ce00ab4a322c60e7a6",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/c1eval/validate.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_042",
+          "sha256": "33b04c0bcdeb0e3a5a7fae69c075dd012f1b8448ad03cc37d49e820757e01a80"
+        }
+      ],
+      "published_sha256": "33b04c0bcdeb0e3a5a7fae69c075dd012f1b8448ad03cc37d49e820757e01a80",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/requirements.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_043",
+          "sha256": "44ff0dc2f1e40311b8239e83146749ab9d9cee2a650e699f5464755d552ee20d"
+        }
+      ],
+      "published_sha256": "44ff0dc2f1e40311b8239e83146749ab9d9cee2a650e699f5464755d552ee20d",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/COMMON_RULES_v0.4.md",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_044",
+          "sha256": "44cc67d053f7c18285039f6511f88318d3b7c745ebce5d2793c2f8f61e085b12"
+        }
+      ],
+      "published_sha256": "152a5b3fdcd57a0ba4021a341643bd57c9282819bff2a018ba7da3f33bf63a2f",
+      "change": "Remove private source/approval metadata and update the linked rules hash; measurement criteria and assertions preserved."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/IMPLEMENTATION_BINDINGS.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_045",
+          "sha256": "fa14fd6eb1cee236e31090e6952119820eeecea9ce28df546c0e25c360383700"
+        }
+      ],
+      "published_sha256": "fa14fd6eb1cee236e31090e6952119820eeecea9ce28df546c0e25c360383700",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/MANIFEST_SHA256.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_046",
+          "sha256": "2f885fa7c8a7a9e8faf04ae15de06787071988f9c21d0d15e38a8c0d050c7321"
+        }
+      ],
+      "published_sha256": "479de6f1b34e095aaa497776b6fd54277992d576c1e91aa0ccf89241c9d79722",
+      "change": "Remove private source/approval metadata and update the linked rules hash; measurement criteria and assertions preserved."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/STATISTICS_CONTRACT_v0.4.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_047",
+          "sha256": "d3e8058fc42b94b6559f50720411d570d44d0bdd127f86257ad8395590ee8a9c"
+        }
+      ],
+      "published_sha256": "d3e8058fc42b94b6559f50720411d570d44d0bdd127f86257ad8395590ee8a9c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/VLM/c1_prompt_v0.4.txt",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_011",
+          "sha256": "14e03c6485e4c7f0ffb82d731fa112adc47e68ad062559f04b08ff3f5d9be4f8"
+        }
+      ],
+      "published_sha256": "14e03c6485e4c7f0ffb82d731fa112adc47e68ad062559f04b08ff3f5d9be4f8",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/VLM/c1_response_schema_v0.4.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_012",
+          "sha256": "e9bca6067d54ccf78d04c00b8630d6897d07267f3923b66e87fe4c1d76eae0ae"
+        }
+      ],
+      "published_sha256": "e9bca6067d54ccf78d04c00b8630d6897d07267f3923b66e87fe4c1d76eae0ae",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/dataset_schema_v0.4.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_048",
+          "sha256": "04542fe4243aff0d38c88fb0567836751520e05d22eb794903b3eb0f6bfa201a"
+        }
+      ],
+      "published_sha256": "04542fe4243aff0d38c88fb0567836751520e05d22eb794903b3eb0f6bfa201a",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/human/C1_人工说明_v0.4.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_049",
+          "sha256": "bb8dc469cc47c80c5ed51bb278c67070d8605d2c44c9cf5dc1218fda2bd05ee4"
+        }
+      ],
+      "published_sha256": "bb8dc469cc47c80c5ed51bb278c67070d8605d2c44c9cf5dc1218fda2bd05ee4",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/human/C1_空白记录_v0.4.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_050",
+          "sha256": "09632a3bfaa6ba3a60ebe63a1f2238d6f95d35c7a6b4f008c388b03ee16bc4a0"
+        }
+      ],
+      "published_sha256": "09632a3bfaa6ba3a60ebe63a1f2238d6f95d35c7a6b4f008c388b03ee16bc4a0",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/human/field_mapping_v0.4.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_051",
+          "sha256": "2d477ab2a2ded1ad3c6e2325c6b45b2c6b9bc356f67f5b26ed2f1ebb0518b5e3"
+        }
+      ],
+      "published_sha256": "2d477ab2a2ded1ad3c6e2325c6b45b2c6b9bc356f67f5b26ed2f1ebb0518b5e3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/observer_rules_v0.4.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_052",
+          "sha256": "ad0365b357752347c02ded561f338fb94ea3b7dd0b130f0ee929074c198049ea"
+        }
+      ],
+      "published_sha256": "ad0365b357752347c02ded561f338fb94ea3b7dd0b130f0ee929074c198049ea",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/spec/source/response_schema_v03.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_053",
+          "sha256": "b4df19b26853663cb783f4e765e402b9a5b039d6a37edab7e1d622cc67d77487"
+        }
+      ],
+      "published_sha256": "b4df19b26853663cb783f4e765e402b9a5b039d6a37edab7e1d622cc67d77487",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/tests/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_054",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        }
+      ],
+      "published_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/tests/fixtures.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_055",
+          "sha256": "4c7e1649ab2f021aeed75493340efc8baf9141d5f93048459a9bf2923d1aa9d8"
+        }
+      ],
+      "published_sha256": "4c7e1649ab2f021aeed75493340efc8baf9141d5f93048459a9bf2923d1aa9d8",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C1/tests/test_v04.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_056",
+          "sha256": "427d92e9417825da2eef22f888ce8832ff666d58e0807aee97fd333876145c25"
+        }
+      ],
+      "published_sha256": "3b0992ed5ccaf043c6a5a62afc05092e909fd2ea92560b8d32fe273ad99665a3",
+      "change": "Remove private source/approval metadata and update the linked rules hash; measurement criteria and assertions preserved."
+    },
+    {
+      "path": "2_evaluation_programs/C2/c2_validate.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_057",
+          "sha256": "949a1b62618f21a4de1f7893d7c6d857f927547e1b130e40cd4ef6373885d395"
+        }
+      ],
+      "published_sha256": "949a1b62618f21a4de1f7893d7c6d857f927547e1b130e40cd4ef6373885d395",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C2/xy_base_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_058",
+          "sha256": "54f4d981e5ab921443622d373fa5602e383b7fad67bbc81b66b9120b38b0c4fc"
+        }
+      ],
+      "published_sha256": "54f4d981e5ab921443622d373fa5602e383b7fad67bbc81b66b9120b38b0c4fc",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/C2/xy_base_validator.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_059",
+          "sha256": "2f33eda33cf49460bd5fa74ec53d8cfaafbb3783ed1a7050f61fac2592ff2205"
+        }
+      ],
+      "published_sha256": "2f33eda33cf49460bd5fa74ec53d8cfaafbb3783ed1a7050f61fac2592ff2205",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "33926dcc520e49379fe39b53d15e583ccd285c69aa986b58e865df9620ecab93",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "2_evaluation_programs/base_validator/validate_response.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_060",
+          "sha256": "2f33eda33cf49460bd5fa74ec53d8cfaafbb3783ed1a7050f61fac2592ff2205"
+        }
+      ],
+      "published_sha256": "2f33eda33cf49460bd5fa74ec53d8cfaafbb3783ed1a7050f61fac2592ff2205",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/choice_derive.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_061",
+          "sha256": "b68b7931e047c13f82400ab09e689edae07145cf32ffda5fb308d453e89c9466"
+        }
+      ],
+      "published_sha256": "b68b7931e047c13f82400ab09e689edae07145cf32ffda5fb308d453e89c9466",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/choice_validate.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_062",
+          "sha256": "dace4568190331a7943cf2a915dc6dd4b1aab78247daa1fa96c7c4dbc5dd3182"
+        }
+      ],
+      "published_sha256": "dace4568190331a7943cf2a915dc6dd4b1aab78247daa1fa96c7c4dbc5dd3182",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/human_choice_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_063",
+          "sha256": "1b9ed6555e03996c61acadc62d8881206663ec2cca4f4d9d48bf14b60174292e"
+        }
+      ],
+      "published_sha256": "1b9ed6555e03996c61acadc62d8881206663ec2cca4f4d9d48bf14b60174292e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_064",
+          "sha256": "2a30eafff6d239a5553b2ad6e362294453410a825419efc4d2db6e9bb6c15643"
+        }
+      ],
+      "published_sha256": "2a30eafff6d239a5553b2ad6e362294453410a825419efc4d2db6e9bb6c15643",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/__main__.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_065",
+          "sha256": "6992599c1723c48b018f19d16ce4595d9338198da356fc3fc2b57a9f2afd6009"
+        }
+      ],
+      "published_sha256": "3261da401d72270c6f573d9dda424755f07627064dbb2b83a1d0482a27304f1c",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/analysis.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_066",
+          "sha256": "677b484fc6e307831b801698f156f242be418538411b2d5fab9c455d36456956"
+        }
+      ],
+      "published_sha256": "cda199a6d655b863c0aec4f5ef86864b58c20d6632b687361bddd47ee0a37f45",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/common.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_067",
+          "sha256": "20f2cf3d34ce234e1557f1434ddbc64276029d0e47b005ca0562edc6f8c2c996"
+        }
+      ],
+      "published_sha256": "20f2cf3d34ce234e1557f1434ddbc64276029d0e47b005ca0562edc6f8c2c996",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/compare.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_068",
+          "sha256": "668ab249be77e9bf560699c7d8ea6e590e99ed62255180277b10514c1bab20f7"
+        }
+      ],
+      "published_sha256": "668ab249be77e9bf560699c7d8ea6e590e99ed62255180277b10514c1bab20f7",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/derive.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_069",
+          "sha256": "ac70ceb7d0d052f4c111ff89206672c26cc024ae4aa16d639de4920bdaa91119"
+        }
+      ],
+      "published_sha256": "ac70ceb7d0d052f4c111ff89206672c26cc024ae4aa16d639de4920bdaa91119",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/human.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_070",
+          "sha256": "0379b49f859ad4e1c14c7b1200ce2df9da018e2771d967f2a49265882bb9fb7c"
+        }
+      ],
+      "published_sha256": "0379b49f859ad4e1c14c7b1200ce2df9da018e2771d967f2a49265882bb9fb7c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/summarize.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_071",
+          "sha256": "32a9705b5f2e116511181a68954875418a3c96c8e5cd25ce00ab4a322c60e7a6"
+        }
+      ],
+      "published_sha256": "32a9705b5f2e116511181a68954875418a3c96c8e5cd25ce00ab4a322c60e7a6",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/C1_choice/reference/c1eval/validate.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_072",
+          "sha256": "33b04c0bcdeb0e3a5a7fae69c075dd012f1b8448ad03cc37d49e820757e01a80"
+        }
+      ],
+      "published_sha256": "33b04c0bcdeb0e3a5a7fae69c075dd012f1b8448ad03cc37d49e820757e01a80",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/reference_lines/geometry.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_073",
+          "sha256": "2f7e8eab104c9a8abe7af35179282700eef8c61024f2a521cccf8b5e677abe08"
+        }
+      ],
+      "published_sha256": "2f7e8eab104c9a8abe7af35179282700eef8c61024f2a521cccf8b5e677abe08",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/reference_lines/reference_style.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_074",
+          "sha256": "db38d6fc0324c94a75dfa2877700571777b18e2cfb3c0aba36f49e5febcd25c3"
+        }
+      ],
+      "published_sha256": "db38d6fc0324c94a75dfa2877700571777b18e2cfb3c0aba36f49e5febcd25c3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/reference_lines/tools/render_reference.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_075",
+          "sha256": "06e7c1271062393091fa4ce818b328dd9dd3e02f013b6708b49a5c65fa0425f0"
+        }
+      ],
+      "published_sha256": "06e7c1271062393091fa4ce818b328dd9dd3e02f013b6708b49a5c65fa0425f0",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/core.js",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_076",
+          "sha256": "9d232c82982edfbf799ae79f0310d9cf4aff8a640afbb0009512f757e1751816"
+        }
+      ],
+      "published_sha256": "9d232c82982edfbf799ae79f0310d9cf4aff8a640afbb0009512f757e1751816",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/A_S1_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_077",
+          "sha256": "5ddb60fc1bb780f1fb34d4d225ae0c0b494f3cab14fe7ac9212b48a66763d719"
+        }
+      ],
+      "published_sha256": "5ddb60fc1bb780f1fb34d4d225ae0c0b494f3cab14fe7ac9212b48a66763d719",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/B3_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_078",
+          "sha256": "042de5722dec8bdf7ea18cffc2f056c40f1c98a282788a3bc7e7111947f276a5"
+        }
+      ],
+      "published_sha256": "042de5722dec8bdf7ea18cffc2f056c40f1c98a282788a3bc7e7111947f276a5",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/B5_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_079",
+          "sha256": "f8b4a1a93cc364b594969a31ebfb551fa210ade4465b2a4956d195798e82e460"
+        }
+      ],
+      "published_sha256": "f8b4a1a93cc364b594969a31ebfb551fa210ade4465b2a4956d195798e82e460",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/B7_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_080",
+          "sha256": "f6a6209c6565f0d9174e0f889c2bfd057c59e8f392dbac34223e837f67d2486f"
+        }
+      ],
+      "published_sha256": "f6a6209c6565f0d9174e0f889c2bfd057c59e8f392dbac34223e837f67d2486f",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/C2_25_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_081",
+          "sha256": "8cdc24138a26a86d06cc4605ce34c91a8499fb990ead7f7155fcbc800bc6f410"
+        }
+      ],
+      "published_sha256": "8cdc24138a26a86d06cc4605ce34c91a8499fb990ead7f7155fcbc800bc6f410",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/C2_50_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_082",
+          "sha256": "5fcd414dc2e3b3ad25fcb9e00829816c7649c6fe294ee43b59bd5bc4f17b22f8"
+        }
+      ],
+      "published_sha256": "5fcd414dc2e3b3ad25fcb9e00829816c7649c6fe294ee43b59bd5bc4f17b22f8",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/C2_75_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_083",
+          "sha256": "2edff2640d247c0562bdff51008fd6cf929d19f8ea55e7f8733862aa74d1bf4a"
+        }
+      ],
+      "published_sha256": "2edff2640d247c0562bdff51008fd6cf929d19f8ea55e7f8733862aa74d1bf4a",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review70/protocols/S2_human_schema.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_084",
+          "sha256": "e73a1b6a85503a25519f4a402e588ed1d895ede08b0a871983f55b6ce6830d08"
+        }
+      ],
+      "published_sha256": "e73a1b6a85503a25519f4a402e588ed1d895ede08b0a871983f55b6ce6830d08",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "265186173e9fbeec4b17c4a9ca48a60de31d24bc8835bb0d3056aa8e4eb02f09",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/Reviewer_R1/data.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_085",
+          "sha256": "1d6ed8f98a67a3f1d6a41972ad1c4acf81298311d4027c7a74adbb7a6570839b"
+        }
+      ],
+      "published_sha256": "cd51d8e6164329e947020e467d66b04319028a4482bbd6bd2b65984cf4c1a214",
+      "change": "Neutral package identifier and refreshed binding hashes; task order, task IDs, image links and criteria unchanged."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/Reviewer_R2/data.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_086",
+          "sha256": "29e7f968cee95775b1e439707b32d8939d31cc172d133882fecb823ebf9c3808"
+        }
+      ],
+      "published_sha256": "c499dc12d64f9328594a4761d3a1ee03ade680c20ad7f8ccd60a108920acb209",
+      "change": "Neutral package identifier and refreshed binding hashes; task order, task IDs, image links and criteria unchanged."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/app/app.js",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_087",
+          "sha256": "b435509eabec8de80cf527219a4bdab5f2790ce9ed6fb4d99e4a898894e88e92"
+        }
+      ],
+      "published_sha256": "b435509eabec8de80cf527219a4bdab5f2790ce9ed6fb4d99e4a898894e88e92",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/app/core.js",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_088",
+          "sha256": "91303a4adfa5b1e0073fe0b1a7b4ae59b6483f100fd7009cb0b731cd5a3b111b"
+        }
+      ],
+      "published_sha256": "91303a4adfa5b1e0073fe0b1a7b4ae59b6483f100fd7009cb0b731cd5a3b111b",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/app/index.html",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_089",
+          "sha256": "d0c70b8d077a24c75822257012965c07bf2ae18d2645800e96196db53dcd57b3"
+        }
+      ],
+      "published_sha256": "d0c70b8d077a24c75822257012965c07bf2ae18d2645800e96196db53dcd57b3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/app/styles.css",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_090",
+          "sha256": "34c69a8c37034969989c10722b92097a658b62c4215f6a23084c3184a54e93a1"
+        }
+      ],
+      "published_sha256": "34c69a8c37034969989c10722b92097a658b62c4215f6a23084c3184a54e93a1",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/build_history/build_materials.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_091",
+          "sha256": "ac8647257c645a00980b7da08865a3b4f4dec042858a08db7ec14953646bdaff"
+        }
+      ],
+      "published_sha256": "7a255148e63331fcce5be3abadf8b3326b55bf199d6231ca324ce691a0519a2e",
+      "change": "Parameterize private inputs; remove observer-role linkage and private execution/source metadata; retain construction logic."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/build_history/build_provenance.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_092",
+          "sha256": "b6ae3cbf95b88552d7ae3c7b2d5f1fd025b2e179e4824f8bea74e8716572bd1c"
+        }
+      ],
+      "published_sha256": "b774e51cf0825f69f4a025f1ef70a5fbd0ecdd7b8822e1196fa2cd4ec3130def",
+      "change": "Parameterize private inputs; remove observer-role linkage and private execution/source metadata; retain construction logic."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/build_history/check_materials.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_093",
+          "sha256": "5ce6f8cba98e5b137440173efd6cf7a8bf9616f726c2f13301c1b9dae0703008"
+        }
+      ],
+      "published_sha256": "aa07be905d663e8590b4cd7b4b1c142bf50b2efcd34f5b5b9f4dd7b9e5609589",
+      "change": "Parameterize private inputs; remove observer-role linkage and private execution/source metadata; retain construction logic."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/profiles_current.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_094",
+          "sha256": "ed520fab393f2b4043caca53453ed187f80e3aae31f23f41a0bdcb4e8c8a6070"
+        }
+      ],
+      "published_sha256": "ed520fab393f2b4043caca53453ed187f80e3aae31f23f41a0bdcb4e8c8a6070",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/rules_current.md",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_095",
+          "sha256": "fb3f0953601df547c4894175f7245dd37ecacabc03bdccabc83a17c3d66599c5"
+        }
+      ],
+      "published_sha256": "fb3f0953601df547c4894175f7245dd37ecacabc03bdccabc83a17c3d66599c5",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "2_evaluation_programs/human/review_form/validate_export.cjs",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_096",
+          "sha256": "41e05b9ff3d9a5d935cf469d3eab4fd7a40cf5a124fbb8da396996dc58c12aca"
+        }
+      ],
+      "published_sha256": "41e05b9ff3d9a5d935cf469d3eab4fd7a40cf5a124fbb8da396996dc58c12aca",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/Install.ps1",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_097",
+          "sha256": "ef98f2972a64cd7dc7a95cf041af4045a55c50459230b08b13616cc59480c896"
+        }
+      ],
+      "published_sha256": "28e9fac97a0c36c70e46ec117b8043d8df67f50369c6658ccc5d24f6271e00c1",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "3_attention_diagnostics/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "2e1a6406a92d699b8f3a6ce4063301206126733fa942243b56485f635f52b2bc",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F01_A_Baseline_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "b3256da834f7ee36490a82671aeaae5bb67f26f4f1bc36c0273d3617a48a69e7",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "a93f127a3c585a903ae24bf2963517f4b78f90c8112729871cfff7eca48c833f",
+        "original_prompt_utf8_sha256": "8bbb8f6b315b23a5ede5b98032e79c75a2d02f5f8c2d9c6e4229046d138a5a01",
+        "original_prompt_formatted_sha256": "04ab0c21046c2325c15ada53898911f0449c372db3e696395991ec905bbd3cb6",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F02_A_Baseline_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "ef4ec24df9f53a58b87cae232065b9bf049bc2579ea2faa5996080e60f843132",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "34211365f275d05760700b6b91d114590591f4d2f37364b0b899f5f1445cb410",
+        "original_prompt_utf8_sha256": "b177d2534306069288f71e96011ddb7c336cc022f43587321db22f3d80a99116",
+        "original_prompt_formatted_sha256": "d140b5b36ba7f789f47eb06b81a525f5156e6c29da36a988264266959b9bbbe2",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F03_A_Baseline_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "7667dbe5b172bf1413ca57f223d1fe1cca43073ff19de0f9a793af79e3ee791d",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "34bab69093a81b0f17696891a4d80a21c48fdd25abea62af172efd442c5d82f5",
+        "original_prompt_utf8_sha256": "cfcbb289e638e98ce7a66311d5b83380fa78a19593050a538a2dc53726addc89",
+        "original_prompt_formatted_sha256": "b081c9daed811c355adeb7335da756b445394ecc4e7b6ea1b1516f0be88d6860",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F04_A_COUPLE_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "dea42f2088b5eece62e494cc64505a6559488d6561dcb6a2a175f06dcb7b7f2c",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "dbc0d270fdb1968c8ecf7edc61ab5133605ac69dca179e4636e09081f3a97b58",
+        "original_prompt_utf8_sha256": "238b62af8d67cca6d75f484f0732d9c3e5fe394ba85362a575e0b4b304e05d2f",
+        "original_prompt_formatted_sha256": "9feb9bf8a2a971f79141b44e707472d7afe3213238d37130f5efc918efeb8b27",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F05_A_COUPLE_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "83f85b3dfbc051df2a384e8c3b696d95cf697e9bad11cfccd38a3c506d9835b9",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "e8a73fe752a6fb0a0d6c8f1d0dd40f0b83a30d5ce8aa93f277977853a85ce757",
+        "original_prompt_utf8_sha256": "e8b44200569e6b9a23efee007f3dd86721b3852288a90890697c658ae52bdca5",
+        "original_prompt_formatted_sha256": "17604dac3f39e59a65b32ea5343390f0fbc0b15f8b1a53646458dd706513e8bc",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F06_A_COUPLE_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "69407dd3939dd7669811feb0b3e6c2762111377d2294108ced7a7ca539445684",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "d4f0d763b7f07ba909afe78a5d94bcba70ab7e6fec85b00c04470d7230d2569a",
+        "original_prompt_utf8_sha256": "0a1b56258a6bdd37a5372b49b086d1a3e4338afeb33409198cd967e08f78d579",
+        "original_prompt_formatted_sha256": "9cbad158b9ba995076f3ef5a0d7191f6de48896b81c858533b1e727a0a5dcbd0",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F07_A_MASK_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "cef40e2d01fa8413ff931f53defee51df6c2204c1d5957bdfb8892b8f7d9123b",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "057158a6afc2f60753f1881cba1b04cae702161018f2087d3d965b2542683824",
+        "original_prompt_utf8_sha256": "cd1d1c9f6788a5af891b97565f3f34eea8c6bd09bf435601b7599834915ff927",
+        "original_prompt_formatted_sha256": "4263373e6f45123e42959531694b066e57a796db6ab04b50416104999a15d1a4",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F08_A_MASK_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "ac5a8c94155b305c1ad19ae381d67d22f7148eb5e4881427ddf966dfe3b044d4",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "cc52d99202028add3215f70527dd6863422a62df9722a1df157cc1e444ac75b5",
+        "original_prompt_utf8_sha256": "847c81a3ec477aaab112d63b9e72ba448ece5031c873678c6f312bddf5824522",
+        "original_prompt_formatted_sha256": "8b7c5baffaed077cb9040f4c7c3300276c8c18daa5d7e3636fef20ec11532dd3",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F09_A_MASK_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "f5d90a6d04cfedb9cd1894ae2cb0b0b5c2874e32ff0831eceae5820d24eb8b3f",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "b75eb8131251dffe9a5c9e76690db6b4e3aa37de392d046f878f0ffff530e516",
+        "original_prompt_utf8_sha256": "a0a0eb8ccddeca2afc1b55beea8a51bcbe2ef4634ee3806f0fb41cd067da62f1",
+        "original_prompt_formatted_sha256": "6b5cae587c0c3814d477e52cc15a17c397da529a7c37290355aa3862312362e8",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F10_A_AREA_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "acaf55e2ea9f0b56091e8d7e009c370c522c28c3258df730d9f8a00b98e8495f",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "d602f74c4435010879562987631f340947b2a2ebae5b4cb0e5238d3506224374",
+        "original_prompt_utf8_sha256": "f9f3f940db1e35d58dc2db1fd8dfc4951fe1a49e8ec052c09b945fe29b25d3bf",
+        "original_prompt_formatted_sha256": "7780e3d23b4ebad066a6f9663c9e38f44529b920d57390dbc16535e9007d57fa",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F11_A_AREA_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "3ffb453a392e900cea2d8be1b3eba0187a1190e695b445d5afd5aef4942e3007",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "8e43f64971140a65da57384ad18fa2efdc87faaf2e1fc79a079301cc9555eb63",
+        "original_prompt_utf8_sha256": "6946ab0f3329f050cdef7550855e1eb4d69a54fc401ec8cbdd3b68b64887bccf",
+        "original_prompt_formatted_sha256": "758e8b4f7af2c2db5f281c96f55669ba3829c4ba245fb717b2b0a70ec5f9fe79",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F12_A_AREA_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "12a75ad68184cb4ce040de4f864bdfc11636c80326c0f4b352b85555ac3944e3",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "59eb55c4175c35d859a4ac6c4bf1dd25730343087a0fbfdf49561ec578d3d24e",
+        "original_prompt_utf8_sha256": "d1452e648b2bc43e38d589818f08b1aafe79a1c65d201c93b3a7c5e0c46e6dad",
+        "original_prompt_formatted_sha256": "5b0010e2be07ba027b61885636860304ad1d38e0ae8741f94a07a103fe196020",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F13_C1_Baseline_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "a1bfa94f4ef74aad821070d343e90cb03f2ee5014b7bcda703076864c83ce70f",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "128ac7d15c78db9f282b5d55f85d01b06baf4228d2fab122897c1aca52ec1263",
+        "original_prompt_utf8_sha256": "9cc3a55279dd36839b322e24bb53572b33cc36520a272d350337a1acecb0e02e",
+        "original_prompt_formatted_sha256": "ade824ede291f23848e7a6f4b973e2d7bf388deb79399c8ed772463d9243bfb9",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F14_C1_Baseline_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "547415b950ba30979236c7459fa152a7b7487711d5a56b049aa773deb02d19e3",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "b54c12b2c52fe0fcb12d4f47d52890016220b9880463d2b65d72e26e2775c446",
+        "original_prompt_utf8_sha256": "f040e3d494a4862baf01974dcb8d7f4de1cea6d6f99667a73b7b38e249d4fc63",
+        "original_prompt_formatted_sha256": "3aedde35dd10be8e134d91627d938000512ce4f0932a0fd8f7cfe4fba9943ad0",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F15_C1_Baseline_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "8b35365c33c5ffadd50fa9512e9caacf533cffefb63bada6bbea740d95722367",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "6d213d2b92b9e01b2a1c557dce97befb4ced5db8a75bfb984f96b3bba99975f9",
+        "original_prompt_utf8_sha256": "b5902b06e70d78782df8b966dc36efc65fe80341a5350477c56dfe48517f0663",
+        "original_prompt_formatted_sha256": "2e59920c107d56bd85699a9bffb60cbac6f423b9013e6e31bebe0bb692e683bd",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F16_C1_COUPLE_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "2b865b9c18691141b00a6f5d6f53e4f2d52e758bb2c38215c73e11a566c31ddb",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "440125296dd85b01e42029ca08ffcd060c0e55edf71f18d3d28b415d6189d743",
+        "original_prompt_utf8_sha256": "edce0c44bfac09d320a11b5e168bfb2575080093b64b79d1845926e43d464601",
+        "original_prompt_formatted_sha256": "7149d5f07d1229afa7760edc383fc55d127363801df392449ce730a6f7b5af21",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F17_C1_COUPLE_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "6f0bc51d3c1075a0f3b241d0bc3dc6602dc3368cac771f1566a7abeca38899cd",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "ef2ce7342bd3c73e2e34a4732e84622c5353e0d00520a1e37bb7e1fb54269eb7",
+        "original_prompt_utf8_sha256": "a6acab88df2e629f56a4aac8e80c47dc573e9b4fb02e2dcf72318f73ebc9e105",
+        "original_prompt_formatted_sha256": "282ed06242103cbdec5de19e7fec69775cc0c6c8218d46480d63ea585c580aef",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F18_C1_COUPLE_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "3e68d9a52bf86c3ce1f11c4afd9b5a70d4344a7b4a06f49ec35cc1e53aa2d87a",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "a2d0af71d50b66f57801a226d245bc3608ebaa43375bf1762c9285209a88a2a4",
+        "original_prompt_utf8_sha256": "7317d655d510ddd4bb966eea09e1ea4345187cb010ec7437a5b59f63a94822ed",
+        "original_prompt_formatted_sha256": "1a45a0c56c45278bf1f8727714ebed7ca5810a65d3de18804e0a2be9d4241629",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F19_C1_MASK_S001_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "3a2a332c26a06616afe3b22bb7b80500af35ab0aeb18a1319ff0d6c2b083859d",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "86cbc58164ce3a2cc121cfe0a5c3ad47c9b1a0959d3e6b2890fd89ad2397dabd",
+        "original_prompt_utf8_sha256": "8a207d83f9353fd855ea03d800f48c8bd7dde2a362203260c7095b91cf82b60a",
+        "original_prompt_formatted_sha256": "05ad767bc2d5a20ddacbae43a9c9e5b49cb44c12f8648cdefbdceaecf4f4c853",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F20_C1_MASK_S025_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "4fa0df8cf0badf0d73014d6312b5e50811ca0795dcc1ca915dd3a1be61d0408f",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "f85a7afabe80a5522ffe66ff6d50fbfdf7db852b167cc3d2b79d615636543c6a",
+        "original_prompt_utf8_sha256": "94686b11fc7fb8d3ea0631693a862b5c598224c35e35a7448b1e9344a3857783",
+        "original_prompt_formatted_sha256": "ac805ee60ea5b46a0673c4a677476fa2d14e88bbb90f43f26f427185482e9b6a",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/archive/run_configs_21/F21_C1_MASK_S050_api.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_098",
+          "sha256": "008ee0f6e1205b6596ced69ac85111939b4bbe076f422b3aa636baa894c12751"
+        }
+      ],
+      "published_sha256": "ba74b4e3f7c63d8efdef54e6ce1c95ed97cb1f687b9b1ebc6de43bae452d2c42",
+      "change": "Extract actual prompt graph; output save directory de-identified; computational inputs unchanged.",
+      "diagnostic_evidence": {
+        "source_png_sha256": "781ea3889f3631d0ebf6f1a1274bc345883a7f08549b2fd18c9847cb50860b72",
+        "original_prompt_utf8_sha256": "0cfaa61bca338949d438a8edd68821dc046522f64f3caafaa3b31c6d42706443",
+        "original_prompt_formatted_sha256": "366e24e5f232dc27a149b5c88d8be47e563bcaa84550fb3916c8067068b6cf95",
+        "output_fields_changed": [
+          "$[\"8\"].inputs.filename_prefix",
+          "$[\"9\"].inputs.filename_prefix",
+          "$[\"17\"].inputs.filename_prefix"
+        ],
+        "computational_inputs_unchanged": true
+      }
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-rdp03-unified-input/LICENSE",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-rdp03-unified-input/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_099",
+          "sha256": "c4b4e90e31d7b458aae21d8efd9ae0ba636f6ff7eea1f343889c471087961f30"
+        }
+      ],
+      "published_sha256": "c4b4e90e31d7b458aae21d8efd9ae0ba636f6ff7eea1f343889c471087961f30",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-rdp03-unified-input/nodes.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_100",
+          "sha256": "55fd612b6e7f4f6e8ede6aed27b4a92b31c7cffcfd25df8de3b190bac0f8ee6c"
+        }
+      ],
+      "published_sha256": "55fd612b6e7f4f6e8ede6aed27b4a92b31c7cffcfd25df8de3b190bac0f8ee6c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-rdp03-unified-input/prompt_setup.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_101",
+          "sha256": "9e18f9607760d5e954fb231e131764ed774725212577ea818a7aaaf715c28b91"
+        }
+      ],
+      "published_sha256": "9e18f9607760d5e954fb231e131764ed774725212577ea818a7aaaf715c28b91",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v02/LICENSE",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v02/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_102",
+          "sha256": "83fa85127cc25c013027ba49ce78c956d15c5b261f8bcf60d1fa3d6f243ed33e"
+        }
+      ],
+      "published_sha256": "83fa85127cc25c013027ba49ce78c956d15c5b261f8bcf60d1fa3d6f243ed33e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v02/core.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_103",
+          "sha256": "dad88d806021e993e020feed730f268ec0a65fc3d8b58dc39943cfb8fe4e0d11"
+        }
+      ],
+      "published_sha256": "dad88d806021e993e020feed730f268ec0a65fc3d8b58dc39943cfb8fe4e0d11",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v02/nodes.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_104",
+          "sha256": "56559c970759b9ad2e2c3827b3df6e1f4b978f207282132ab63abcb3ffddee29"
+        }
+      ],
+      "published_sha256": "f93cfcdcf646aa813a40394b26f286d123b3fb6fa80f6187b08649b961e189d3",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v02/tests/test_core.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_105",
+          "sha256": "04f91aeaa084ccd633759c66f6fcea1cd494ed52889503b8b392cc915c9a37a8"
+        }
+      ],
+      "published_sha256": "04f91aeaa084ccd633759c66f6fcea1cd494ed52889503b8b392cc915c9a37a8",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v03/LICENSE",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v03/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_106",
+          "sha256": "b7b809791189435054417bd140e77af69a7a1b29a689c14ca012cf89b8e59d4b"
+        }
+      ],
+      "published_sha256": "b7b809791189435054417bd140e77af69a7a1b29a689c14ca012cf89b8e59d4b",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v03/core.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_107",
+          "sha256": "95a5e42e107bcf33401c62d2fed22db643879623ec499db2a5beaa91664e76e7"
+        }
+      ],
+      "published_sha256": "95a5e42e107bcf33401c62d2fed22db643879623ec499db2a5beaa91664e76e7",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v03/nodes.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_108",
+          "sha256": "b324a14e73165120c391f858be558dc59cfcc4ba3a61aa5c86354194767f3598"
+        }
+      ],
+      "published_sha256": "4847c9a2e9df6d480f484e013295e0c38a2c6e172ed7ac19e7f65dab418084e9",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "3_attention_diagnostics/custom_nodes/comfyui-regional-attention-pair-v03/tests/test_core.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_109",
+          "sha256": "864ed3025b5407bda3fa6d8f295d6442f1fd00fb9cb68ea010353a3e2b9bbe6e"
+        }
+      ],
+      "published_sha256": "864ed3025b5407bda3fa6d8f295d6442f1fd00fb9cb68ea010353a3e2b9bbe6e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/tests/historical_prompt_cases.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_110",
+          "sha256": "ede1cf17430a8f1cb8222465f4f2dcdd3c0c84ab0b404434cee73bfbfc610e31"
+        }
+      ],
+      "published_sha256": "79e11112704dd16cbb85a10fe13754e66f821e4876a86ad3092bbd0a7ca07619",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "3_attention_diagnostics/tests/test_auto_encode.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_111",
+          "sha256": "bf9d0e7dc299ab463a4b99ede0765e4815ae8cd9e918b2437bd4444784c92e26"
+        }
+      ],
+      "published_sha256": "bf9d0e7dc299ab463a4b99ede0765e4815ae8cd9e918b2437bd4444784c92e26",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/tests/test_prompt_setup.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_112",
+          "sha256": "28265d6409ead9008e45f209a8efa7c0e577f21c991100f5332f4183c2cb7408"
+        }
+      ],
+      "published_sha256": "28265d6409ead9008e45f209a8efa7c0e577f21c991100f5332f4183c2cb7408",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/tests/validate_comfy_no_generation.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_113",
+          "sha256": "1e5176b34d2ab1ec9785f7c7536cac09bcb7acb3c461d8bdf8d7b6741efaef86"
+        }
+      ],
+      "published_sha256": "149d7f83c75d9e74afd22988256e55d9adadc34bcad8cdef0c8932ae0057b4ef",
+      "change": "Portable entry points or de-identified output/source references; evaluation or computation rules preserved."
+    },
+    {
+      "path": "3_attention_diagnostics/tools/compare_rgb.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_114",
+          "sha256": "75784048fdac47bf35864f06eeb8181093aded97d99bdcd6eff8c0f1890c5458"
+        }
+      ],
+      "published_sha256": "75784048fdac47bf35864f06eeb8181093aded97d99bdcd6eff8c0f1890c5458",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/workflows/RDP03_Unified_TwoCharacter_v1.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_115",
+          "sha256": "f1ae4f7a98a06152608e89c95c029a82e6049e0410cbd97b2db5f1a71711aad3"
+        }
+      ],
+      "published_sha256": "f1ae4f7a98a06152608e89c95c029a82e6049e0410cbd97b2db5f1a71711aad3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "3_attention_diagnostics/workflows/RDP03_Unified_TwoCharacter_v1_api.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_116",
+          "sha256": "a42b8e1c01dc20f540d8d969645ae1702ab83ab74365d809c7b5e8fcfc1eb419"
+        }
+      ],
+      "published_sha256": "a42b8e1c01dc20f540d8d969645ae1702ab83ab74365d809c7b5e8fcfc1eb419",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "fef6a350150e7708bea89a84ef82039f47b02b408eb805a888de00946527754f",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-bgcolour/LICENSE",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_117",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ],
+      "published_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-bgcolour/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_118",
+          "sha256": "9a7a46c9d12dfd4768789e660b66aaa9b93a17b5f7f5565f68edaf9217c12d94"
+        }
+      ],
+      "published_sha256": "9a7a46c9d12dfd4768789e660b66aaa9b93a17b5f7f5565f68edaf9217c12d94",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-bgcolour/bgcolour.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_119",
+          "sha256": "305404399329d11217a9d55a9ba4157c3e7f5e70b45fcd8132c873c37c52f46d"
+        }
+      ],
+      "published_sha256": "305404399329d11217a9d55a9ba4157c3e7f5e70b45fcd8132c873c37c52f46d",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-bgcolour/nodes.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_120",
+          "sha256": "c8b1e0071481200c72f21f7ae1cc98035506d1a2e90293b9d0f8fceff9c4c146"
+        }
+      ],
+      "published_sha256": "c8b1e0071481200c72f21f7ae1cc98035506d1a2e90293b9d0f8fceff9c4c146",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-bgcolour/tests/test_bgcolour.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_121",
+          "sha256": "b19ecf3be1fe9701dd982c2983b57b2d1f0c6a9a70e558c729057422c9b21a59"
+        }
+      ],
+      "published_sha256": "b19ecf3be1fe9701dd982c2983b57b2d1f0c6a9a70e558c729057422c9b21a59",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/LICENSE",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_122",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ],
+      "published_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/__init__.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_123",
+          "sha256": "9a7a46c9d12dfd4768789e660b66aaa9b93a17b5f7f5565f68edaf9217c12d94"
+        }
+      ],
+      "published_sha256": "9a7a46c9d12dfd4768789e660b66aaa9b93a17b5f7f5565f68edaf9217c12d94",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/couple_regions.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_124",
+          "sha256": "ea3065a193044e28fb57d258b88c547b989744b14752a779fd05eb7546c76dd2"
+        }
+      ],
+      "published_sha256": "ea3065a193044e28fb57d258b88c547b989744b14752a779fd05eb7546c76dd2",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/layout.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_125",
+          "sha256": "ca77d3044176d88201586876e74cf51e972f8830cca8ae5553697811920e642a"
+        }
+      ],
+      "published_sha256": "ca77d3044176d88201586876e74cf51e972f8830cca8ae5553697811920e642a",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/nodes.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_126",
+          "sha256": "7d36ea387601d6d4aa83b451e88b2c7c5236773b146207f0d9c8d231e5533ae9"
+        }
+      ],
+      "published_sha256": "7d36ea387601d6d4aa83b451e88b2c7c5236773b146207f0d9c8d231e5533ae9",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/tests/test_couple_regions.py",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_127",
+          "sha256": "5fe9940fe40359b62695863bd668f54d83f140cd9547931ee526bb7e2ed13dd2"
+        }
+      ],
+      "published_sha256": "5fe9940fe40359b62695863bd668f54d83f140cd9547931ee526bb7e2ed13dd2",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "4_layout_anchoring/custom_nodes/comfyui-couple-layout-anchor/tests/test_layout.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_128",
+          "sha256": "e733d9ca99287d8c8ee8f013e3ecd56a3d6106631830eb0b23fc1e93bd9da01b"
+        }
+      ],
+      "published_sha256": "441e9ec5101065473e0cccf2954a19523fc071226013a1ec6da833c57169fde7",
+      "change": "Correct synthetic test identifiers to girlA/girlB; geometry and assertions unchanged."
+    },
+    {
+      "path": "4_layout_anchoring/workflows/COUPLE_Layout_Anchoring_Fixed_Colour.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_129",
+          "sha256": "4fcb914df92a7eddd8308b6709bbb796fa532c70f036f2f3eba92af02bdffdd1"
+        }
+      ],
+      "published_sha256": "e9632aa525eb0f30b47c804d4a75e8da70e7456b1bece92a1c0605cc04cdf60a",
+      "change": "Clean operation labels and output metadata; graph IDs, connections, shared inputs and computation settings preserved."
+    },
+    {
+      "path": "4_layout_anchoring/workflows/COUPLE_Layout_Anchoring_Preview_Colour.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_130",
+          "sha256": "31f801416bae3f978dd039b0db9ea27e4d999fd2c76af599869bb6387a5dcac1"
+        }
+      ],
+      "published_sha256": "a421b5d2427a2c508d58a44211e49e8fa28a9be46f076e03c0c9d45c9f4fb561",
+      "change": "Clean operation labels and output metadata; graph IDs, connections, shared inputs and computation settings preserved."
+    },
+    {
+      "path": "5_inputs_and_records/README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "16d4297549c9fdf6e017cc90cbc073befa616e8cde1c786623cdff4dccd029d2",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "5_inputs_and_records/experiment_configuration.md",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_131",
+          "sha256": "e8f6f1c084621f490816bc8f50bae05b60a3ac39bcd1c1bad44da286a42a09c4"
+        },
+        {
+          "alias": "artifact_132",
+          "sha256": "96f3be7a33a481a0688b6f6b8a97dc05dc01f4dc7cbfa3f63b8ae6249fa9c6f4"
+        },
+        {
+          "alias": "artifact_133",
+          "sha256": "96f3be7a33a481a0688b6f6b8a97dc05dc01f4dc7cbfa3f63b8ae6249fa9c6f4"
+        },
+        {
+          "alias": "artifact_134",
+          "sha256": "96f3be7a33a481a0688b6f6b8a97dc05dc01f4dc7cbfa3f63b8ae6249fa9c6f4"
+        },
+        {
+          "alias": "artifact_135",
+          "sha256": "96f3be7a33a481a0688b6f6b8a97dc05dc01f4dc7cbfa3f63b8ae6249fa9c6f4"
+        },
+        {
+          "alias": "artifact_136",
+          "sha256": "a912c3bcae6da52349c4bb9af890c7cb2e2a90259d55bc081f968c1ee7744686"
+        },
+        {
+          "alias": "artifact_137",
+          "sha256": "a912c3bcae6da52349c4bb9af890c7cb2e2a90259d55bc081f968c1ee7744686"
+        },
+        {
+          "alias": "artifact_138",
+          "sha256": "84aec1655d5de5fbf46c99670ddf0093f5b7f6e7c4706cf7ff3d3ed01ea8bfe5"
+        },
+        {
+          "alias": "artifact_139",
+          "sha256": "84aec1655d5de5fbf46c99670ddf0093f5b7f6e7c4706cf7ff3d3ed01ea8bfe5"
+        },
+        {
+          "alias": "artifact_140",
+          "sha256": "047daca3a39e5d82bdcd6c9b50a83f6f4a9ee9d8d0621eac58eaf6f60fcdcdd9"
+        },
+        {
+          "alias": "artifact_141",
+          "sha256": "047daca3a39e5d82bdcd6c9b50a83f6f4a9ee9d8d0621eac58eaf6f60fcdcdd9"
+        },
+        {
+          "alias": "artifact_142",
+          "sha256": "ecb41f15374bdee3abe9d95b57a7df09190a1748cf52ed219f38281d79caef16"
+        },
+        {
+          "alias": "artifact_143",
+          "sha256": "06488877ca6e6fe0e3e3a69562baf247ff9f55a2737fd5382ac5b8bae04ad1c2"
+        },
+        {
+          "alias": "artifact_144",
+          "sha256": "634cc41e01720eea631b7cba4af190c1eaaa802431a2aff9e786ea6a351cb66b"
+        },
+        {
+          "alias": "artifact_145",
+          "sha256": "19f620b073f6ab72b4cab13f688f5098272e3369fd51cdd3ac05028c56dc6bf5"
+        }
+      ],
+      "published_sha256": "b3d7caf6e24320fc05731aa3c67d8198fa0b43f1c7b7e5471a1ed1505c279323",
+      "change": "Deduplicate complete source prompt text and consolidate experiment settings; text hashes independently matched."
+    },
+    {
+      "path": "5_inputs_and_records/judgments/GPT_FIELDS.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "35fadf0e5285ef10d327b7020165219e69ba254bfd8604fffb9455eb215c9e51",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "5_inputs_and_records/judgments/HUMAN_FIELDS.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "bd05da1f65328ebfc0d184c94db4f7cd2fce26defbea73b785fe73e19f49a241",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "5_inputs_and_records/judgments/gpt_item_judgments.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_146",
+          "sha256": "9221241dc3b5ee40adcbf17c8258359605241737f9396840404dc74532c9619d"
+        },
+        {
+          "alias": "artifact_147",
+          "sha256": "8e725046cb82ad27f1cdab7fd7e9ce77f4f4ac65776ccba94785ec6df7425844"
+        },
+        {
+          "alias": "artifact_148",
+          "sha256": "832334bc5315a30af6b4ad0150addde8c0775fe72aceb6ed58ba4e7d66d00a42"
+        }
+      ],
+      "published_sha256": "9fb6789e6f2b2c8d4d0dceb7a9ead9b53297892e6c546b045b616735290e4db6",
+      "change": "Categorical projection using public IDs and existing structured person links; no raw free text, execution metadata or new judgments."
+    },
+    {
+      "path": "5_inputs_and_records/judgments/human_item_judgments.json",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "artifact_149",
+          "sha256": "61df2cea53383c9cba4f1977f3e233e8c44e3e5249af2060c75e06ef2c264d25"
+        },
+        {
+          "alias": "artifact_148",
+          "sha256": "832334bc5315a30af6b4ad0150addde8c0775fe72aceb6ed58ba4e7d66d00a42"
+        },
+        {
+          "alias": "artifact_150",
+          "sha256": "83780776383741602310a48e602f65be4548e0f48bd3472d82f986fd227f2788"
+        }
+      ],
+      "published_sha256": "b7e4ae35e125bda94556c51ea5d7df445148a2caed9ae0dbb7d045ad2f887ac1",
+      "change": "Categorical projection using public IDs and existing structured person links; no raw free text, execution metadata or new judgments."
+    },
+    {
+      "path": "5_inputs_and_records/seeds_50.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_151",
+          "sha256": "534e39b081a5810ac077ffc6892688762f61a6cea81346dd89a327d6046fdc7e"
+        }
+      ],
+      "published_sha256": "534e39b081a5810ac077ffc6892688762f61a6cea81346dd89a327d6046fdc7e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/DATA_DICTIONARY.md",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_152",
+          "sha256": "66123f0c0fac76b6c74fa47c6217ee1029b5bbda43ba35ffff3e89aa0a68283f"
+        }
+      ],
+      "published_sha256": "467273f2b89bc5d9c4e127a8b9e60a96233aaae8271ef8bafae9bb618da9db3a",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/README.md",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_153",
+          "sha256": "ec4eb997b59685a40b74ee498fc285fbc3fcc3708804ea4248fc5bc62dcbad1f"
+        }
+      ],
+      "published_sha256": "3cbdf64d35371499375e5b129be79314b2431f4207bc693d8530b10bcd93faca",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/README_zh-CN.md",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_154",
+          "sha256": "eb864c012d4ca748394e604bd82cd7bc49ab7da5aa4c0ecd2330a767bd0b29ce"
+        }
+      ],
+      "published_sha256": "4b9d11e612eff56d1952ad1fec5674e55a8a671ad2c0765f57508fb1b05cf4c4",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/VERIFICATION.md",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_155",
+          "sha256": "a4afb634bf024a5e83d8c2226de20cdc41f2db170e0662fe243cfed61536ea44"
+        }
+      ],
+      "published_sha256": "d3afea04bc2198559ae916a6cd966a0ae4b49762530d30278672c1c8ff89e3de",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/data/analysis_plan.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_156",
+          "sha256": "5b3b7e5f5ce622fc56c936382d135952688c37f7e67aa9bdaded6a7a1b4b8b34"
+        }
+      ],
+      "published_sha256": "5b3b7e5f5ce622fc56c936382d135952688c37f7e67aa9bdaded6a7a1b4b8b34",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/data/evaluation_master.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_147",
+          "sha256": "8e725046cb82ad27f1cdab7fd7e9ce77f4f4ac65776ccba94785ec6df7425844"
+        }
+      ],
+      "published_sha256": "229a20ccf17337668a4b2757dc47edc7b617c816c264ab400cdb0e3b8dce5797",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/data/experiment_a_pairs.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_157",
+          "sha256": "0b1694b4e93c35fb977c07aedfa6b4853bc6dcbc9793400fa32efafa96e49c66"
+        }
+      ],
+      "published_sha256": "1b36fa89a190f2daf319b71f9d510dcb8adbd984a10cfb35b2996409a504ce4f",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/data/experiment_c1_outcomes.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_158",
+          "sha256": "fb2e43b553744f6820eeb01ddb5019152568582fd95989b1c3d9c92ef79d0d0d"
+        }
+      ],
+      "published_sha256": "b31b1e5cd948b8abe65c99ba6b55234fbf6a484b1fddf175faf828c139633a78",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/data/method_pairs.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_159",
+          "sha256": "ba28984cf174fee985b97e5bedb538f27dfc866142ecc124154926049bcc947a"
+        }
+      ],
+      "published_sha256": "0ebc804fcf9d137aae74b6e99f8b5369a1c862b3cb9445ce41462ee881b20509",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/expected/experiment_a_statistics.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_160",
+          "sha256": "ada9969a99540b5e1f062de19ba078864b71f2dac36da380df426e880151d264"
+        }
+      ],
+      "published_sha256": "ada9969a99540b5e1f062de19ba078864b71f2dac36da380df426e880151d264",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/expected/experiment_c1_statistics.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_161",
+          "sha256": "bbd61c6b9ab6b515fbd602eb94700a6a75be60c7e94afc0fe9aa06d056b44f09"
+        }
+      ],
+      "published_sha256": "bbd61c6b9ab6b515fbd602eb94700a6a75be60c7e94afc0fe9aa06d056b44f09",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/expected/full50_image_states_1400.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_162",
+          "sha256": "818ad1e335bfb04c278b04c9f5ca47beb3ca14caf571504f6238812f4f5bb257"
+        }
+      ],
+      "published_sha256": "2ec9bc693aa4064debd874ea8ce872244c6a7c66cf816a1f321b452c678b79d0",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/expected/full50_paired_states_700.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_163",
+          "sha256": "c569bc0f34fe78d866927d279c4706e540b0b5499088e91446981ca2fe2180c1"
+        }
+      ],
+      "published_sha256": "3f955629eafb1fa905fab3e12884a3acbeaa38c34ccb27b2b6f6b113574d8aee",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/expected/full50_side_summary_28.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_164",
+          "sha256": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78"
+        }
+      ],
+      "published_sha256": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/expected/full50_transition_tables_14.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_165",
+          "sha256": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586"
+        }
+      ],
+      "published_sha256": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/expected/method_comparisons_32.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_166",
+          "sha256": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e"
+        }
+      ],
+      "published_sha256": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/package_manifest.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_167",
+          "sha256": "6d33d91b1384ec862bb5facb5fc0de6e23f551284f7f78d617eec3ed6c1d7f5e"
+        }
+      ],
+      "published_sha256": "6599914908a6b6a50a66394294f4364471f634320b14d5a51668a4a49ab3bc79",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_comparisons_12.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_168",
+          "sha256": "b6c72ba95e76c15d647cce197e2f53711e7cd86df4272ffc5504d93fbd7d51c0"
+        }
+      ],
+      "published_sha256": "b6c72ba95e76c15d647cce197e2f53711e7cd86df4272ffc5504d93fbd7d51c0",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_comparisons_12.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_169",
+          "sha256": "8696ce8a692ad129c2fcc5ac068e836e8fb59ec7bc4ced37235ddac1cf5e0470"
+        }
+      ],
+      "published_sha256": "8696ce8a692ad129c2fcc5ac068e836e8fb59ec7bc4ced37235ddac1cf5e0470",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_condition_summary_16.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_170",
+          "sha256": "450087fa8f562bdc2b4157748119316fea72111efee5132084b19ab740bd1fc1"
+        }
+      ],
+      "published_sha256": "450087fa8f562bdc2b4157748119316fea72111efee5132084b19ab740bd1fc1",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_condition_summary_16.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_171",
+          "sha256": "18b454a54d25f208f46ea2f7ea0d619a8058e7cbeee08a8c21aac7921e7b6667"
+        }
+      ],
+      "published_sha256": "18b454a54d25f208f46ea2f7ea0d619a8058e7cbeee08a8c21aac7921e7b6667",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_pair_eligibility_600.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_172",
+          "sha256": "3124ba2abed06ce602fedb01be03ef75aa0f637446b8dc41ede771427e27f10f"
+        }
+      ],
+      "published_sha256": "bc42be5e7136097f30768b37e6ff8064ee26ad0437e57f0899f5f60888d5b6f5",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_pair_eligibility_600.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_173",
+          "sha256": "b1e5203b2df2e812f6f768accdf9d181cf8ff1072fb2ad0531ea91c11528060b"
+        }
+      ],
+      "published_sha256": "032a64f216b4d5bbd4547067a5dd774f5c77e9ecd24f87f45c30f6d9fb80502d",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/experiment_a_statistics.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_174",
+          "sha256": "2c1c60ceea6a4f8282ebcce36356ad7f1080765175a66760a9b0e0139b911379"
+        }
+      ],
+      "published_sha256": "2c1c60ceea6a4f8282ebcce36356ad7f1080765175a66760a9b0e0139b911379",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_c1_conditions_2.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_175",
+          "sha256": "5812734e7e9b243267a5bca06c57de16ea3b6621630ce3ce798fe9c64599f384"
+        }
+      ],
+      "published_sha256": "5812734e7e9b243267a5bca06c57de16ea3b6621630ce3ce798fe9c64599f384",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_c1_conditions_2.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_176",
+          "sha256": "e998c1b2b79ca8ead8e1ccabff41f110258e2ff9c5b0a4e23919d761cd558781"
+        }
+      ],
+      "published_sha256": "e998c1b2b79ca8ead8e1ccabff41f110258e2ff9c5b0a4e23919d761cd558781",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/experiment_c1_image_eligibility_100.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_177",
+          "sha256": "06445120c9d3a7e1c39e81317e89f3b39a29d9185c7d42e70377984d64c49a61"
+        }
+      ],
+      "published_sha256": "90e7da0270e898c573458b9637e6df5cdde963264cd25a86271c74e43d14fe1e",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/experiment_c1_image_eligibility_100.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_178",
+          "sha256": "ba9dd0f4d596910a08c23cbc9c6ef71bcef93ca7fe1bb1c14c961bcfdafd232e"
+        }
+      ],
+      "published_sha256": "63f6673cbb09f129ce81f0d48fda6341822e83b2de4b7c1d4197873f19fd1bfc",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/experiment_c1_statistics.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_179",
+          "sha256": "adefef7582a69d9ce02a72e42e972355ee5eac8130b8c415e54bd5db9580974b"
+        }
+      ],
+      "published_sha256": "adefef7582a69d9ce02a72e42e972355ee5eac8130b8c415e54bd5db9580974b",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/full50_image_states_1400.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_180",
+          "sha256": "811664237a8d74a37aebe62534104e98d6ea115854683dafb3994d3f013535e4"
+        }
+      ],
+      "published_sha256": "ba65e149026d3fb9469ebf244ef69a41ca7ff43a9b04768233d6921cbc5e41ef",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/full50_image_states_1400.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_181",
+          "sha256": "818ad1e335bfb04c278b04c9f5ca47beb3ca14caf571504f6238812f4f5bb257"
+        }
+      ],
+      "published_sha256": "26e5feb32cdf0e9493b842e848130b167fb9ce3a597b232495030b228dc7179e",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/full50_paired_states_700.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_182",
+          "sha256": "46bff097ececdc7b4244154fbdf4cfe483fdf58a823182bd1afc83a968a098c7"
+        }
+      ],
+      "published_sha256": "4107b6354fe77a12fae91e32d6222be01ef5ea6e3a0229246a29669b2006c840",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/full50_paired_states_700.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_183",
+          "sha256": "c569bc0f34fe78d866927d279c4706e540b0b5499088e91446981ca2fe2180c1"
+        }
+      ],
+      "published_sha256": "e71ad26ada95418e48a1b98d2057d67266124805bd35c71ced76ea6f2f29ed5b",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/full50_side_summary_28.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_184",
+          "sha256": "2012611fe924ec032032c1a91a5e57c636d641f80958ae1fa6cffe8e5bf555f3"
+        }
+      ],
+      "published_sha256": "2012611fe924ec032032c1a91a5e57c636d641f80958ae1fa6cffe8e5bf555f3",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/full50_side_summary_28.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_185",
+          "sha256": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78"
+        }
+      ],
+      "published_sha256": "90bea7e1d03c70ea3f7a9ce48773a0ae614b160cac05d8d6be6bc6e7d53b0b78",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/full50_transition_tables_14.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_186",
+          "sha256": "44d67c3b250e0952ef7bfb4324d46e9994be410fc8b279da721a34d80f50c65c"
+        }
+      ],
+      "published_sha256": "44d67c3b250e0952ef7bfb4324d46e9994be410fc8b279da721a34d80f50c65c",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/full50_transition_tables_14.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_187",
+          "sha256": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586"
+        }
+      ],
+      "published_sha256": "d9551dbb1f650cb4899f23551cc086b19264d3dd99a125553b82f8fb8e479586",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/holm_correction_trace_46.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_188",
+          "sha256": "c73833376e6c48351e2da9c2dc6412b92038b2eb247f2eebbc552f3b08130e00"
+        }
+      ],
+      "published_sha256": "c73833376e6c48351e2da9c2dc6412b92038b2eb247f2eebbc552f3b08130e00",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/holm_correction_trace_46.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_189",
+          "sha256": "936b73b82957ed45b9f31ff0a35c89a86c443e6c17d48f18362c815298782ceb"
+        }
+      ],
+      "published_sha256": "936b73b82957ed45b9f31ff0a35c89a86c443e6c17d48f18362c815298782ceb",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/method_comparisons_32.csv",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_190",
+          "sha256": "bc2700a9d0a8280911383702d2b4c28ed551994cd8fcf30d0667675170ef3307"
+        }
+      ],
+      "published_sha256": "bc2700a9d0a8280911383702d2b4c28ed551994cd8fcf30d0667675170ef3307",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/method_comparisons_32.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_191",
+          "sha256": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e"
+        }
+      ],
+      "published_sha256": "fc306f5be9ca3b92b83b13c95e2c7e99d18cc513d053bab16e76af5f0831985e",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/method_pair_eligibility_1600.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_192",
+          "sha256": "b4bc75c0b0f717803177ef27ff8e735a87dea74df50e41fdad936d73e397f761"
+        }
+      ],
+      "published_sha256": "12b2d7a3cd21335c5acc53acf42b09f7b38794262246ad7c8af5b3c89ceaba48",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/method_pair_eligibility_1600.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_193",
+          "sha256": "6ee52b511e6ec6c257b6053abf30f255b35c53c3a3d92e68b262e1b36b713dda"
+        }
+      ],
+      "published_sha256": "dc3f8eb5a191f5368dad16851072f2013f27a20f1b91b5d8c3c2e6beb0986875",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/method_pairs_reconstructed_700.csv",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_194",
+          "sha256": "b556ec078a79c1d986889b4436fe237fe07fb65c9a1e0d1816e5fdba2a1a58f9"
+        }
+      ],
+      "published_sha256": "6f210dca4c049912e60d835c657fcd0034752e59a86aaf1d79c4c635ae70d39d",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/method_pairs_reconstructed_700.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_195",
+          "sha256": "42c3ec1a54ae2d4af8f26418612465fe095a5e9a57f108face2f6d409237d9db"
+        }
+      ],
+      "published_sha256": "20737c0721584cb49ea0153bd7b2638a95fbb9635161720e9b7c80c70c309c42",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/results/statistical_conventions.json",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_196",
+          "sha256": "8ec13767173d7be130096f6d5d9a1f7469bf31a7710a8e29c24d04e95172e996"
+        }
+      ],
+      "published_sha256": "8ec13767173d7be130096f6d5d9a1f7469bf31a7710a8e29c24d04e95172e996",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "6_statistics/results/validation_report.json",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_197",
+          "sha256": "699a373028c763153f49247e46205332f7b58ca9d741f6e1c71c59472e18b3f8"
+        }
+      ],
+      "published_sha256": "18d26de74c7a8826d62ae4f355e8349a55845de63886a42159c226a85d25207a",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "6_statistics/scripts/reproduce_statistics.py",
+      "category": "adapted",
+      "sources": [
+        {
+          "alias": "artifact_198",
+          "sha256": "4e78330c32d4f5e9e12a65478b17f7304e5a6f4798240a9d37095c88f362b5c3"
+        }
+      ],
+      "published_sha256": "1b2f4bd9b185eadd06340dc0fc77f4390a67ad8391a100f34b69d68ae5008c14",
+      "change": "Public identifier mapping and removal of private execution/source metadata; numerical rules and scientific results preserved; hashes refreshed."
+    },
+    {
+      "path": "CITATION.cff",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "0736ca4d579fbc18b46eb20583faae16b41dc3fcd72d9f6d94170352c69b5ef3",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "ENVIRONMENT.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "a462afd6e84d931e7472e0e08554b0f4477e1967e01826bab400fb8f0787972d",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "LICENSE",
+      "category": "verbatim",
+      "sources": [
+        {
+          "alias": "artifact_199",
+          "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+        }
+      ],
+      "published_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "change": "Byte-identical copy of the registered source."
+    },
+    {
+      "path": "LICENSE-DATA",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "9b467f59873a9f4b4345afe4fb1d1e37b91184baeebb424a4c45c3a04e7d07bf",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "NOTICE.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "a78d75a16e5c56e162f54547d65fb59c4448c264f0e3be6238f601dcdf23b254",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "PROVENANCE.json",
+      "category": "new",
+      "sources": [],
+      "published_sha256": null,
+      "change": "New public documentation or packaging metadata.",
+      "hash_note": "Recorded by the root hash list or excluded to avoid self-reference."
+    },
+    {
+      "path": "README.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "676d5b0f91db840ea49e707563641bb8a90dbb96912ef0f978705ab94473aed2",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "README_zh-CN.md",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "a7f327cdc76886aa2ede061f89afcd0b4b00dd0386063714f5aae22f5da73b7f",
+      "change": "New public documentation or packaging metadata."
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "category": "new",
+      "sources": [],
+      "published_sha256": null,
+      "change": "New public documentation or packaging metadata.",
+      "hash_note": "Recorded by the root hash list or excluded to avoid self-reference."
+    },
+    {
+      "path": "requirements.txt",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "3a66c1e3e65d276305f2ab3d6469b090a02394c920fab127861f24541f1657d5",
+      "change": "New public documentation or packaging metadata."
+    }
+  ]
+}

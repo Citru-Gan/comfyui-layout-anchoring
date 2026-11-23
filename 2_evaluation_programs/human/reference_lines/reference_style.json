@@ -1,0 +1,28 @@
+{
+  "version": "R3-reference-candidate-0.2",
+  "status": "candidate_not_frozen",
+  "canvas_size": [
+    512,
+    512
+  ],
+  "odd_rgb": [
+    0,
+    255,
+    255
+  ],
+  "even_rgb": [
+    255,
+    0,
+    255
+  ],
+  "stroke_width_px": 2,
+  "inset_gap_px": 1,
+  "dash_on_px": 8,
+  "dash_off_px": 6,
+  "dash_phase": "reset_each_edge_at_smaller_coordinate",
+  "corner_rule": "union_of_horizontal_and_vertical_strokes",
+  "draw_order": "all_odd_regions_then_all_even_regions",
+  "antialias": false,
+  "image_labels": false,
+  "outside_shading": false
+}

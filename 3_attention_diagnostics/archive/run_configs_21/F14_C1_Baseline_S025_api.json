@@ -1,0 +1,147 @@
+{
+  "1": {
+    "inputs": {
+      "ckpt_name": "Illustrious\\WAI_v17_illustrious.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "WAI v17 · original checkpoint"
+    }
+  },
+  "2": {
+    "inputs": {
+      "text": "2girls, simple background, white background, looking at viewer, ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)",
+      "global_terms": "white background",
+      "x_terms": "red hair, green eyes, brown scarf, blue sweater",
+      "y_terms": "blue hair, brown eyes, green scarf, red sweater",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "RDP02EncodeBaseline",
+    "_meta": {
+      "title": "01 · Baseline · one real branch / 9 phrase queries"
+    }
+  },
+  "3": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "PCLazyTextEncode",
+    "_meta": {
+      "title": "PC negative · empty prompt"
+    }
+  },
+  "4": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "1024 × 1024 · batch 1"
+    }
+  },
+  "5": {
+    "inputs": {
+      "seed": 55019264314105,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "query_chunk": 256,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "3",
+        0
+      ],
+      "latent_image": [
+        "4",
+        0
+      ],
+      "context": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "RDP02Sampler",
+    "_meta": {
+      "title": "S025 | seed 55019264314105 | Baseline | collect"
+    }
+  },
+  "6": {
+    "inputs": {
+      "samples": [
+        "5",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Decode original generated image"
+    }
+  },
+  "7": {
+    "inputs": {
+      "alpha": 0.5,
+      "save_diagnostics": true,
+      "output_prefix": "C1_S025_Baseline",
+      "images": [
+        "6",
+        0
+      ],
+      "heatmaps": [
+        "5",
+        1
+      ]
+    },
+    "class_type": "RDP02Analyze",
+    "_meta": {
+      "title": "S025 | Baseline | 9 phrase overlays"
+    }
+  },
+  "8": {
+    "inputs": {
+      "filename_prefix": "RDPair_v02/C1_S025_Baseline_original",
+      "images": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save original · collection run"
+    }
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "RDPair_v02/C1_S025_Baseline_overlays",
+      "images": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save 9 overlays"
+    }
+  }
+}

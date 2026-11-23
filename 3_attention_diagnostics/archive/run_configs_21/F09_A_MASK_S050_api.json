@@ -1,0 +1,259 @@
+{
+  "1": {
+    "inputs": {
+      "ckpt_name": "Illustrious\\WAI_v17_illustrious.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "WAI v17 | original model"
+    }
+  },
+  "2": {
+    "inputs": {
+      "mode": "MASK",
+      "text": "2girls, simple background, white background, standing side by side, looking at viewer, AND ((girA:1.1), (standing on the left:1.2), red hair, green eyes, brown scarf, blue sweater) MASK(0.00 0.50, 0.00 1.00, 1.00) AND ((girB:1.1), (standing on the right:1.2), blue hair, brown eyes, green scarf, red sweater) MASK(0.50 1.00, 0.00 1.00, 1.00)",
+      "global_terms": "white background",
+      "x_terms": "red hair, green eyes, brown scarf, blue sweater",
+      "y_terms": "blue hair, brown eyes, green scarf, red sweater",
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "RDP03Encode",
+    "_meta": {
+      "title": "MASK | actual token / branch mapping"
+    }
+  },
+  "3": {
+    "inputs": {
+      "text": "",
+      "start": 0.0,
+      "end": 1.0,
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "PCTextEncodeWithRange",
+    "_meta": {
+      "title": "Empty negative | native PC encoding"
+    }
+  },
+  "4": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "1024 x 1024 | batch 1"
+    }
+  },
+  "5": {
+    "inputs": {
+      "seed": 632408781556952,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "query_chunk": 256,
+      "model": [
+        "1",
+        0
+      ],
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "3",
+        0
+      ],
+      "latent_image": [
+        "4",
+        0
+      ],
+      "context": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "RDP03Sampler",
+    "_meta": {
+      "title": "COLLECT | A_MASK_S50"
+    }
+  },
+  "6": {
+    "inputs": {
+      "samples": [
+        "5",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Checkpoint VAE"
+    }
+  },
+  "7": {
+    "inputs": {
+      "alpha": 0.5,
+      "save_diagnostics": true,
+      "output_prefix": "A_MASK_S50",
+      "images": [
+        "6",
+        0
+      ],
+      "heatmaps": [
+        "5",
+        1
+      ]
+    },
+    "class_type": "RDP03Analyze",
+    "_meta": {
+      "title": "9 phrase maps | diagnostics + raw arrays"
+    }
+  },
+  "8": {
+    "inputs": {
+      "filename_prefix": "RDPair_v03/A_MASK_S50_original",
+      "images": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "COLLECTED generated image"
+    }
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "RDPair_v03/A_MASK_S50_overlays",
+      "images": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Nine phrase heatmaps"
+    }
+  },
+  "11": {
+    "inputs": {
+      "ckpt_name": "Illustrious\\WAI_v17_illustrious.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "WAI v17 | original model"
+    }
+  },
+  "12": {
+    "inputs": {
+      "text": "2girls, simple background, white background, standing side by side, looking at viewer, AND ((girA:1.1), (standing on the left:1.2), red hair, green eyes, brown scarf, blue sweater) MASK(0.00 0.50, 0.00 1.00, 1.00) AND ((girB:1.1), (standing on the right:1.2), blue hair, brown eyes, green scarf, red sweater) MASK(0.50 1.00, 0.00 1.00, 1.00)",
+      "start": 0.0,
+      "end": 1.0,
+      "clip": [
+        "11",
+        1
+      ]
+    },
+    "class_type": "PCTextEncodeWithRange",
+    "_meta": {
+      "title": "Native PC positive | identical historical text"
+    }
+  },
+  "13": {
+    "inputs": {
+      "text": "",
+      "start": 0.0,
+      "end": 1.0,
+      "clip": [
+        "11",
+        1
+      ]
+    },
+    "class_type": "PCTextEncodeWithRange",
+    "_meta": {
+      "title": "Empty negative | native PC encoding"
+    }
+  },
+  "14": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "1024 x 1024 | batch 1"
+    }
+  },
+  "15": {
+    "inputs": {
+      "seed": 632408781556952,
+      "steps": 30,
+      "cfg": 5.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "11",
+        0
+      ],
+      "positive": [
+        "12",
+        0
+      ],
+      "negative": [
+        "13",
+        0
+      ],
+      "latent_image": [
+        "14",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "CONTROL | identical seed/settings"
+    }
+  },
+  "16": {
+    "inputs": {
+      "samples": [
+        "15",
+        0
+      ],
+      "vae": [
+        "11",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "Checkpoint VAE"
+    }
+  },
+  "17": {
+    "inputs": {
+      "filename_prefix": "RDPair_v03/A_MASK_S50_control",
+      "images": [
+        "16",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "NATIVE CONTROL generated image"
+    }
+  }
+}

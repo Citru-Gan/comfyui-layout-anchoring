@@ -1,0 +1,1002 @@
+[
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S030",
+    "condition": "COUPLE",
+    "seed_list_item": 30,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S022",
+    "condition": "MASK",
+    "seed_list_item": 22,
+    "composition": "invalid",
+    "attribute": null,
+    "spatial": null,
+    "included": false,
+    "exclusion_reason": "composition_invalid"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S030",
+    "condition": "MASK",
+    "seed_list_item": 30,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S009",
+    "condition": "MASK",
+    "seed_list_item": 9,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S023",
+    "condition": "COUPLE",
+    "seed_list_item": 23,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S029",
+    "condition": "MASK",
+    "seed_list_item": 29,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S045",
+    "condition": "COUPLE",
+    "seed_list_item": 45,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S002",
+    "condition": "COUPLE",
+    "seed_list_item": 2,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S001",
+    "condition": "COUPLE",
+    "seed_list_item": 1,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S021",
+    "condition": "MASK",
+    "seed_list_item": 21,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S044",
+    "condition": "COUPLE",
+    "seed_list_item": 44,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S024",
+    "condition": "COUPLE",
+    "seed_list_item": 24,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S031",
+    "condition": "COUPLE",
+    "seed_list_item": 31,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S009",
+    "condition": "COUPLE",
+    "seed_list_item": 9,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S033",
+    "condition": "COUPLE",
+    "seed_list_item": 33,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S012",
+    "condition": "MASK",
+    "seed_list_item": 12,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S040",
+    "condition": "COUPLE",
+    "seed_list_item": 40,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S026",
+    "condition": "COUPLE",
+    "seed_list_item": 26,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S001",
+    "condition": "MASK",
+    "seed_list_item": 1,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S029",
+    "condition": "COUPLE",
+    "seed_list_item": 29,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S025",
+    "condition": "MASK",
+    "seed_list_item": 25,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S003",
+    "condition": "MASK",
+    "seed_list_item": 3,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S035",
+    "condition": "COUPLE",
+    "seed_list_item": 35,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S036",
+    "condition": "MASK",
+    "seed_list_item": 36,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S017",
+    "condition": "COUPLE",
+    "seed_list_item": 17,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S027",
+    "condition": "COUPLE",
+    "seed_list_item": 27,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S039",
+    "condition": "COUPLE",
+    "seed_list_item": 39,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S004",
+    "condition": "MASK",
+    "seed_list_item": 4,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S047",
+    "condition": "MASK",
+    "seed_list_item": 47,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S008",
+    "condition": "MASK",
+    "seed_list_item": 8,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S050",
+    "condition": "COUPLE",
+    "seed_list_item": 50,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S013",
+    "condition": "MASK",
+    "seed_list_item": 13,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S007",
+    "condition": "MASK",
+    "seed_list_item": 7,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S011",
+    "condition": "COUPLE",
+    "seed_list_item": 11,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S041",
+    "condition": "MASK",
+    "seed_list_item": 41,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S047",
+    "condition": "COUPLE",
+    "seed_list_item": 47,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S007",
+    "condition": "COUPLE",
+    "seed_list_item": 7,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S044",
+    "condition": "MASK",
+    "seed_list_item": 44,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S015",
+    "condition": "MASK",
+    "seed_list_item": 15,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S010",
+    "condition": "MASK",
+    "seed_list_item": 10,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S039",
+    "condition": "MASK",
+    "seed_list_item": 39,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S019",
+    "condition": "COUPLE",
+    "seed_list_item": 19,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S002",
+    "condition": "MASK",
+    "seed_list_item": 2,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S011",
+    "condition": "MASK",
+    "seed_list_item": 11,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S028",
+    "condition": "COUPLE",
+    "seed_list_item": 28,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S025",
+    "condition": "COUPLE",
+    "seed_list_item": 25,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S018",
+    "condition": "COUPLE",
+    "seed_list_item": 18,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S050",
+    "condition": "MASK",
+    "seed_list_item": 50,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S040",
+    "condition": "MASK",
+    "seed_list_item": 40,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S024",
+    "condition": "MASK",
+    "seed_list_item": 24,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S020",
+    "condition": "COUPLE",
+    "seed_list_item": 20,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S023",
+    "condition": "MASK",
+    "seed_list_item": 23,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S033",
+    "condition": "MASK",
+    "seed_list_item": 33,
+    "composition": "uncertain",
+    "attribute": null,
+    "spatial": null,
+    "included": false,
+    "exclusion_reason": "composition_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S014",
+    "condition": "COUPLE",
+    "seed_list_item": 14,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S008",
+    "condition": "COUPLE",
+    "seed_list_item": 8,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S042",
+    "condition": "COUPLE",
+    "seed_list_item": 42,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S037",
+    "condition": "COUPLE",
+    "seed_list_item": 37,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S014",
+    "condition": "MASK",
+    "seed_list_item": 14,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S020",
+    "condition": "MASK",
+    "seed_list_item": 20,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S016",
+    "condition": "COUPLE",
+    "seed_list_item": 16,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S046",
+    "condition": "MASK",
+    "seed_list_item": 46,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S022",
+    "condition": "COUPLE",
+    "seed_list_item": 22,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S043",
+    "condition": "MASK",
+    "seed_list_item": 43,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S012",
+    "condition": "COUPLE",
+    "seed_list_item": 12,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S045",
+    "condition": "MASK",
+    "seed_list_item": 45,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S031",
+    "condition": "MASK",
+    "seed_list_item": 31,
+    "composition": "invalid",
+    "attribute": null,
+    "spatial": null,
+    "included": false,
+    "exclusion_reason": "composition_invalid"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S005",
+    "condition": "MASK",
+    "seed_list_item": 5,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S006",
+    "condition": "COUPLE",
+    "seed_list_item": 6,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S010",
+    "condition": "COUPLE",
+    "seed_list_item": 10,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S048",
+    "condition": "MASK",
+    "seed_list_item": 48,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S017",
+    "condition": "MASK",
+    "seed_list_item": 17,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S026",
+    "condition": "MASK",
+    "seed_list_item": 26,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S038",
+    "condition": "MASK",
+    "seed_list_item": 38,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S038",
+    "condition": "COUPLE",
+    "seed_list_item": 38,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S027",
+    "condition": "MASK",
+    "seed_list_item": 27,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S028",
+    "condition": "MASK",
+    "seed_list_item": 28,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S018",
+    "condition": "MASK",
+    "seed_list_item": 18,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S049",
+    "condition": "MASK",
+    "seed_list_item": 49,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 1,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S004",
+    "condition": "COUPLE",
+    "seed_list_item": 4,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S019",
+    "condition": "MASK",
+    "seed_list_item": 19,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S032",
+    "condition": "COUPLE",
+    "seed_list_item": 32,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S015",
+    "condition": "COUPLE",
+    "seed_list_item": 15,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S036",
+    "condition": "COUPLE",
+    "seed_list_item": 36,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S013",
+    "condition": "COUPLE",
+    "seed_list_item": 13,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S032",
+    "condition": "MASK",
+    "seed_list_item": 32,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S003",
+    "condition": "COUPLE",
+    "seed_list_item": 3,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S021",
+    "condition": "COUPLE",
+    "seed_list_item": 21,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S048",
+    "condition": "COUPLE",
+    "seed_list_item": 48,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S006",
+    "condition": "MASK",
+    "seed_list_item": 6,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S042",
+    "condition": "MASK",
+    "seed_list_item": 42,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S043",
+    "condition": "COUPLE",
+    "seed_list_item": 43,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S035",
+    "condition": "MASK",
+    "seed_list_item": 35,
+    "composition": "valid",
+    "attribute": null,
+    "spatial": 0,
+    "included": false,
+    "exclusion_reason": "endpoint_uncertain"
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S037",
+    "condition": "MASK",
+    "seed_list_item": 37,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S005",
+    "condition": "COUPLE",
+    "seed_list_item": 5,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S049",
+    "condition": "COUPLE",
+    "seed_list_item": 49,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S034",
+    "condition": "COUPLE",
+    "seed_list_item": 34,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S016",
+    "condition": "MASK",
+    "seed_list_item": 16,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_MASK_S034",
+    "condition": "MASK",
+    "seed_list_item": 34,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S041",
+    "condition": "COUPLE",
+    "seed_list_item": 41,
+    "composition": "valid",
+    "attribute": 0,
+    "spatial": 0,
+    "included": true,
+    "exclusion_reason": null
+  },
+  {
+    "image_id": "IMG_C1_WAI17_COUPLE_S046",
+    "condition": "COUPLE",
+    "seed_list_item": 46,
+    "composition": "valid",
+    "attribute": 1,
+    "spatial": 1,
+    "included": true,
+    "exclusion_reason": null
+  }
+]

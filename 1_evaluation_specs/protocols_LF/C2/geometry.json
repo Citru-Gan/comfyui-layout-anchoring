@@ -1,0 +1,94 @@
+{
+  "interval_convention": "left-closed-right-open",
+  "image_size": [
+    512,
+    512
+  ],
+  "y": [
+    0,
+    1
+  ],
+  "conditions": {
+    "C2_25": {
+      "overlap_percent": 25,
+      "x_mask": [
+        0,
+        0.5
+      ],
+      "y_mask": [
+        0.375,
+        0.875
+      ],
+      "x_only": [
+        0,
+        192
+      ],
+      "overlap": [
+        192,
+        256
+      ],
+      "y_only": [
+        256,
+        448
+      ],
+      "unassigned": [
+        448,
+        512
+      ]
+    },
+    "C2_50": {
+      "overlap_percent": 50,
+      "x_mask": [
+        0,
+        0.5
+      ],
+      "y_mask": [
+        0.25,
+        0.75
+      ],
+      "x_only": [
+        0,
+        128
+      ],
+      "overlap": [
+        128,
+        256
+      ],
+      "y_only": [
+        256,
+        384
+      ],
+      "unassigned": [
+        384,
+        512
+      ]
+    },
+    "C2_75": {
+      "overlap_percent": 75,
+      "x_mask": [
+        0,
+        0.5
+      ],
+      "y_mask": [
+        0.125,
+        0.625
+      ],
+      "x_only": [
+        0,
+        64
+      ],
+      "overlap": [
+        64,
+        256
+      ],
+      "y_only": [
+        256,
+        320
+      ],
+      "unassigned": [
+        320,
+        512
+      ]
+    }
+  }
+}

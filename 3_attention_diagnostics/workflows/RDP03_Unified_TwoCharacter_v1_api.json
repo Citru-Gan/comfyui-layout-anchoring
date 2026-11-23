@@ -1,0 +1,1368 @@
+{
+  "prompt": {
+    "1": {
+      "class_type": "CheckpointLoaderSimple",
+      "inputs": {
+        "ckpt_name": "Illustrious\\WAI_v17_illustrious.safetensors"
+      },
+      "_meta": {
+        "title": "1. CHANGE MODEL (shared by both branches)"
+      }
+    },
+    "2": {
+      "class_type": "RDP03UnifiedAutoEncode",
+      "inputs": {
+        "clip": [
+          "1",
+          1
+        ],
+        "positive_text": "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)"
+      },
+      "_meta": {
+        "title": "2. PASTE COMPLETE PROMPT (auto mode + phrases)"
+      }
+    },
+    "3": {
+      "class_type": "PCTextEncodeWithRange",
+      "inputs": {
+        "text": "",
+        "start": 0.0,
+        "end": 1.0,
+        "clip": [
+          "1",
+          1
+        ]
+      },
+      "_meta": {
+        "title": "Shared empty negative"
+      }
+    },
+    "12": {
+      "class_type": "PCTextEncodeWithRange",
+      "inputs": {
+        "text": [
+          "2",
+          2
+        ],
+        "start": 0.0,
+        "end": 1.0,
+        "clip": [
+          "1",
+          1
+        ]
+      },
+      "_meta": {
+        "title": "Native encoding: same prompt automatically"
+      }
+    },
+    "4": {
+      "class_type": "EmptyLatentImage",
+      "inputs": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1
+      },
+      "_meta": {
+        "title": "Shared latent: 1024 x 1024 / batch 1"
+      }
+    },
+    "5": {
+      "class_type": "RDP03Sampler",
+      "inputs": {
+        "seed": [
+          "10",
+          0
+        ],
+        "steps": 30,
+        "cfg": 5.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "query_chunk": 256,
+        "model": [
+          "1",
+          0
+        ],
+        "positive": [
+          "2",
+          0
+        ],
+        "context": [
+          "2",
+          1
+        ],
+        "negative": [
+          "3",
+          0
+        ],
+        "latent_image": [
+          "4",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "RDP03: unchanged attention capture"
+      }
+    },
+    "15": {
+      "class_type": "KSampler",
+      "inputs": {
+        "seed": [
+          "10",
+          0
+        ],
+        "steps": 30,
+        "cfg": 5.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0,
+        "model": [
+          "1",
+          0
+        ],
+        "positive": [
+          "12",
+          0
+        ],
+        "negative": [
+          "3",
+          0
+        ],
+        "latent_image": [
+          "4",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Native control: same sampling settings"
+      }
+    },
+    "6": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "vae": [
+          "1",
+          2
+        ],
+        "samples": [
+          "5",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Decode diagnostic image"
+      }
+    },
+    "16": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "vae": [
+          "1",
+          2
+        ],
+        "samples": [
+          "15",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Decode native control"
+      }
+    },
+    "7": {
+      "class_type": "RDP03Analyze",
+      "inputs": {
+        "alpha": 0.5,
+        "save_diagnostics": true,
+        "output_prefix": "RDP03_UNIFIED",
+        "heatmaps": [
+          "5",
+          1
+        ],
+        "images": [
+          "6",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "RDP03: all detected phrase heatmaps"
+      }
+    },
+    "8": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "RDP03_Unified_v1/original",
+        "images": [
+          "6",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Save diagnostic image"
+      }
+    },
+    "9": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "RDP03_Unified_v1/overlays",
+        "images": [
+          "7",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Save every heatmap"
+      }
+    },
+    "17": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "filename_prefix": "RDP03_Unified_v1/control",
+        "images": [
+          "16",
+          0
+        ]
+      },
+      "_meta": {
+        "title": "Save native control"
+      }
+    },
+    "10": {
+      "class_type": "PrimitiveInt",
+      "inputs": {
+        "value": 50960261244645
+      },
+      "_meta": {
+        "title": "Shared fixed seed (optional advanced setting)"
+      }
+    }
+  },
+  "extra_data": {
+    "extra_pnginfo": {
+      "workflow": {
+        "id": "46c7d889-537b-5e3c-a512-422efac716b3",
+        "revision": 0,
+        "last_node_id": 20,
+        "last_link_id": 24,
+        "nodes": [
+          {
+            "id": 1,
+            "type": "CheckpointLoaderSimple",
+            "title": "1. CHANGE MODEL (shared by both branches)",
+            "pos": [
+              40,
+              40
+            ],
+            "size": [
+              330,
+              110
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "ckpt_name",
+                "type": "COMBO",
+                "link": null,
+                "widget": {
+                  "name": "ckpt_name"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  6,
+                  12
+                ],
+                "slot_index": 0
+              },
+              {
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  1,
+                  2,
+                  4
+                ],
+                "slot_index": 1
+              },
+              {
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  16,
+                  18
+                ],
+                "slot_index": 2
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "CheckpointLoaderSimple"
+            },
+            "widgets_values": [
+              "Illustrious\\WAI_v17_illustrious.safetensors"
+            ],
+            "color": "#223344",
+            "bgcolor": "#304860"
+          },
+          {
+            "id": 2,
+            "type": "RDP03UnifiedAutoEncode",
+            "title": "2. PASTE COMPLETE PROMPT (auto mode + phrases)",
+            "pos": [
+              420,
+              40
+            ],
+            "size": [
+              680,
+              310
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "clip",
+                "type": "CLIP",
+                "link": 1
+              },
+              {
+                "name": "positive_text",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "positive_text"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "diagnostic_positive",
+                "type": "CONDITIONING",
+                "links": [
+                  7
+                ],
+                "slot_index": 0
+              },
+              {
+                "name": "diagnostic_context",
+                "type": "RDP03_CONTEXT",
+                "links": [
+                  8
+                ],
+                "slot_index": 1
+              },
+              {
+                "name": "native_positive_text",
+                "type": "STRING",
+                "links": [
+                  3
+                ],
+                "slot_index": 2
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RDP03UnifiedAutoEncode"
+            },
+            "widgets_values": [
+              "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)"
+            ],
+            "color": "#223b2c",
+            "bgcolor": "#34583f"
+          },
+          {
+            "id": 3,
+            "type": "PCTextEncodeWithRange",
+            "title": "Shared empty negative",
+            "pos": [
+              40,
+              430
+            ],
+            "size": [
+              330,
+              200
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "clip",
+                "type": "CLIP",
+                "link": 2
+              },
+              {
+                "name": "text",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "text"
+                }
+              },
+              {
+                "name": "start",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "start"
+                }
+              },
+              {
+                "name": "end",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "end"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  9,
+                  14
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "PCTextEncodeWithRange"
+            },
+            "widgets_values": [
+              "",
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "id": 12,
+            "type": "PCTextEncodeWithRange",
+            "title": "Native encoding: same prompt automatically",
+            "pos": [
+              780,
+              580
+            ],
+            "size": [
+              330,
+              210
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "clip",
+                "type": "CLIP",
+                "link": 4
+              },
+              {
+                "name": "text",
+                "type": "STRING",
+                "link": 3,
+                "widget": {
+                  "name": "text"
+                }
+              },
+              {
+                "name": "start",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "start"
+                }
+              },
+              {
+                "name": "end",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "end"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "CONDITIONING",
+                "type": "CONDITIONING",
+                "links": [
+                  13
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "PCTextEncodeWithRange"
+            },
+            "widgets_values": [
+              "",
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "id": 4,
+            "type": "EmptyLatentImage",
+            "title": "Shared latent: 1024 x 1024 / batch 1",
+            "pos": [
+              420,
+              430
+            ],
+            "size": [
+              330,
+              150
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "width",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "width"
+                }
+              },
+              {
+                "name": "height",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "height"
+                }
+              },
+              {
+                "name": "batch_size",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "batch_size"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  10,
+                  15
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "EmptyLatentImage"
+            },
+            "widgets_values": [
+              1024,
+              1024,
+              1
+            ]
+          },
+          {
+            "id": 5,
+            "type": "RDP03Sampler",
+            "title": "RDP03: unchanged attention capture",
+            "pos": [
+              1180,
+              40
+            ],
+            "size": [
+              330,
+              360
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 6
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 7
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 9
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 10
+              },
+              {
+                "name": "context",
+                "type": "RDP03_CONTEXT",
+                "link": 8
+              },
+              {
+                "name": "seed",
+                "type": "INT",
+                "link": 5,
+                "widget": {
+                  "name": "seed"
+                }
+              },
+              {
+                "name": "steps",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "steps"
+                }
+              },
+              {
+                "name": "cfg",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "cfg"
+                }
+              },
+              {
+                "name": "sampler_name",
+                "type": "COMBO",
+                "link": null,
+                "widget": {
+                  "name": "sampler_name"
+                }
+              },
+              {
+                "name": "scheduler",
+                "type": "COMBO",
+                "link": null,
+                "widget": {
+                  "name": "scheduler"
+                }
+              },
+              {
+                "name": "denoise",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "denoise"
+                }
+              },
+              {
+                "name": "query_chunk",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "query_chunk"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "latent",
+                "type": "LATENT",
+                "links": [
+                  17
+                ],
+                "slot_index": 0
+              },
+              {
+                "name": "regional_heatmaps",
+                "type": "RDP03_HEATMAPS",
+                "links": [
+                  20
+                ],
+                "slot_index": 1
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RDP03Sampler"
+            },
+            "widgets_values": [
+              50960261244645,
+              "fixed",
+              30,
+              5.0,
+              "euler",
+              "simple",
+              1.0,
+              256
+            ]
+          },
+          {
+            "id": 15,
+            "type": "KSampler",
+            "title": "Native control: same sampling settings",
+            "pos": [
+              1180,
+              600
+            ],
+            "size": [
+              330,
+              340
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "model",
+                "type": "MODEL",
+                "link": 12
+              },
+              {
+                "name": "positive",
+                "type": "CONDITIONING",
+                "link": 13
+              },
+              {
+                "name": "negative",
+                "type": "CONDITIONING",
+                "link": 14
+              },
+              {
+                "name": "latent_image",
+                "type": "LATENT",
+                "link": 15
+              },
+              {
+                "name": "seed",
+                "type": "INT",
+                "link": 11,
+                "widget": {
+                  "name": "seed"
+                }
+              },
+              {
+                "name": "steps",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "steps"
+                }
+              },
+              {
+                "name": "cfg",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "cfg"
+                }
+              },
+              {
+                "name": "sampler_name",
+                "type": "COMBO",
+                "link": null,
+                "widget": {
+                  "name": "sampler_name"
+                }
+              },
+              {
+                "name": "scheduler",
+                "type": "COMBO",
+                "link": null,
+                "widget": {
+                  "name": "scheduler"
+                }
+              },
+              {
+                "name": "denoise",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "denoise"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "LATENT",
+                "type": "LATENT",
+                "links": [
+                  19
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "KSampler"
+            },
+            "widgets_values": [
+              50960261244645,
+              "fixed",
+              30,
+              5.0,
+              "euler",
+              "simple",
+              1.0
+            ]
+          },
+          {
+            "id": 6,
+            "type": "VAEDecode",
+            "title": "Decode diagnostic image",
+            "pos": [
+              1570,
+              40
+            ],
+            "size": [
+              240,
+              90
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "samples",
+                "type": "LATENT",
+                "link": 17
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 16
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  21,
+                  22
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VAEDecode"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 16,
+            "type": "VAEDecode",
+            "title": "Decode native control",
+            "pos": [
+              1570,
+              600
+            ],
+            "size": [
+              240,
+              90
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "samples",
+                "type": "LATENT",
+                "link": 19
+              },
+              {
+                "name": "vae",
+                "type": "VAE",
+                "link": 18
+              }
+            ],
+            "outputs": [
+              {
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  24
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "VAEDecode"
+            },
+            "widgets_values": []
+          },
+          {
+            "id": 7,
+            "type": "RDP03Analyze",
+            "title": "RDP03: all detected phrase heatmaps",
+            "pos": [
+              1870,
+              40
+            ],
+            "size": [
+              330,
+              160
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 21
+              },
+              {
+                "name": "heatmaps",
+                "type": "RDP03_HEATMAPS",
+                "link": 20
+              },
+              {
+                "name": "alpha",
+                "type": "FLOAT",
+                "link": null,
+                "widget": {
+                  "name": "alpha"
+                }
+              },
+              {
+                "name": "save_diagnostics",
+                "type": "BOOLEAN",
+                "link": null,
+                "widget": {
+                  "name": "save_diagnostics"
+                }
+              },
+              {
+                "name": "output_prefix",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "output_prefix"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "overlays",
+                "type": "IMAGE",
+                "links": [
+                  23
+                ],
+                "slot_index": 0
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "RDP03Analyze"
+            },
+            "widgets_values": [
+              0.5,
+              true,
+              "RDP03_UNIFIED"
+            ]
+          },
+          {
+            "id": 8,
+            "type": "SaveImage",
+            "title": "Save diagnostic image",
+            "pos": [
+              1870,
+              290
+            ],
+            "size": [
+              330,
+              240
+            ],
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 22
+              },
+              {
+                "name": "filename_prefix",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "filename_prefix"
+                }
+              }
+            ],
+            "outputs": [],
+            "properties": {
+              "Node name for S&R": "SaveImage"
+            },
+            "widgets_values": [
+              "RDP03_Unified_v1/original"
+            ]
+          },
+          {
+            "id": 9,
+            "type": "SaveImage",
+            "title": "Save every heatmap",
+            "pos": [
+              2260,
+              40
+            ],
+            "size": [
+              400,
+              420
+            ],
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 23
+              },
+              {
+                "name": "filename_prefix",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "filename_prefix"
+                }
+              }
+            ],
+            "outputs": [],
+            "properties": {
+              "Node name for S&R": "SaveImage"
+            },
+            "widgets_values": [
+              "RDP03_Unified_v1/overlays"
+            ]
+          },
+          {
+            "id": 17,
+            "type": "SaveImage",
+            "title": "Save native control",
+            "pos": [
+              1870,
+              650
+            ],
+            "size": [
+              400,
+              300
+            ],
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [
+              {
+                "name": "images",
+                "type": "IMAGE",
+                "link": 24
+              },
+              {
+                "name": "filename_prefix",
+                "type": "STRING",
+                "link": null,
+                "widget": {
+                  "name": "filename_prefix"
+                }
+              }
+            ],
+            "outputs": [],
+            "properties": {
+              "Node name for S&R": "SaveImage"
+            },
+            "widgets_values": [
+              "RDP03_Unified_v1/control"
+            ]
+          },
+          {
+            "id": 10,
+            "type": "PrimitiveInt",
+            "flags": {},
+            "mode": 0,
+            "pos": [
+              40,
+              240
+            ],
+            "size": [
+              330,
+              110
+            ],
+            "inputs": [
+              {
+                "name": "value",
+                "type": "INT",
+                "link": null,
+                "widget": {
+                  "name": "value"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  5,
+                  11
+                ],
+                "slot_index": 0
+              }
+            ],
+            "widgets_values": [
+              50960261244645,
+              "fixed"
+            ],
+            "properties": {
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "title": "Shared fixed seed (optional advanced setting)",
+            "order": 13
+          },
+          {
+            "id": 20,
+            "type": "Note",
+            "title": "Use this single template for all four modes",
+            "pos": [
+              40,
+              -250
+            ],
+            "size": [
+              1060,
+              210
+            ],
+            "flags": {},
+            "mode": 0,
+            "order": 14,
+            "inputs": [],
+            "outputs": [],
+            "properties": {},
+            "widgets_values": [
+              "只改 1 模型和 2 完整正向提示词。\n自动识别 Baseline / COUPLE / MASK / AREA，并查询两个人物的头发、眼睛和服装属性短语。完整提示中的区域语法和坐标原样使用。\n默认 C1 / S001；常规使用不改其余设置。当前支持 SDXL 系双人物、静态提示，不支持 B 组多人。\n一次运行包含热图采集与原生对照两次采样；不会自动运行其他模式或其他种子。\n提示须能明确分出两个人物；歧义或不支持格式会在采样前报错。"
+            ]
+          }
+        ],
+        "links": [
+          [
+            1,
+            1,
+            1,
+            2,
+            0,
+            "CLIP"
+          ],
+          [
+            2,
+            1,
+            1,
+            3,
+            0,
+            "CLIP"
+          ],
+          [
+            3,
+            2,
+            2,
+            12,
+            1,
+            "STRING"
+          ],
+          [
+            4,
+            1,
+            1,
+            12,
+            0,
+            "CLIP"
+          ],
+          [
+            5,
+            10,
+            0,
+            5,
+            5,
+            "INT"
+          ],
+          [
+            6,
+            1,
+            0,
+            5,
+            0,
+            "MODEL"
+          ],
+          [
+            7,
+            2,
+            0,
+            5,
+            1,
+            "CONDITIONING"
+          ],
+          [
+            8,
+            2,
+            1,
+            5,
+            4,
+            "RDP03_CONTEXT"
+          ],
+          [
+            9,
+            3,
+            0,
+            5,
+            2,
+            "CONDITIONING"
+          ],
+          [
+            10,
+            4,
+            0,
+            5,
+            3,
+            "LATENT"
+          ],
+          [
+            11,
+            10,
+            0,
+            15,
+            4,
+            "INT"
+          ],
+          [
+            12,
+            1,
+            0,
+            15,
+            0,
+            "MODEL"
+          ],
+          [
+            13,
+            12,
+            0,
+            15,
+            1,
+            "CONDITIONING"
+          ],
+          [
+            14,
+            3,
+            0,
+            15,
+            2,
+            "CONDITIONING"
+          ],
+          [
+            15,
+            4,
+            0,
+            15,
+            3,
+            "LATENT"
+          ],
+          [
+            16,
+            1,
+            2,
+            6,
+            1,
+            "VAE"
+          ],
+          [
+            17,
+            5,
+            0,
+            6,
+            0,
+            "LATENT"
+          ],
+          [
+            18,
+            1,
+            2,
+            16,
+            1,
+            "VAE"
+          ],
+          [
+            19,
+            15,
+            0,
+            16,
+            0,
+            "LATENT"
+          ],
+          [
+            20,
+            5,
+            1,
+            7,
+            1,
+            "RDP03_HEATMAPS"
+          ],
+          [
+            21,
+            6,
+            0,
+            7,
+            0,
+            "IMAGE"
+          ],
+          [
+            22,
+            6,
+            0,
+            8,
+            0,
+            "IMAGE"
+          ],
+          [
+            23,
+            7,
+            0,
+            9,
+            0,
+            "IMAGE"
+          ],
+          [
+            24,
+            16,
+            0,
+            17,
+            0,
+            "IMAGE"
+          ]
+        ],
+        "groups": [
+          {
+            "id": 1,
+            "title": "NORMAL USE: EDIT MODEL AND PROMPT ONLY",
+            "bounding": [
+              20,
+              0,
+              1110,
+              380
+            ],
+            "color": "#47735b",
+            "font_size": 24,
+            "flags": {}
+          }
+        ],
+        "config": {},
+        "extra": {
+          "ds": {
+            "scale": 0.65,
+            "offset": [
+              75,
+              280
+            ]
+          },
+          "unified_input_version": "1.0.0",
+          "rdp03_observer_unchanged": true
+        },
+        "version": 0.4
+      }
+    }
+  }
+}

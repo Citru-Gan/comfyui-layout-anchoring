@@ -1,0 +1,601 @@
+﻿comparison_id,family,model,first,second,seed_list_item,seed,included,exclusion_reasons,cell,first_image_id,second_image_id,first_composition,second_composition,first_attribute,second_attribute
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,1,50960261244645,False,"[""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S001,IMG_A_ILL01_BASELINE_S001,valid,valid,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,2,545357278164729,True,[],n00,IMG_A_ILL01_COUPLE_S002,IMG_A_ILL01_BASELINE_S002,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,3,3727518516818,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S003,IMG_A_ILL01_BASELINE_S003,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,4,687468541491359,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S004,IMG_A_ILL01_BASELINE_S004,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,5,938994223746977,False,"[""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S005,IMG_A_ILL01_BASELINE_S005,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,6,1005536918760353,True,[],n00,IMG_A_ILL01_COUPLE_S006,IMG_A_ILL01_BASELINE_S006,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,7,373582690877280,True,[],n00,IMG_A_ILL01_COUPLE_S007,IMG_A_ILL01_BASELINE_S007,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,8,819074856768894,True,[],n00,IMG_A_ILL01_COUPLE_S008,IMG_A_ILL01_BASELINE_S008,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,9,1098505983256560,False,"[""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S009,IMG_A_ILL01_BASELINE_S009,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,10,188448358821992,True,[],n10,IMG_A_ILL01_COUPLE_S010,IMG_A_ILL01_BASELINE_S010,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,11,596442207590274,False,"[""COUPLE:composition_invalid"", ""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S011,IMG_A_ILL01_BASELINE_S011,invalid,valid,not_applicable,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,12,890185047829530,False,"[""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S012,IMG_A_ILL01_BASELINE_S012,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,13,1083167965340712,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S013,IMG_A_ILL01_BASELINE_S013,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,14,115615927368964,True,[],n00,IMG_A_ILL01_COUPLE_S014,IMG_A_ILL01_BASELINE_S014,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,15,311499836100191,True,[],n00,IMG_A_ILL01_COUPLE_S015,IMG_A_ILL01_BASELINE_S015,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,16,743030456234235,True,[],n10,IMG_A_ILL01_COUPLE_S016,IMG_A_ILL01_BASELINE_S016,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,17,479979161920022,True,[],n00,IMG_A_ILL01_COUPLE_S017,IMG_A_ILL01_BASELINE_S017,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,18,790952051677973,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S018,IMG_A_ILL01_BASELINE_S018,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S019,IMG_A_ILL01_BASELINE_S019,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,20,1001763673035077,True,[],n10,IMG_A_ILL01_COUPLE_S020,IMG_A_ILL01_BASELINE_S020,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,21,631230801621922,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S021,IMG_A_ILL01_BASELINE_S021,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,22,1611300270578,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S022,IMG_A_ILL01_BASELINE_S022,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,23,242520657833901,True,[],n10,IMG_A_ILL01_COUPLE_S023,IMG_A_ILL01_BASELINE_S023,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,24,812577103673801,True,[],n10,IMG_A_ILL01_COUPLE_S024,IMG_A_ILL01_BASELINE_S024,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,25,55019264314105,False,"[""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S025,IMG_A_ILL01_BASELINE_S025,valid,valid,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,26,123593564848040,True,[],n00,IMG_A_ILL01_COUPLE_S026,IMG_A_ILL01_BASELINE_S026,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,27,542252151926337,True,[],n00,IMG_A_ILL01_COUPLE_S027,IMG_A_ILL01_BASELINE_S027,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,28,199717294164273,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S028,IMG_A_ILL01_BASELINE_S028,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,29,666066087853522,False,"[""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S029,IMG_A_ILL01_BASELINE_S029,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,30,414601728009702,True,[],n00,IMG_A_ILL01_COUPLE_S030,IMG_A_ILL01_BASELINE_S030,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,31,439825770483529,False,"[""COUPLE:composition_invalid"", ""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S031,IMG_A_ILL01_BASELINE_S031,invalid,valid,not_applicable,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,32,389153207580400,True,[],n00,IMG_A_ILL01_COUPLE_S032,IMG_A_ILL01_BASELINE_S032,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,33,1009454538714501,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S033,IMG_A_ILL01_BASELINE_S033,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,34,728302475273508,True,[],n10,IMG_A_ILL01_COUPLE_S034,IMG_A_ILL01_BASELINE_S034,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,35,610396581318968,True,[],n10,IMG_A_ILL01_COUPLE_S035,IMG_A_ILL01_BASELINE_S035,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,36,599732522956656,True,[],n00,IMG_A_ILL01_COUPLE_S036,IMG_A_ILL01_BASELINE_S036,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,37,548324463947985,True,[],n00,IMG_A_ILL01_COUPLE_S037,IMG_A_ILL01_BASELINE_S037,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,38,222691199928748,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S038,IMG_A_ILL01_BASELINE_S038,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,39,1106848228013987,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_ILL01_COUPLE_S039,IMG_A_ILL01_BASELINE_S039,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,40,1090902091548063,True,[],n10,IMG_A_ILL01_COUPLE_S040,IMG_A_ILL01_BASELINE_S040,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,41,24053563341556,True,[],n00,IMG_A_ILL01_COUPLE_S041,IMG_A_ILL01_BASELINE_S041,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,42,51387821721833,False,"[""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S042,IMG_A_ILL01_BASELINE_S042,valid,valid,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,43,929663546255986,True,[],n00,IMG_A_ILL01_COUPLE_S043,IMG_A_ILL01_BASELINE_S043,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,44,990390605325082,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S044,IMG_A_ILL01_BASELINE_S044,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,45,120951537522130,True,[],n00,IMG_A_ILL01_COUPLE_S045,IMG_A_ILL01_BASELINE_S045,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,46,1077062575972243,True,[],n00,IMG_A_ILL01_COUPLE_S046,IMG_A_ILL01_BASELINE_S046,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,47,962327128740371,True,[],n00,IMG_A_ILL01_COUPLE_S047,IMG_A_ILL01_BASELINE_S047,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,48,327548297468782,True,[],n00,IMG_A_ILL01_COUPLE_S048,IMG_A_ILL01_BASELINE_S048,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,49,614984771148606,False,"[""Baseline:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S049,IMG_A_ILL01_BASELINE_S049,valid,valid,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-Baseline,A_family_1,Illustrious XL v0.1,COUPLE,Baseline,50,632408781556952,True,[],n01,IMG_A_ILL01_COUPLE_S050,IMG_A_ILL01_BASELINE_S050,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,1,50960261244645,True,[],n00,IMG_A_ILL01_COUPLE_S001,IMG_A_ILL01_MASK_S001,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,2,545357278164729,True,[],n00,IMG_A_ILL01_COUPLE_S002,IMG_A_ILL01_MASK_S002,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,3,3727518516818,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S003,IMG_A_ILL01_MASK_S003,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,4,687468541491359,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S004,IMG_A_ILL01_MASK_S004,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,5,938994223746977,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S005,IMG_A_ILL01_MASK_S005,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,6,1005536918760353,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S006,IMG_A_ILL01_MASK_S006,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,7,373582690877280,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S007,IMG_A_ILL01_MASK_S007,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,8,819074856768894,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S008,IMG_A_ILL01_MASK_S008,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,9,1098505983256560,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S009,IMG_A_ILL01_MASK_S009,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,10,188448358821992,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S010,IMG_A_ILL01_MASK_S010,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,11,596442207590274,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S011,IMG_A_ILL01_MASK_S011,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,12,890185047829530,True,[],n00,IMG_A_ILL01_COUPLE_S012,IMG_A_ILL01_MASK_S012,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,13,1083167965340712,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S013,IMG_A_ILL01_MASK_S013,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,14,115615927368964,False,"[""MASK:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S014,IMG_A_ILL01_MASK_S014,valid,valid,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,15,311499836100191,True,[],n00,IMG_A_ILL01_COUPLE_S015,IMG_A_ILL01_MASK_S015,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,16,743030456234235,True,[],n11,IMG_A_ILL01_COUPLE_S016,IMG_A_ILL01_MASK_S016,valid,valid,1,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,17,479979161920022,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S017,IMG_A_ILL01_MASK_S017,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,18,790952051677973,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S018,IMG_A_ILL01_MASK_S018,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S019,IMG_A_ILL01_MASK_S019,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,20,1001763673035077,True,[],n10,IMG_A_ILL01_COUPLE_S020,IMG_A_ILL01_MASK_S020,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,21,631230801621922,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S021,IMG_A_ILL01_MASK_S021,invalid,valid,not_applicable,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,22,1611300270578,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S022,IMG_A_ILL01_MASK_S022,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,23,242520657833901,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S023,IMG_A_ILL01_MASK_S023,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,24,812577103673801,True,[],n10,IMG_A_ILL01_COUPLE_S024,IMG_A_ILL01_MASK_S024,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,25,55019264314105,True,[],n11,IMG_A_ILL01_COUPLE_S025,IMG_A_ILL01_MASK_S025,valid,valid,1,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,26,123593564848040,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S026,IMG_A_ILL01_MASK_S026,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,27,542252151926337,True,[],n00,IMG_A_ILL01_COUPLE_S027,IMG_A_ILL01_MASK_S027,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,28,199717294164273,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S028,IMG_A_ILL01_MASK_S028,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,29,666066087853522,False,"[""MASK:composition_uncertain""]",,IMG_A_ILL01_COUPLE_S029,IMG_A_ILL01_MASK_S029,valid,uncertain,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,30,414601728009702,True,[],n00,IMG_A_ILL01_COUPLE_S030,IMG_A_ILL01_MASK_S030,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,31,439825770483529,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S031,IMG_A_ILL01_MASK_S031,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,32,389153207580400,True,[],n00,IMG_A_ILL01_COUPLE_S032,IMG_A_ILL01_MASK_S032,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,33,1009454538714501,False,"[""COUPLE:composition_invalid"", ""MASK:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S033,IMG_A_ILL01_MASK_S033,invalid,valid,not_applicable,uncertain
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,34,728302475273508,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S034,IMG_A_ILL01_MASK_S034,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,35,610396581318968,True,[],n11,IMG_A_ILL01_COUPLE_S035,IMG_A_ILL01_MASK_S035,valid,valid,1,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,36,599732522956656,True,[],n00,IMG_A_ILL01_COUPLE_S036,IMG_A_ILL01_MASK_S036,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,37,548324463947985,True,[],n00,IMG_A_ILL01_COUPLE_S037,IMG_A_ILL01_MASK_S037,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,38,222691199928748,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S038,IMG_A_ILL01_MASK_S038,valid,valid,uncertain,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,39,1106848228013987,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S039,IMG_A_ILL01_MASK_S039,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,40,1090902091548063,True,[],n10,IMG_A_ILL01_COUPLE_S040,IMG_A_ILL01_MASK_S040,valid,valid,1,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,41,24053563341556,False,"[""MASK:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S041,IMG_A_ILL01_MASK_S041,valid,valid,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,42,51387821721833,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S042,IMG_A_ILL01_MASK_S042,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,43,929663546255986,True,[],n00,IMG_A_ILL01_COUPLE_S043,IMG_A_ILL01_MASK_S043,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,44,990390605325082,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S044,IMG_A_ILL01_MASK_S044,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,45,120951537522130,True,[],n01,IMG_A_ILL01_COUPLE_S045,IMG_A_ILL01_MASK_S045,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,46,1077062575972243,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S046,IMG_A_ILL01_MASK_S046,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,47,962327128740371,True,[],n01,IMG_A_ILL01_COUPLE_S047,IMG_A_ILL01_MASK_S047,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,48,327548297468782,False,"[""MASK:composition_invalid""]",,IMG_A_ILL01_COUPLE_S048,IMG_A_ILL01_MASK_S048,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,49,614984771148606,False,"[""MASK:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S049,IMG_A_ILL01_MASK_S049,valid,valid,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-MASK,A_family_2,Illustrious XL v0.1,COUPLE,MASK,50,632408781556952,True,[],n00,IMG_A_ILL01_COUPLE_S050,IMG_A_ILL01_MASK_S050,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,1,50960261244645,True,[],n00,IMG_A_ILL01_COUPLE_S001,IMG_A_ILL01_AREA_S001,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,2,545357278164729,True,[],n00,IMG_A_ILL01_COUPLE_S002,IMG_A_ILL01_AREA_S002,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,3,3727518516818,False,"[""COUPLE:attribute_uncertain"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S003,IMG_A_ILL01_AREA_S003,valid,invalid,uncertain,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,4,687468541491359,False,"[""COUPLE:attribute_uncertain"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S004,IMG_A_ILL01_AREA_S004,valid,invalid,uncertain,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,5,938994223746977,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S005,IMG_A_ILL01_AREA_S005,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,6,1005536918760353,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S006,IMG_A_ILL01_AREA_S006,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,7,373582690877280,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S007,IMG_A_ILL01_AREA_S007,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,8,819074856768894,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S008,IMG_A_ILL01_AREA_S008,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,9,1098505983256560,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S009,IMG_A_ILL01_AREA_S009,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,10,188448358821992,False,"[""AREA:composition_uncertain""]",,IMG_A_ILL01_COUPLE_S010,IMG_A_ILL01_AREA_S010,valid,uncertain,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,11,596442207590274,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S011,IMG_A_ILL01_AREA_S011,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,12,890185047829530,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S012,IMG_A_ILL01_AREA_S012,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,13,1083167965340712,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S013,IMG_A_ILL01_AREA_S013,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,14,115615927368964,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S014,IMG_A_ILL01_AREA_S014,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,15,311499836100191,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S015,IMG_A_ILL01_AREA_S015,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,16,743030456234235,True,[],n11,IMG_A_ILL01_COUPLE_S016,IMG_A_ILL01_AREA_S016,valid,valid,1,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,17,479979161920022,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S017,IMG_A_ILL01_AREA_S017,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,18,790952051677973,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S018,IMG_A_ILL01_AREA_S018,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S019,IMG_A_ILL01_AREA_S019,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,20,1001763673035077,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S020,IMG_A_ILL01_AREA_S020,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,21,631230801621922,False,"[""COUPLE:composition_invalid"", ""AREA:attribute_uncertain""]",,IMG_A_ILL01_COUPLE_S021,IMG_A_ILL01_AREA_S021,invalid,valid,not_applicable,uncertain
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,22,1611300270578,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S022,IMG_A_ILL01_AREA_S022,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,23,242520657833901,True,[],n11,IMG_A_ILL01_COUPLE_S023,IMG_A_ILL01_AREA_S023,valid,valid,1,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,24,812577103673801,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S024,IMG_A_ILL01_AREA_S024,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,25,55019264314105,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S025,IMG_A_ILL01_AREA_S025,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,26,123593564848040,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S026,IMG_A_ILL01_AREA_S026,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,27,542252151926337,False,"[""AREA:composition_uncertain""]",,IMG_A_ILL01_COUPLE_S027,IMG_A_ILL01_AREA_S027,valid,uncertain,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,28,199717294164273,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S028,IMG_A_ILL01_AREA_S028,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,29,666066087853522,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S029,IMG_A_ILL01_AREA_S029,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,30,414601728009702,True,[],n00,IMG_A_ILL01_COUPLE_S030,IMG_A_ILL01_AREA_S030,valid,valid,0,0
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,31,439825770483529,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S031,IMG_A_ILL01_AREA_S031,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,32,389153207580400,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S032,IMG_A_ILL01_AREA_S032,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,33,1009454538714501,False,"[""COUPLE:composition_invalid""]",,IMG_A_ILL01_COUPLE_S033,IMG_A_ILL01_AREA_S033,invalid,valid,not_applicable,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,34,728302475273508,False,"[""AREA:composition_uncertain""]",,IMG_A_ILL01_COUPLE_S034,IMG_A_ILL01_AREA_S034,valid,uncertain,1,uncertain
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,35,610396581318968,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S035,IMG_A_ILL01_AREA_S035,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,36,599732522956656,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S036,IMG_A_ILL01_AREA_S036,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,37,548324463947985,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S037,IMG_A_ILL01_AREA_S037,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,38,222691199928748,False,"[""COUPLE:attribute_uncertain"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S038,IMG_A_ILL01_AREA_S038,valid,invalid,uncertain,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,39,1106848228013987,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S039,IMG_A_ILL01_AREA_S039,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,40,1090902091548063,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S040,IMG_A_ILL01_AREA_S040,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,41,24053563341556,False,"[""AREA:composition_uncertain""]",,IMG_A_ILL01_COUPLE_S041,IMG_A_ILL01_AREA_S041,valid,uncertain,0,uncertain
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,42,51387821721833,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S042,IMG_A_ILL01_AREA_S042,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,43,929663546255986,True,[],n01,IMG_A_ILL01_COUPLE_S043,IMG_A_ILL01_AREA_S043,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,44,990390605325082,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S044,IMG_A_ILL01_AREA_S044,invalid,invalid,not_applicable,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,45,120951537522130,True,[],n01,IMG_A_ILL01_COUPLE_S045,IMG_A_ILL01_AREA_S045,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,46,1077062575972243,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S046,IMG_A_ILL01_AREA_S046,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,47,962327128740371,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S047,IMG_A_ILL01_AREA_S047,valid,invalid,0,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,48,327548297468782,True,[],n01,IMG_A_ILL01_COUPLE_S048,IMG_A_ILL01_AREA_S048,valid,valid,0,1
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,49,614984771148606,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S049,IMG_A_ILL01_AREA_S049,valid,invalid,1,not_applicable
+Illustrious XL v0.1:COUPLE-minus-AREA,A_family_2,Illustrious XL v0.1,COUPLE,AREA,50,632408781556952,False,"[""AREA:composition_invalid""]",,IMG_A_ILL01_COUPLE_S050,IMG_A_ILL01_AREA_S050,valid,invalid,0,not_applicable
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,1,50960261244645,True,[],n10,IMG_A_WAI17_COUPLE_S001,IMG_A_WAI17_BASELINE_S001,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,2,545357278164729,True,[],n10,IMG_A_WAI17_COUPLE_S002,IMG_A_WAI17_BASELINE_S002,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,3,3727518516818,True,[],n10,IMG_A_WAI17_COUPLE_S003,IMG_A_WAI17_BASELINE_S003,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,4,687468541491359,True,[],n10,IMG_A_WAI17_COUPLE_S004,IMG_A_WAI17_BASELINE_S004,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,5,938994223746977,True,[],n10,IMG_A_WAI17_COUPLE_S005,IMG_A_WAI17_BASELINE_S005,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,6,1005536918760353,True,[],n10,IMG_A_WAI17_COUPLE_S006,IMG_A_WAI17_BASELINE_S006,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,7,373582690877280,True,[],n10,IMG_A_WAI17_COUPLE_S007,IMG_A_WAI17_BASELINE_S007,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,8,819074856768894,True,[],n10,IMG_A_WAI17_COUPLE_S008,IMG_A_WAI17_BASELINE_S008,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,9,1098505983256560,True,[],n10,IMG_A_WAI17_COUPLE_S009,IMG_A_WAI17_BASELINE_S009,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,10,188448358821992,True,[],n10,IMG_A_WAI17_COUPLE_S010,IMG_A_WAI17_BASELINE_S010,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,11,596442207590274,True,[],n10,IMG_A_WAI17_COUPLE_S011,IMG_A_WAI17_BASELINE_S011,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,12,890185047829530,True,[],n10,IMG_A_WAI17_COUPLE_S012,IMG_A_WAI17_BASELINE_S012,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,13,1083167965340712,True,[],n10,IMG_A_WAI17_COUPLE_S013,IMG_A_WAI17_BASELINE_S013,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,14,115615927368964,True,[],n10,IMG_A_WAI17_COUPLE_S014,IMG_A_WAI17_BASELINE_S014,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,15,311499836100191,True,[],n10,IMG_A_WAI17_COUPLE_S015,IMG_A_WAI17_BASELINE_S015,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,16,743030456234235,True,[],n10,IMG_A_WAI17_COUPLE_S016,IMG_A_WAI17_BASELINE_S016,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,17,479979161920022,True,[],n10,IMG_A_WAI17_COUPLE_S017,IMG_A_WAI17_BASELINE_S017,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,18,790952051677973,True,[],n10,IMG_A_WAI17_COUPLE_S018,IMG_A_WAI17_BASELINE_S018,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,19,794524111586701,True,[],n10,IMG_A_WAI17_COUPLE_S019,IMG_A_WAI17_BASELINE_S019,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,20,1001763673035077,True,[],n10,IMG_A_WAI17_COUPLE_S020,IMG_A_WAI17_BASELINE_S020,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,21,631230801621922,True,[],n10,IMG_A_WAI17_COUPLE_S021,IMG_A_WAI17_BASELINE_S021,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,22,1611300270578,True,[],n10,IMG_A_WAI17_COUPLE_S022,IMG_A_WAI17_BASELINE_S022,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,23,242520657833901,True,[],n10,IMG_A_WAI17_COUPLE_S023,IMG_A_WAI17_BASELINE_S023,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,24,812577103673801,True,[],n10,IMG_A_WAI17_COUPLE_S024,IMG_A_WAI17_BASELINE_S024,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,25,55019264314105,False,"[""Baseline:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S025,IMG_A_WAI17_BASELINE_S025,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,26,123593564848040,True,[],n10,IMG_A_WAI17_COUPLE_S026,IMG_A_WAI17_BASELINE_S026,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,27,542252151926337,True,[],n10,IMG_A_WAI17_COUPLE_S027,IMG_A_WAI17_BASELINE_S027,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,28,199717294164273,True,[],n10,IMG_A_WAI17_COUPLE_S028,IMG_A_WAI17_BASELINE_S028,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,29,666066087853522,True,[],n10,IMG_A_WAI17_COUPLE_S029,IMG_A_WAI17_BASELINE_S029,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,30,414601728009702,True,[],n10,IMG_A_WAI17_COUPLE_S030,IMG_A_WAI17_BASELINE_S030,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,31,439825770483529,True,[],n10,IMG_A_WAI17_COUPLE_S031,IMG_A_WAI17_BASELINE_S031,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,32,389153207580400,False,"[""Baseline:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S032,IMG_A_WAI17_BASELINE_S032,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,33,1009454538714501,True,[],n10,IMG_A_WAI17_COUPLE_S033,IMG_A_WAI17_BASELINE_S033,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,34,728302475273508,True,[],n10,IMG_A_WAI17_COUPLE_S034,IMG_A_WAI17_BASELINE_S034,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,35,610396581318968,True,[],n10,IMG_A_WAI17_COUPLE_S035,IMG_A_WAI17_BASELINE_S035,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,36,599732522956656,True,[],n10,IMG_A_WAI17_COUPLE_S036,IMG_A_WAI17_BASELINE_S036,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,37,548324463947985,True,[],n10,IMG_A_WAI17_COUPLE_S037,IMG_A_WAI17_BASELINE_S037,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,38,222691199928748,True,[],n10,IMG_A_WAI17_COUPLE_S038,IMG_A_WAI17_BASELINE_S038,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,39,1106848228013987,True,[],n10,IMG_A_WAI17_COUPLE_S039,IMG_A_WAI17_BASELINE_S039,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,40,1090902091548063,True,[],n00,IMG_A_WAI17_COUPLE_S040,IMG_A_WAI17_BASELINE_S040,valid,valid,0,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,41,24053563341556,False,"[""Baseline:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S041,IMG_A_WAI17_BASELINE_S041,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,42,51387821721833,True,[],n10,IMG_A_WAI17_COUPLE_S042,IMG_A_WAI17_BASELINE_S042,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,43,929663546255986,True,[],n10,IMG_A_WAI17_COUPLE_S043,IMG_A_WAI17_BASELINE_S043,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,44,990390605325082,True,[],n10,IMG_A_WAI17_COUPLE_S044,IMG_A_WAI17_BASELINE_S044,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,45,120951537522130,True,[],n10,IMG_A_WAI17_COUPLE_S045,IMG_A_WAI17_BASELINE_S045,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,46,1077062575972243,True,[],n10,IMG_A_WAI17_COUPLE_S046,IMG_A_WAI17_BASELINE_S046,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,47,962327128740371,False,"[""Baseline:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S047,IMG_A_WAI17_BASELINE_S047,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,48,327548297468782,True,[],n10,IMG_A_WAI17_COUPLE_S048,IMG_A_WAI17_BASELINE_S048,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,49,614984771148606,True,[],n10,IMG_A_WAI17_COUPLE_S049,IMG_A_WAI17_BASELINE_S049,valid,valid,1,0
+WAI v17:COUPLE-minus-Baseline,A_family_1,WAI v17,COUPLE,Baseline,50,632408781556952,True,[],n10,IMG_A_WAI17_COUPLE_S050,IMG_A_WAI17_BASELINE_S050,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,1,50960261244645,True,[],n11,IMG_A_WAI17_COUPLE_S001,IMG_A_WAI17_MASK_S001,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,2,545357278164729,True,[],n11,IMG_A_WAI17_COUPLE_S002,IMG_A_WAI17_MASK_S002,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,3,3727518516818,True,[],n11,IMG_A_WAI17_COUPLE_S003,IMG_A_WAI17_MASK_S003,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,4,687468541491359,True,[],n11,IMG_A_WAI17_COUPLE_S004,IMG_A_WAI17_MASK_S004,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,5,938994223746977,True,[],n11,IMG_A_WAI17_COUPLE_S005,IMG_A_WAI17_MASK_S005,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,6,1005536918760353,True,[],n11,IMG_A_WAI17_COUPLE_S006,IMG_A_WAI17_MASK_S006,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,7,373582690877280,False,"[""MASK:composition_invalid""]",,IMG_A_WAI17_COUPLE_S007,IMG_A_WAI17_MASK_S007,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,8,819074856768894,True,[],n10,IMG_A_WAI17_COUPLE_S008,IMG_A_WAI17_MASK_S008,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,9,1098505983256560,False,"[""MASK:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S009,IMG_A_WAI17_MASK_S009,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,10,188448358821992,True,[],n11,IMG_A_WAI17_COUPLE_S010,IMG_A_WAI17_MASK_S010,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,11,596442207590274,True,[],n10,IMG_A_WAI17_COUPLE_S011,IMG_A_WAI17_MASK_S011,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,12,890185047829530,True,[],n11,IMG_A_WAI17_COUPLE_S012,IMG_A_WAI17_MASK_S012,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,13,1083167965340712,True,[],n10,IMG_A_WAI17_COUPLE_S013,IMG_A_WAI17_MASK_S013,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,14,115615927368964,False,"[""MASK:composition_invalid""]",,IMG_A_WAI17_COUPLE_S014,IMG_A_WAI17_MASK_S014,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,15,311499836100191,True,[],n11,IMG_A_WAI17_COUPLE_S015,IMG_A_WAI17_MASK_S015,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,16,743030456234235,True,[],n11,IMG_A_WAI17_COUPLE_S016,IMG_A_WAI17_MASK_S016,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,17,479979161920022,True,[],n10,IMG_A_WAI17_COUPLE_S017,IMG_A_WAI17_MASK_S017,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,18,790952051677973,True,[],n11,IMG_A_WAI17_COUPLE_S018,IMG_A_WAI17_MASK_S018,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,19,794524111586701,False,"[""MASK:composition_invalid""]",,IMG_A_WAI17_COUPLE_S019,IMG_A_WAI17_MASK_S019,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,20,1001763673035077,True,[],n11,IMG_A_WAI17_COUPLE_S020,IMG_A_WAI17_MASK_S020,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,21,631230801621922,True,[],n10,IMG_A_WAI17_COUPLE_S021,IMG_A_WAI17_MASK_S021,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,22,1611300270578,True,[],n10,IMG_A_WAI17_COUPLE_S022,IMG_A_WAI17_MASK_S022,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,23,242520657833901,True,[],n11,IMG_A_WAI17_COUPLE_S023,IMG_A_WAI17_MASK_S023,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,24,812577103673801,True,[],n11,IMG_A_WAI17_COUPLE_S024,IMG_A_WAI17_MASK_S024,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,25,55019264314105,True,[],n10,IMG_A_WAI17_COUPLE_S025,IMG_A_WAI17_MASK_S025,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,26,123593564848040,True,[],n11,IMG_A_WAI17_COUPLE_S026,IMG_A_WAI17_MASK_S026,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,27,542252151926337,True,[],n11,IMG_A_WAI17_COUPLE_S027,IMG_A_WAI17_MASK_S027,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,28,199717294164273,True,[],n11,IMG_A_WAI17_COUPLE_S028,IMG_A_WAI17_MASK_S028,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,29,666066087853522,True,[],n11,IMG_A_WAI17_COUPLE_S029,IMG_A_WAI17_MASK_S029,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,30,414601728009702,True,[],n11,IMG_A_WAI17_COUPLE_S030,IMG_A_WAI17_MASK_S030,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,31,439825770483529,False,"[""MASK:composition_invalid""]",,IMG_A_WAI17_COUPLE_S031,IMG_A_WAI17_MASK_S031,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,32,389153207580400,True,[],n11,IMG_A_WAI17_COUPLE_S032,IMG_A_WAI17_MASK_S032,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,33,1009454538714501,True,[],n11,IMG_A_WAI17_COUPLE_S033,IMG_A_WAI17_MASK_S033,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,34,728302475273508,False,"[""MASK:attribute_uncertain""]",,IMG_A_WAI17_COUPLE_S034,IMG_A_WAI17_MASK_S034,valid,valid,1,uncertain
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,35,610396581318968,False,"[""MASK:composition_invalid""]",,IMG_A_WAI17_COUPLE_S035,IMG_A_WAI17_MASK_S035,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,36,599732522956656,True,[],n10,IMG_A_WAI17_COUPLE_S036,IMG_A_WAI17_MASK_S036,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,37,548324463947985,True,[],n11,IMG_A_WAI17_COUPLE_S037,IMG_A_WAI17_MASK_S037,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,38,222691199928748,True,[],n11,IMG_A_WAI17_COUPLE_S038,IMG_A_WAI17_MASK_S038,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,39,1106848228013987,True,[],n11,IMG_A_WAI17_COUPLE_S039,IMG_A_WAI17_MASK_S039,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,40,1090902091548063,True,[],n01,IMG_A_WAI17_COUPLE_S040,IMG_A_WAI17_MASK_S040,valid,valid,0,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,41,24053563341556,True,[],n10,IMG_A_WAI17_COUPLE_S041,IMG_A_WAI17_MASK_S041,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,42,51387821721833,True,[],n11,IMG_A_WAI17_COUPLE_S042,IMG_A_WAI17_MASK_S042,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,43,929663546255986,True,[],n10,IMG_A_WAI17_COUPLE_S043,IMG_A_WAI17_MASK_S043,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,44,990390605325082,True,[],n10,IMG_A_WAI17_COUPLE_S044,IMG_A_WAI17_MASK_S044,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,45,120951537522130,True,[],n11,IMG_A_WAI17_COUPLE_S045,IMG_A_WAI17_MASK_S045,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,46,1077062575972243,True,[],n11,IMG_A_WAI17_COUPLE_S046,IMG_A_WAI17_MASK_S046,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,47,962327128740371,True,[],n11,IMG_A_WAI17_COUPLE_S047,IMG_A_WAI17_MASK_S047,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,48,327548297468782,True,[],n11,IMG_A_WAI17_COUPLE_S048,IMG_A_WAI17_MASK_S048,valid,valid,1,1
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,49,614984771148606,True,[],n10,IMG_A_WAI17_COUPLE_S049,IMG_A_WAI17_MASK_S049,valid,valid,1,0
+WAI v17:COUPLE-minus-MASK,A_family_2,WAI v17,COUPLE,MASK,50,632408781556952,True,[],n11,IMG_A_WAI17_COUPLE_S050,IMG_A_WAI17_MASK_S050,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,1,50960261244645,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S001,IMG_A_WAI17_AREA_S001,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,2,545357278164729,True,[],n11,IMG_A_WAI17_COUPLE_S002,IMG_A_WAI17_AREA_S002,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,3,3727518516818,False,"[""AREA:composition_uncertain""]",,IMG_A_WAI17_COUPLE_S003,IMG_A_WAI17_AREA_S003,valid,uncertain,1,uncertain
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,4,687468541491359,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S004,IMG_A_WAI17_AREA_S004,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,5,938994223746977,True,[],n10,IMG_A_WAI17_COUPLE_S005,IMG_A_WAI17_AREA_S005,valid,valid,1,0
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,6,1005536918760353,True,[],n11,IMG_A_WAI17_COUPLE_S006,IMG_A_WAI17_AREA_S006,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,7,373582690877280,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S007,IMG_A_WAI17_AREA_S007,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,8,819074856768894,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S008,IMG_A_WAI17_AREA_S008,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,9,1098505983256560,True,[],n11,IMG_A_WAI17_COUPLE_S009,IMG_A_WAI17_AREA_S009,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,10,188448358821992,False,"[""AREA:composition_uncertain""]",,IMG_A_WAI17_COUPLE_S010,IMG_A_WAI17_AREA_S010,valid,uncertain,1,uncertain
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,11,596442207590274,True,[],n11,IMG_A_WAI17_COUPLE_S011,IMG_A_WAI17_AREA_S011,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,12,890185047829530,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S012,IMG_A_WAI17_AREA_S012,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,13,1083167965340712,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S013,IMG_A_WAI17_AREA_S013,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,14,115615927368964,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S014,IMG_A_WAI17_AREA_S014,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,15,311499836100191,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S015,IMG_A_WAI17_AREA_S015,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,16,743030456234235,True,[],n11,IMG_A_WAI17_COUPLE_S016,IMG_A_WAI17_AREA_S016,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,17,479979161920022,True,[],n11,IMG_A_WAI17_COUPLE_S017,IMG_A_WAI17_AREA_S017,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,18,790952051677973,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S018,IMG_A_WAI17_AREA_S018,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,19,794524111586701,True,[],n11,IMG_A_WAI17_COUPLE_S019,IMG_A_WAI17_AREA_S019,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,20,1001763673035077,True,[],n11,IMG_A_WAI17_COUPLE_S020,IMG_A_WAI17_AREA_S020,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,21,631230801621922,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S021,IMG_A_WAI17_AREA_S021,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,22,1611300270578,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S022,IMG_A_WAI17_AREA_S022,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,23,242520657833901,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S023,IMG_A_WAI17_AREA_S023,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,24,812577103673801,True,[],n11,IMG_A_WAI17_COUPLE_S024,IMG_A_WAI17_AREA_S024,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,25,55019264314105,True,[],n11,IMG_A_WAI17_COUPLE_S025,IMG_A_WAI17_AREA_S025,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,26,123593564848040,True,[],n11,IMG_A_WAI17_COUPLE_S026,IMG_A_WAI17_AREA_S026,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,27,542252151926337,True,[],n11,IMG_A_WAI17_COUPLE_S027,IMG_A_WAI17_AREA_S027,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,28,199717294164273,True,[],n11,IMG_A_WAI17_COUPLE_S028,IMG_A_WAI17_AREA_S028,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,29,666066087853522,True,[],n11,IMG_A_WAI17_COUPLE_S029,IMG_A_WAI17_AREA_S029,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,30,414601728009702,True,[],n11,IMG_A_WAI17_COUPLE_S030,IMG_A_WAI17_AREA_S030,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,31,439825770483529,True,[],n11,IMG_A_WAI17_COUPLE_S031,IMG_A_WAI17_AREA_S031,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,32,389153207580400,True,[],n11,IMG_A_WAI17_COUPLE_S032,IMG_A_WAI17_AREA_S032,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,33,1009454538714501,False,"[""AREA:composition_uncertain""]",,IMG_A_WAI17_COUPLE_S033,IMG_A_WAI17_AREA_S033,valid,uncertain,1,uncertain
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,34,728302475273508,True,[],n11,IMG_A_WAI17_COUPLE_S034,IMG_A_WAI17_AREA_S034,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,35,610396581318968,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S035,IMG_A_WAI17_AREA_S035,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,36,599732522956656,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S036,IMG_A_WAI17_AREA_S036,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,37,548324463947985,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S037,IMG_A_WAI17_AREA_S037,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,38,222691199928748,True,[],n11,IMG_A_WAI17_COUPLE_S038,IMG_A_WAI17_AREA_S038,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,39,1106848228013987,True,[],n11,IMG_A_WAI17_COUPLE_S039,IMG_A_WAI17_AREA_S039,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,40,1090902091548063,True,[],n01,IMG_A_WAI17_COUPLE_S040,IMG_A_WAI17_AREA_S040,valid,valid,0,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,41,24053563341556,True,[],n11,IMG_A_WAI17_COUPLE_S041,IMG_A_WAI17_AREA_S041,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,42,51387821721833,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S042,IMG_A_WAI17_AREA_S042,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,43,929663546255986,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S043,IMG_A_WAI17_AREA_S043,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,44,990390605325082,True,[],n10,IMG_A_WAI17_COUPLE_S044,IMG_A_WAI17_AREA_S044,valid,valid,1,0
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,45,120951537522130,True,[],n11,IMG_A_WAI17_COUPLE_S045,IMG_A_WAI17_AREA_S045,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,46,1077062575972243,True,[],n11,IMG_A_WAI17_COUPLE_S046,IMG_A_WAI17_AREA_S046,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,47,962327128740371,True,[],n11,IMG_A_WAI17_COUPLE_S047,IMG_A_WAI17_AREA_S047,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,48,327548297468782,True,[],n11,IMG_A_WAI17_COUPLE_S048,IMG_A_WAI17_AREA_S048,valid,valid,1,1
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,49,614984771148606,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S049,IMG_A_WAI17_AREA_S049,valid,invalid,1,not_applicable
+WAI v17:COUPLE-minus-AREA,A_family_2,WAI v17,COUPLE,AREA,50,632408781556952,False,"[""AREA:composition_invalid""]",,IMG_A_WAI17_COUPLE_S050,IMG_A_WAI17_AREA_S050,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,1,50960261244645,True,[],n00,IMG_A_HASSAKU34_COUPLE_S001,IMG_A_HASSAKU34_BASELINE_S001,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,2,545357278164729,True,[],n10,IMG_A_HASSAKU34_COUPLE_S002,IMG_A_HASSAKU34_BASELINE_S002,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,3,3727518516818,True,[],n10,IMG_A_HASSAKU34_COUPLE_S003,IMG_A_HASSAKU34_BASELINE_S003,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,4,687468541491359,True,[],n11,IMG_A_HASSAKU34_COUPLE_S004,IMG_A_HASSAKU34_BASELINE_S004,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,5,938994223746977,True,[],n00,IMG_A_HASSAKU34_COUPLE_S005,IMG_A_HASSAKU34_BASELINE_S005,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,6,1005536918760353,True,[],n00,IMG_A_HASSAKU34_COUPLE_S006,IMG_A_HASSAKU34_BASELINE_S006,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,7,373582690877280,True,[],n10,IMG_A_HASSAKU34_COUPLE_S007,IMG_A_HASSAKU34_BASELINE_S007,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,8,819074856768894,True,[],n10,IMG_A_HASSAKU34_COUPLE_S008,IMG_A_HASSAKU34_BASELINE_S008,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,9,1098505983256560,False,"[""Baseline:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S009,IMG_A_HASSAKU34_BASELINE_S009,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,10,188448358821992,True,[],n10,IMG_A_HASSAKU34_COUPLE_S010,IMG_A_HASSAKU34_BASELINE_S010,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,11,596442207590274,True,[],n00,IMG_A_HASSAKU34_COUPLE_S011,IMG_A_HASSAKU34_BASELINE_S011,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,12,890185047829530,True,[],n00,IMG_A_HASSAKU34_COUPLE_S012,IMG_A_HASSAKU34_BASELINE_S012,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,13,1083167965340712,True,[],n11,IMG_A_HASSAKU34_COUPLE_S013,IMG_A_HASSAKU34_BASELINE_S013,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,14,115615927368964,True,[],n10,IMG_A_HASSAKU34_COUPLE_S014,IMG_A_HASSAKU34_BASELINE_S014,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,15,311499836100191,True,[],n00,IMG_A_HASSAKU34_COUPLE_S015,IMG_A_HASSAKU34_BASELINE_S015,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,16,743030456234235,True,[],n00,IMG_A_HASSAKU34_COUPLE_S016,IMG_A_HASSAKU34_BASELINE_S016,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,17,479979161920022,True,[],n00,IMG_A_HASSAKU34_COUPLE_S017,IMG_A_HASSAKU34_BASELINE_S017,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,18,790952051677973,True,[],n10,IMG_A_HASSAKU34_COUPLE_S018,IMG_A_HASSAKU34_BASELINE_S018,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S019,IMG_A_HASSAKU34_BASELINE_S019,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,20,1001763673035077,True,[],n10,IMG_A_HASSAKU34_COUPLE_S020,IMG_A_HASSAKU34_BASELINE_S020,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,21,631230801621922,True,[],n10,IMG_A_HASSAKU34_COUPLE_S021,IMG_A_HASSAKU34_BASELINE_S021,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,22,1611300270578,False,"[""COUPLE:composition_invalid"", ""Baseline:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S022,IMG_A_HASSAKU34_BASELINE_S022,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,23,242520657833901,True,[],n10,IMG_A_HASSAKU34_COUPLE_S023,IMG_A_HASSAKU34_BASELINE_S023,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,24,812577103673801,True,[],n10,IMG_A_HASSAKU34_COUPLE_S024,IMG_A_HASSAKU34_BASELINE_S024,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,25,55019264314105,True,[],n10,IMG_A_HASSAKU34_COUPLE_S025,IMG_A_HASSAKU34_BASELINE_S025,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,26,123593564848040,True,[],n10,IMG_A_HASSAKU34_COUPLE_S026,IMG_A_HASSAKU34_BASELINE_S026,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,27,542252151926337,True,[],n10,IMG_A_HASSAKU34_COUPLE_S027,IMG_A_HASSAKU34_BASELINE_S027,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,28,199717294164273,True,[],n10,IMG_A_HASSAKU34_COUPLE_S028,IMG_A_HASSAKU34_BASELINE_S028,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,29,666066087853522,False,"[""Baseline:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S029,IMG_A_HASSAKU34_BASELINE_S029,valid,valid,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,30,414601728009702,True,[],n10,IMG_A_HASSAKU34_COUPLE_S030,IMG_A_HASSAKU34_BASELINE_S030,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,31,439825770483529,True,[],n10,IMG_A_HASSAKU34_COUPLE_S031,IMG_A_HASSAKU34_BASELINE_S031,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,32,389153207580400,True,[],n00,IMG_A_HASSAKU34_COUPLE_S032,IMG_A_HASSAKU34_BASELINE_S032,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,33,1009454538714501,False,"[""COUPLE:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S033,IMG_A_HASSAKU34_BASELINE_S033,invalid,valid,not_applicable,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,34,728302475273508,True,[],n10,IMG_A_HASSAKU34_COUPLE_S034,IMG_A_HASSAKU34_BASELINE_S034,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,35,610396581318968,False,"[""Baseline:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S035,IMG_A_HASSAKU34_BASELINE_S035,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,36,599732522956656,True,[],n10,IMG_A_HASSAKU34_COUPLE_S036,IMG_A_HASSAKU34_BASELINE_S036,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,37,548324463947985,True,[],n00,IMG_A_HASSAKU34_COUPLE_S037,IMG_A_HASSAKU34_BASELINE_S037,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,38,222691199928748,True,[],n10,IMG_A_HASSAKU34_COUPLE_S038,IMG_A_HASSAKU34_BASELINE_S038,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,39,1106848228013987,True,[],n10,IMG_A_HASSAKU34_COUPLE_S039,IMG_A_HASSAKU34_BASELINE_S039,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,40,1090902091548063,True,[],n00,IMG_A_HASSAKU34_COUPLE_S040,IMG_A_HASSAKU34_BASELINE_S040,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,41,24053563341556,False,"[""Baseline:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S041,IMG_A_HASSAKU34_BASELINE_S041,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,42,51387821721833,True,[],n10,IMG_A_HASSAKU34_COUPLE_S042,IMG_A_HASSAKU34_BASELINE_S042,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,43,929663546255986,True,[],n10,IMG_A_HASSAKU34_COUPLE_S043,IMG_A_HASSAKU34_BASELINE_S043,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,44,990390605325082,False,"[""COUPLE:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S044,IMG_A_HASSAKU34_BASELINE_S044,invalid,valid,not_applicable,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,45,120951537522130,True,[],n11,IMG_A_HASSAKU34_COUPLE_S045,IMG_A_HASSAKU34_BASELINE_S045,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,46,1077062575972243,True,[],n00,IMG_A_HASSAKU34_COUPLE_S046,IMG_A_HASSAKU34_BASELINE_S046,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,47,962327128740371,True,[],n10,IMG_A_HASSAKU34_COUPLE_S047,IMG_A_HASSAKU34_BASELINE_S047,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,48,327548297468782,True,[],n10,IMG_A_HASSAKU34_COUPLE_S048,IMG_A_HASSAKU34_BASELINE_S048,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,49,614984771148606,True,[],n10,IMG_A_HASSAKU34_COUPLE_S049,IMG_A_HASSAKU34_BASELINE_S049,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-Baseline,A_family_1,Hassaku XL v3.4,COUPLE,Baseline,50,632408781556952,True,[],n10,IMG_A_HASSAKU34_COUPLE_S050,IMG_A_HASSAKU34_BASELINE_S050,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,1,50960261244645,True,[],n00,IMG_A_HASSAKU34_COUPLE_S001,IMG_A_HASSAKU34_MASK_S001,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,2,545357278164729,True,[],n11,IMG_A_HASSAKU34_COUPLE_S002,IMG_A_HASSAKU34_MASK_S002,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,3,3727518516818,False,"[""MASK:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S003,IMG_A_HASSAKU34_MASK_S003,valid,valid,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,4,687468541491359,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S004,IMG_A_HASSAKU34_MASK_S004,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,5,938994223746977,True,[],n01,IMG_A_HASSAKU34_COUPLE_S005,IMG_A_HASSAKU34_MASK_S005,valid,valid,0,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,6,1005536918760353,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S006,IMG_A_HASSAKU34_MASK_S006,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,7,373582690877280,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S007,IMG_A_HASSAKU34_MASK_S007,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,8,819074856768894,True,[],n11,IMG_A_HASSAKU34_COUPLE_S008,IMG_A_HASSAKU34_MASK_S008,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,9,1098505983256560,True,[],n10,IMG_A_HASSAKU34_COUPLE_S009,IMG_A_HASSAKU34_MASK_S009,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,10,188448358821992,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S010,IMG_A_HASSAKU34_MASK_S010,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,11,596442207590274,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S011,IMG_A_HASSAKU34_MASK_S011,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,12,890185047829530,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S012,IMG_A_HASSAKU34_MASK_S012,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,13,1083167965340712,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S013,IMG_A_HASSAKU34_MASK_S013,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,14,115615927368964,True,[],n10,IMG_A_HASSAKU34_COUPLE_S014,IMG_A_HASSAKU34_MASK_S014,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,15,311499836100191,True,[],n00,IMG_A_HASSAKU34_COUPLE_S015,IMG_A_HASSAKU34_MASK_S015,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,16,743030456234235,True,[],n01,IMG_A_HASSAKU34_COUPLE_S016,IMG_A_HASSAKU34_MASK_S016,valid,valid,0,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,17,479979161920022,True,[],n00,IMG_A_HASSAKU34_COUPLE_S017,IMG_A_HASSAKU34_MASK_S017,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,18,790952051677973,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S018,IMG_A_HASSAKU34_MASK_S018,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S019,IMG_A_HASSAKU34_MASK_S019,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,20,1001763673035077,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S020,IMG_A_HASSAKU34_MASK_S020,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,21,631230801621922,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S021,IMG_A_HASSAKU34_MASK_S021,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,22,1611300270578,False,"[""COUPLE:composition_invalid"", ""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S022,IMG_A_HASSAKU34_MASK_S022,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,23,242520657833901,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S023,IMG_A_HASSAKU34_MASK_S023,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,24,812577103673801,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S024,IMG_A_HASSAKU34_MASK_S024,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,25,55019264314105,True,[],n10,IMG_A_HASSAKU34_COUPLE_S025,IMG_A_HASSAKU34_MASK_S025,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,26,123593564848040,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S026,IMG_A_HASSAKU34_MASK_S026,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,27,542252151926337,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S027,IMG_A_HASSAKU34_MASK_S027,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,28,199717294164273,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S028,IMG_A_HASSAKU34_MASK_S028,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,29,666066087853522,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S029,IMG_A_HASSAKU34_MASK_S029,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,30,414601728009702,True,[],n11,IMG_A_HASSAKU34_COUPLE_S030,IMG_A_HASSAKU34_MASK_S030,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,31,439825770483529,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S031,IMG_A_HASSAKU34_MASK_S031,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,32,389153207580400,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S032,IMG_A_HASSAKU34_MASK_S032,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,33,1009454538714501,False,"[""COUPLE:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S033,IMG_A_HASSAKU34_MASK_S033,invalid,valid,not_applicable,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,34,728302475273508,True,[],n11,IMG_A_HASSAKU34_COUPLE_S034,IMG_A_HASSAKU34_MASK_S034,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,35,610396581318968,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S035,IMG_A_HASSAKU34_MASK_S035,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,36,599732522956656,True,[],n10,IMG_A_HASSAKU34_COUPLE_S036,IMG_A_HASSAKU34_MASK_S036,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,37,548324463947985,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S037,IMG_A_HASSAKU34_MASK_S037,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,38,222691199928748,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S038,IMG_A_HASSAKU34_MASK_S038,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,39,1106848228013987,False,"[""MASK:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S039,IMG_A_HASSAKU34_MASK_S039,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,40,1090902091548063,True,[],n00,IMG_A_HASSAKU34_COUPLE_S040,IMG_A_HASSAKU34_MASK_S040,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,41,24053563341556,True,[],n10,IMG_A_HASSAKU34_COUPLE_S041,IMG_A_HASSAKU34_MASK_S041,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,42,51387821721833,True,[],n10,IMG_A_HASSAKU34_COUPLE_S042,IMG_A_HASSAKU34_MASK_S042,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,43,929663546255986,False,"[""MASK:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S043,IMG_A_HASSAKU34_MASK_S043,valid,valid,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,44,990390605325082,False,"[""COUPLE:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S044,IMG_A_HASSAKU34_MASK_S044,invalid,valid,not_applicable,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,45,120951537522130,True,[],n10,IMG_A_HASSAKU34_COUPLE_S045,IMG_A_HASSAKU34_MASK_S045,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,46,1077062575972243,False,"[""MASK:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S046,IMG_A_HASSAKU34_MASK_S046,valid,valid,0,uncertain
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,47,962327128740371,False,"[""MASK:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S047,IMG_A_HASSAKU34_MASK_S047,valid,valid,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,48,327548297468782,True,[],n11,IMG_A_HASSAKU34_COUPLE_S048,IMG_A_HASSAKU34_MASK_S048,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,49,614984771148606,False,"[""MASK:attribute_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S049,IMG_A_HASSAKU34_MASK_S049,valid,valid,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-MASK,A_family_2,Hassaku XL v3.4,COUPLE,MASK,50,632408781556952,True,[],n10,IMG_A_HASSAKU34_COUPLE_S050,IMG_A_HASSAKU34_MASK_S050,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,1,50960261244645,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S001,IMG_A_HASSAKU34_AREA_S001,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,2,545357278164729,True,[],n11,IMG_A_HASSAKU34_COUPLE_S002,IMG_A_HASSAKU34_AREA_S002,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,3,3727518516818,True,[],n11,IMG_A_HASSAKU34_COUPLE_S003,IMG_A_HASSAKU34_AREA_S003,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,4,687468541491359,True,[],n10,IMG_A_HASSAKU34_COUPLE_S004,IMG_A_HASSAKU34_AREA_S004,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,5,938994223746977,True,[],n01,IMG_A_HASSAKU34_COUPLE_S005,IMG_A_HASSAKU34_AREA_S005,valid,valid,0,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,6,1005536918760353,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S006,IMG_A_HASSAKU34_AREA_S006,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,7,373582690877280,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S007,IMG_A_HASSAKU34_AREA_S007,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,8,819074856768894,True,[],n11,IMG_A_HASSAKU34_COUPLE_S008,IMG_A_HASSAKU34_AREA_S008,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,9,1098505983256560,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S009,IMG_A_HASSAKU34_AREA_S009,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,10,188448358821992,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S010,IMG_A_HASSAKU34_AREA_S010,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,11,596442207590274,True,[],n01,IMG_A_HASSAKU34_COUPLE_S011,IMG_A_HASSAKU34_AREA_S011,valid,valid,0,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,12,890185047829530,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S012,IMG_A_HASSAKU34_AREA_S012,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,13,1083167965340712,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S013,IMG_A_HASSAKU34_AREA_S013,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,14,115615927368964,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S014,IMG_A_HASSAKU34_AREA_S014,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,15,311499836100191,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S015,IMG_A_HASSAKU34_AREA_S015,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,16,743030456234235,True,[],n01,IMG_A_HASSAKU34_COUPLE_S016,IMG_A_HASSAKU34_AREA_S016,valid,valid,0,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,17,479979161920022,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S017,IMG_A_HASSAKU34_AREA_S017,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,18,790952051677973,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S018,IMG_A_HASSAKU34_AREA_S018,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,19,794524111586701,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S019,IMG_A_HASSAKU34_AREA_S019,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,20,1001763673035077,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S020,IMG_A_HASSAKU34_AREA_S020,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,21,631230801621922,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S021,IMG_A_HASSAKU34_AREA_S021,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,22,1611300270578,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S022,IMG_A_HASSAKU34_AREA_S022,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,23,242520657833901,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S023,IMG_A_HASSAKU34_AREA_S023,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,24,812577103673801,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S024,IMG_A_HASSAKU34_AREA_S024,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,25,55019264314105,True,[],n11,IMG_A_HASSAKU34_COUPLE_S025,IMG_A_HASSAKU34_AREA_S025,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,26,123593564848040,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S026,IMG_A_HASSAKU34_AREA_S026,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,27,542252151926337,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S027,IMG_A_HASSAKU34_AREA_S027,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,28,199717294164273,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S028,IMG_A_HASSAKU34_AREA_S028,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,29,666066087853522,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S029,IMG_A_HASSAKU34_AREA_S029,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,30,414601728009702,True,[],n11,IMG_A_HASSAKU34_COUPLE_S030,IMG_A_HASSAKU34_AREA_S030,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,31,439825770483529,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S031,IMG_A_HASSAKU34_AREA_S031,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,32,389153207580400,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S032,IMG_A_HASSAKU34_AREA_S032,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,33,1009454538714501,False,"[""COUPLE:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S033,IMG_A_HASSAKU34_AREA_S033,invalid,valid,not_applicable,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,34,728302475273508,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S034,IMG_A_HASSAKU34_AREA_S034,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,35,610396581318968,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S035,IMG_A_HASSAKU34_AREA_S035,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,36,599732522956656,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S036,IMG_A_HASSAKU34_AREA_S036,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,37,548324463947985,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S037,IMG_A_HASSAKU34_AREA_S037,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,38,222691199928748,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S038,IMG_A_HASSAKU34_AREA_S038,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,39,1106848228013987,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S039,IMG_A_HASSAKU34_AREA_S039,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,40,1090902091548063,True,[],n00,IMG_A_HASSAKU34_COUPLE_S040,IMG_A_HASSAKU34_AREA_S040,valid,valid,0,0
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,41,24053563341556,False,"[""AREA:composition_uncertain""]",,IMG_A_HASSAKU34_COUPLE_S041,IMG_A_HASSAKU34_AREA_S041,valid,uncertain,1,uncertain
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,42,51387821721833,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S042,IMG_A_HASSAKU34_AREA_S042,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,43,929663546255986,True,[],n10,IMG_A_HASSAKU34_COUPLE_S043,IMG_A_HASSAKU34_AREA_S043,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,44,990390605325082,False,"[""COUPLE:composition_invalid"", ""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S044,IMG_A_HASSAKU34_AREA_S044,invalid,invalid,not_applicable,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,45,120951537522130,True,[],n11,IMG_A_HASSAKU34_COUPLE_S045,IMG_A_HASSAKU34_AREA_S045,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,46,1077062575972243,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S046,IMG_A_HASSAKU34_AREA_S046,valid,invalid,0,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,47,962327128740371,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S047,IMG_A_HASSAKU34_AREA_S047,valid,invalid,1,not_applicable
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,48,327548297468782,True,[],n11,IMG_A_HASSAKU34_COUPLE_S048,IMG_A_HASSAKU34_AREA_S048,valid,valid,1,1
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,49,614984771148606,True,[],n10,IMG_A_HASSAKU34_COUPLE_S049,IMG_A_HASSAKU34_AREA_S049,valid,valid,1,0
+Hassaku XL v3.4:COUPLE-minus-AREA,A_family_2,Hassaku XL v3.4,COUPLE,AREA,50,632408781556952,False,"[""AREA:composition_invalid""]",,IMG_A_HASSAKU34_COUPLE_S050,IMG_A_HASSAKU34_AREA_S050,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,1,50960261244645,True,[],n10,IMG_A_JANKU777_COUPLE_S001,IMG_A_JANKU777_BASELINE_S001,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,2,545357278164729,True,[],n10,IMG_A_JANKU777_COUPLE_S002,IMG_A_JANKU777_BASELINE_S002,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,3,3727518516818,True,[],n10,IMG_A_JANKU777_COUPLE_S003,IMG_A_JANKU777_BASELINE_S003,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,4,687468541491359,True,[],n10,IMG_A_JANKU777_COUPLE_S004,IMG_A_JANKU777_BASELINE_S004,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,5,938994223746977,True,[],n10,IMG_A_JANKU777_COUPLE_S005,IMG_A_JANKU777_BASELINE_S005,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,6,1005536918760353,True,[],n10,IMG_A_JANKU777_COUPLE_S006,IMG_A_JANKU777_BASELINE_S006,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,7,373582690877280,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S007,IMG_A_JANKU777_BASELINE_S007,valid,valid,uncertain,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,8,819074856768894,True,[],n10,IMG_A_JANKU777_COUPLE_S008,IMG_A_JANKU777_BASELINE_S008,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,9,1098505983256560,True,[],n10,IMG_A_JANKU777_COUPLE_S009,IMG_A_JANKU777_BASELINE_S009,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,10,188448358821992,True,[],n10,IMG_A_JANKU777_COUPLE_S010,IMG_A_JANKU777_BASELINE_S010,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,11,596442207590274,True,[],n10,IMG_A_JANKU777_COUPLE_S011,IMG_A_JANKU777_BASELINE_S011,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,12,890185047829530,True,[],n10,IMG_A_JANKU777_COUPLE_S012,IMG_A_JANKU777_BASELINE_S012,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,13,1083167965340712,False,"[""Baseline:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S013,IMG_A_JANKU777_BASELINE_S013,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,14,115615927368964,True,[],n10,IMG_A_JANKU777_COUPLE_S014,IMG_A_JANKU777_BASELINE_S014,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,15,311499836100191,True,[],n10,IMG_A_JANKU777_COUPLE_S015,IMG_A_JANKU777_BASELINE_S015,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,16,743030456234235,True,[],n10,IMG_A_JANKU777_COUPLE_S016,IMG_A_JANKU777_BASELINE_S016,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,17,479979161920022,True,[],n10,IMG_A_JANKU777_COUPLE_S017,IMG_A_JANKU777_BASELINE_S017,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,18,790952051677973,True,[],n10,IMG_A_JANKU777_COUPLE_S018,IMG_A_JANKU777_BASELINE_S018,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,19,794524111586701,True,[],n00,IMG_A_JANKU777_COUPLE_S019,IMG_A_JANKU777_BASELINE_S019,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,20,1001763673035077,True,[],n10,IMG_A_JANKU777_COUPLE_S020,IMG_A_JANKU777_BASELINE_S020,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,21,631230801621922,True,[],n10,IMG_A_JANKU777_COUPLE_S021,IMG_A_JANKU777_BASELINE_S021,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,22,1611300270578,False,"[""Baseline:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S022,IMG_A_JANKU777_BASELINE_S022,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,23,242520657833901,True,[],n00,IMG_A_JANKU777_COUPLE_S023,IMG_A_JANKU777_BASELINE_S023,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,24,812577103673801,True,[],n10,IMG_A_JANKU777_COUPLE_S024,IMG_A_JANKU777_BASELINE_S024,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,25,55019264314105,True,[],n10,IMG_A_JANKU777_COUPLE_S025,IMG_A_JANKU777_BASELINE_S025,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,26,123593564848040,False,"[""Baseline:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S026,IMG_A_JANKU777_BASELINE_S026,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,27,542252151926337,True,[],n10,IMG_A_JANKU777_COUPLE_S027,IMG_A_JANKU777_BASELINE_S027,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,28,199717294164273,True,[],n10,IMG_A_JANKU777_COUPLE_S028,IMG_A_JANKU777_BASELINE_S028,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,29,666066087853522,True,[],n10,IMG_A_JANKU777_COUPLE_S029,IMG_A_JANKU777_BASELINE_S029,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,30,414601728009702,True,[],n10,IMG_A_JANKU777_COUPLE_S030,IMG_A_JANKU777_BASELINE_S030,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,31,439825770483529,False,"[""Baseline:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S031,IMG_A_JANKU777_BASELINE_S031,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,32,389153207580400,True,[],n10,IMG_A_JANKU777_COUPLE_S032,IMG_A_JANKU777_BASELINE_S032,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,33,1009454538714501,True,[],n00,IMG_A_JANKU777_COUPLE_S033,IMG_A_JANKU777_BASELINE_S033,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,34,728302475273508,True,[],n10,IMG_A_JANKU777_COUPLE_S034,IMG_A_JANKU777_BASELINE_S034,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,35,610396581318968,False,"[""Baseline:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S035,IMG_A_JANKU777_BASELINE_S035,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,36,599732522956656,True,[],n00,IMG_A_JANKU777_COUPLE_S036,IMG_A_JANKU777_BASELINE_S036,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,37,548324463947985,True,[],n11,IMG_A_JANKU777_COUPLE_S037,IMG_A_JANKU777_BASELINE_S037,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,38,222691199928748,True,[],n11,IMG_A_JANKU777_COUPLE_S038,IMG_A_JANKU777_BASELINE_S038,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,39,1106848228013987,True,[],n10,IMG_A_JANKU777_COUPLE_S039,IMG_A_JANKU777_BASELINE_S039,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,40,1090902091548063,True,[],n10,IMG_A_JANKU777_COUPLE_S040,IMG_A_JANKU777_BASELINE_S040,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,41,24053563341556,True,[],n10,IMG_A_JANKU777_COUPLE_S041,IMG_A_JANKU777_BASELINE_S041,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,42,51387821721833,True,[],n10,IMG_A_JANKU777_COUPLE_S042,IMG_A_JANKU777_BASELINE_S042,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,43,929663546255986,True,[],n10,IMG_A_JANKU777_COUPLE_S043,IMG_A_JANKU777_BASELINE_S043,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,44,990390605325082,True,[],n10,IMG_A_JANKU777_COUPLE_S044,IMG_A_JANKU777_BASELINE_S044,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,45,120951537522130,True,[],n10,IMG_A_JANKU777_COUPLE_S045,IMG_A_JANKU777_BASELINE_S045,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,46,1077062575972243,True,[],n00,IMG_A_JANKU777_COUPLE_S046,IMG_A_JANKU777_BASELINE_S046,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,47,962327128740371,True,[],n10,IMG_A_JANKU777_COUPLE_S047,IMG_A_JANKU777_BASELINE_S047,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,48,327548297468782,True,[],n10,IMG_A_JANKU777_COUPLE_S048,IMG_A_JANKU777_BASELINE_S048,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,49,614984771148606,True,[],n10,IMG_A_JANKU777_COUPLE_S049,IMG_A_JANKU777_BASELINE_S049,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-Baseline,A_family_1,JANKU v7.77,COUPLE,Baseline,50,632408781556952,True,[],n10,IMG_A_JANKU777_COUPLE_S050,IMG_A_JANKU777_BASELINE_S050,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,1,50960261244645,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S001,IMG_A_JANKU777_MASK_S001,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,2,545357278164729,True,[],n11,IMG_A_JANKU777_COUPLE_S002,IMG_A_JANKU777_MASK_S002,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,3,3727518516818,True,[],n10,IMG_A_JANKU777_COUPLE_S003,IMG_A_JANKU777_MASK_S003,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,4,687468541491359,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S004,IMG_A_JANKU777_MASK_S004,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,5,938994223746977,True,[],n10,IMG_A_JANKU777_COUPLE_S005,IMG_A_JANKU777_MASK_S005,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,6,1005536918760353,True,[],n11,IMG_A_JANKU777_COUPLE_S006,IMG_A_JANKU777_MASK_S006,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,7,373582690877280,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S007,IMG_A_JANKU777_MASK_S007,valid,valid,uncertain,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,8,819074856768894,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S008,IMG_A_JANKU777_MASK_S008,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,9,1098505983256560,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S009,IMG_A_JANKU777_MASK_S009,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,10,188448358821992,True,[],n11,IMG_A_JANKU777_COUPLE_S010,IMG_A_JANKU777_MASK_S010,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,11,596442207590274,True,[],n11,IMG_A_JANKU777_COUPLE_S011,IMG_A_JANKU777_MASK_S011,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,12,890185047829530,True,[],n11,IMG_A_JANKU777_COUPLE_S012,IMG_A_JANKU777_MASK_S012,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,13,1083167965340712,True,[],n10,IMG_A_JANKU777_COUPLE_S013,IMG_A_JANKU777_MASK_S013,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,14,115615927368964,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S014,IMG_A_JANKU777_MASK_S014,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,15,311499836100191,True,[],n11,IMG_A_JANKU777_COUPLE_S015,IMG_A_JANKU777_MASK_S015,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,16,743030456234235,True,[],n10,IMG_A_JANKU777_COUPLE_S016,IMG_A_JANKU777_MASK_S016,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,17,479979161920022,True,[],n11,IMG_A_JANKU777_COUPLE_S017,IMG_A_JANKU777_MASK_S017,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,18,790952051677973,True,[],n10,IMG_A_JANKU777_COUPLE_S018,IMG_A_JANKU777_MASK_S018,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,19,794524111586701,True,[],n01,IMG_A_JANKU777_COUPLE_S019,IMG_A_JANKU777_MASK_S019,valid,valid,0,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,20,1001763673035077,True,[],n10,IMG_A_JANKU777_COUPLE_S020,IMG_A_JANKU777_MASK_S020,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,21,631230801621922,True,[],n11,IMG_A_JANKU777_COUPLE_S021,IMG_A_JANKU777_MASK_S021,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,22,1611300270578,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S022,IMG_A_JANKU777_MASK_S022,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,23,242520657833901,True,[],n01,IMG_A_JANKU777_COUPLE_S023,IMG_A_JANKU777_MASK_S023,valid,valid,0,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,24,812577103673801,True,[],n10,IMG_A_JANKU777_COUPLE_S024,IMG_A_JANKU777_MASK_S024,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,25,55019264314105,True,[],n11,IMG_A_JANKU777_COUPLE_S025,IMG_A_JANKU777_MASK_S025,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,26,123593564848040,True,[],n10,IMG_A_JANKU777_COUPLE_S026,IMG_A_JANKU777_MASK_S026,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,27,542252151926337,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S027,IMG_A_JANKU777_MASK_S027,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,28,199717294164273,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S028,IMG_A_JANKU777_MASK_S028,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,29,666066087853522,True,[],n11,IMG_A_JANKU777_COUPLE_S029,IMG_A_JANKU777_MASK_S029,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,30,414601728009702,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S030,IMG_A_JANKU777_MASK_S030,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,31,439825770483529,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S031,IMG_A_JANKU777_MASK_S031,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,32,389153207580400,True,[],n11,IMG_A_JANKU777_COUPLE_S032,IMG_A_JANKU777_MASK_S032,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,33,1009454538714501,False,"[""MASK:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S033,IMG_A_JANKU777_MASK_S033,valid,valid,0,uncertain
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,34,728302475273508,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S034,IMG_A_JANKU777_MASK_S034,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,35,610396581318968,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S035,IMG_A_JANKU777_MASK_S035,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,36,599732522956656,True,[],n00,IMG_A_JANKU777_COUPLE_S036,IMG_A_JANKU777_MASK_S036,valid,valid,0,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,37,548324463947985,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S037,IMG_A_JANKU777_MASK_S037,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,38,222691199928748,True,[],n11,IMG_A_JANKU777_COUPLE_S038,IMG_A_JANKU777_MASK_S038,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,39,1106848228013987,False,"[""MASK:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S039,IMG_A_JANKU777_MASK_S039,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,40,1090902091548063,True,[],n10,IMG_A_JANKU777_COUPLE_S040,IMG_A_JANKU777_MASK_S040,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,41,24053563341556,True,[],n10,IMG_A_JANKU777_COUPLE_S041,IMG_A_JANKU777_MASK_S041,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,42,51387821721833,True,[],n10,IMG_A_JANKU777_COUPLE_S042,IMG_A_JANKU777_MASK_S042,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,43,929663546255986,True,[],n10,IMG_A_JANKU777_COUPLE_S043,IMG_A_JANKU777_MASK_S043,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,44,990390605325082,True,[],n10,IMG_A_JANKU777_COUPLE_S044,IMG_A_JANKU777_MASK_S044,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,45,120951537522130,True,[],n11,IMG_A_JANKU777_COUPLE_S045,IMG_A_JANKU777_MASK_S045,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,46,1077062575972243,False,"[""MASK:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S046,IMG_A_JANKU777_MASK_S046,valid,invalid,0,not_applicable
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,47,962327128740371,True,[],n11,IMG_A_JANKU777_COUPLE_S047,IMG_A_JANKU777_MASK_S047,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,48,327548297468782,True,[],n11,IMG_A_JANKU777_COUPLE_S048,IMG_A_JANKU777_MASK_S048,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,49,614984771148606,True,[],n10,IMG_A_JANKU777_COUPLE_S049,IMG_A_JANKU777_MASK_S049,valid,valid,1,0
+JANKU v7.77:COUPLE-minus-MASK,A_family_2,JANKU v7.77,COUPLE,MASK,50,632408781556952,True,[],n11,IMG_A_JANKU777_COUPLE_S050,IMG_A_JANKU777_MASK_S050,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,1,50960261244645,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S001,IMG_A_JANKU777_AREA_S001,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,2,545357278164729,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S002,IMG_A_JANKU777_AREA_S002,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,3,3727518516818,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S003,IMG_A_JANKU777_AREA_S003,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,4,687468541491359,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S004,IMG_A_JANKU777_AREA_S004,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,5,938994223746977,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S005,IMG_A_JANKU777_AREA_S005,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,6,1005536918760353,False,"[""AREA:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S006,IMG_A_JANKU777_AREA_S006,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,7,373582690877280,False,"[""COUPLE:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S007,IMG_A_JANKU777_AREA_S007,valid,valid,uncertain,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,8,819074856768894,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S008,IMG_A_JANKU777_AREA_S008,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,9,1098505983256560,True,[],n11,IMG_A_JANKU777_COUPLE_S009,IMG_A_JANKU777_AREA_S009,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,10,188448358821992,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S010,IMG_A_JANKU777_AREA_S010,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,11,596442207590274,False,"[""AREA:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S011,IMG_A_JANKU777_AREA_S011,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,12,890185047829530,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S012,IMG_A_JANKU777_AREA_S012,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,13,1083167965340712,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S013,IMG_A_JANKU777_AREA_S013,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,14,115615927368964,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S014,IMG_A_JANKU777_AREA_S014,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,15,311499836100191,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S015,IMG_A_JANKU777_AREA_S015,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,16,743030456234235,True,[],n11,IMG_A_JANKU777_COUPLE_S016,IMG_A_JANKU777_AREA_S016,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,17,479979161920022,True,[],n11,IMG_A_JANKU777_COUPLE_S017,IMG_A_JANKU777_AREA_S017,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,18,790952051677973,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S018,IMG_A_JANKU777_AREA_S018,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,19,794524111586701,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S019,IMG_A_JANKU777_AREA_S019,valid,invalid,0,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,20,1001763673035077,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S020,IMG_A_JANKU777_AREA_S020,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,21,631230801621922,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S021,IMG_A_JANKU777_AREA_S021,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,22,1611300270578,True,[],n11,IMG_A_JANKU777_COUPLE_S022,IMG_A_JANKU777_AREA_S022,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,23,242520657833901,True,[],n01,IMG_A_JANKU777_COUPLE_S023,IMG_A_JANKU777_AREA_S023,valid,valid,0,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,24,812577103673801,True,[],n11,IMG_A_JANKU777_COUPLE_S024,IMG_A_JANKU777_AREA_S024,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,25,55019264314105,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S025,IMG_A_JANKU777_AREA_S025,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,26,123593564848040,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S026,IMG_A_JANKU777_AREA_S026,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,27,542252151926337,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S027,IMG_A_JANKU777_AREA_S027,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,28,199717294164273,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S028,IMG_A_JANKU777_AREA_S028,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,29,666066087853522,True,[],n11,IMG_A_JANKU777_COUPLE_S029,IMG_A_JANKU777_AREA_S029,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,30,414601728009702,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S030,IMG_A_JANKU777_AREA_S030,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,31,439825770483529,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S031,IMG_A_JANKU777_AREA_S031,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,32,389153207580400,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S032,IMG_A_JANKU777_AREA_S032,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,33,1009454538714501,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S033,IMG_A_JANKU777_AREA_S033,valid,invalid,0,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,34,728302475273508,False,"[""AREA:attribute_uncertain""]",,IMG_A_JANKU777_COUPLE_S034,IMG_A_JANKU777_AREA_S034,valid,valid,1,uncertain
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,35,610396581318968,True,[],n11,IMG_A_JANKU777_COUPLE_S035,IMG_A_JANKU777_AREA_S035,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,36,599732522956656,True,[],n01,IMG_A_JANKU777_COUPLE_S036,IMG_A_JANKU777_AREA_S036,valid,valid,0,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,37,548324463947985,True,[],n11,IMG_A_JANKU777_COUPLE_S037,IMG_A_JANKU777_AREA_S037,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,38,222691199928748,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S038,IMG_A_JANKU777_AREA_S038,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,39,1106848228013987,True,[],n11,IMG_A_JANKU777_COUPLE_S039,IMG_A_JANKU777_AREA_S039,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,40,1090902091548063,True,[],n11,IMG_A_JANKU777_COUPLE_S040,IMG_A_JANKU777_AREA_S040,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,41,24053563341556,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S041,IMG_A_JANKU777_AREA_S041,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,42,51387821721833,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S042,IMG_A_JANKU777_AREA_S042,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,43,929663546255986,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S043,IMG_A_JANKU777_AREA_S043,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,44,990390605325082,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S044,IMG_A_JANKU777_AREA_S044,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,45,120951537522130,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S045,IMG_A_JANKU777_AREA_S045,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,46,1077062575972243,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S046,IMG_A_JANKU777_AREA_S046,valid,invalid,0,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,47,962327128740371,True,[],n11,IMG_A_JANKU777_COUPLE_S047,IMG_A_JANKU777_AREA_S047,valid,valid,1,1
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,48,327548297468782,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S048,IMG_A_JANKU777_AREA_S048,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,49,614984771148606,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S049,IMG_A_JANKU777_AREA_S049,valid,invalid,1,not_applicable
+JANKU v7.77:COUPLE-minus-AREA,A_family_2,JANKU v7.77,COUPLE,AREA,50,632408781556952,False,"[""AREA:composition_invalid""]",,IMG_A_JANKU777_COUPLE_S050,IMG_A_JANKU777_AREA_S050,valid,invalid,1,not_applicable

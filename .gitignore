@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+private/
+raw/
+work/
+2_evaluation_programs/C1/tmp/
+*.log
+*.zip

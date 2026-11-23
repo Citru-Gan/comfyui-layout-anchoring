@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>独立图像评价</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div><p class="eyebrow">独立观察 · 保留初次答案</p><h1>图像评价</h1><p id="reviewer"></p></div><div class="header-actions"><a href="rules/index.html" target="_blank" rel="noopener">完整判读规则 ↗</a><button id="export" type="button">导出进度 / 答卷</button><label class="file-button">导入进度<input id="import" type="file" accept=".json,application/json"></label></div></header>
+<div id="fatal" role="alert" hidden></div><div id="notice" role="status" aria-live="polite">请先阅读规则；所有答案初始为空。</div>
+<div class="topbar"><label><input id="rulesRead" type="checkbox"> 我已阅读完整判读规则，并将独立作答。</label><strong id="progress"></strong></div>
+<nav aria-label="题目导航"><button id="prev" type="button">← 上一张</button><label>跳转 <select id="jump"></select></label><button id="next" type="button">下一张 →</button><button id="unanswered" type="button">下一张未完成</button><span id="position"></span></nav>
+<main>
+<aside class="image-panel"><div class="image-toolbar"><strong id="imageCaption">评价图</strong><button id="toggleReference" type="button" hidden>显示参考线</button></div><button class="image-button" id="enlarge" aria-label="放大当前图像"><img id="image" alt="当前评价图像" width="512" height="512"></button><p class="small" id="imageStatus"></p><p class="small">点击图像可放大。仍为同一张512×512评价图，不更换原图。</p><div id="geometry" hidden></div><div id="targets"></div></aside>
+<section class="form-panel"><div class="section-head"><div><p id="taskScope" class="eyebrow"></p><h2 id="sectionTitle">观察记录</h2></div><button id="saveDraft" type="button">保存草稿</button></div><p id="stageNote" class="stage-note"></p><div id="fields"></div><div id="errors" role="alert" aria-live="assertive"></div><div class="confirmation"><label><input id="confirmIndependent" type="checkbox"> 本阶段各题已由我独立核对。</label><button id="confirm" type="button" class="primary">确认本题</button></div><section id="correctionPanel" hidden><h3>更正或补充说明</h3><p class="small">初次答案保持不变。请写明字段、原判断、拟更正判断与原因；这里不会替换主记录。</p><textarea id="correctionNote" rows="3" placeholder="例如：某字段拟改为……，原因是……"></textarea><button id="addCorrection" type="button">另存说明</button><div id="correctionHistory"></div></section></section>
+</main>
+<footer>问卷在本地浏览器运行，不上传内容。浏览器保存仅作恢复辅助；结束或换设备前请导出JSON并保留文件。</footer>
+<dialog id="imageDialog"><form method="dialog"><button aria-label="关闭放大图">关闭 ✕</button></form><img id="largeImage" alt="放大的当前评价图像"><p>放大显示同一份评价输入。</p></dialog>
+<script src="data.js"></script><script src="core.js"></script><script src="app.js"></script>
+</body></html>

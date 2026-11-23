@@ -1,0 +1,78 @@
+[
+  {
+    "condition": "COUPLE",
+    "N_total": 50,
+    "V": 50,
+    "D": 44,
+    "cells": {
+      "n11": 1,
+      "n10": 9,
+      "n01": 0,
+      "n00": 34
+    },
+    "composition": {
+      "valid": 50
+    },
+    "attribute_success": 10,
+    "spatial_success": 1,
+    "attribute_uncertain_V": 6,
+    "spatial_uncertain_V": 0,
+    "fixed_V_sensitivity_pp": [
+      18.0,
+      30.0
+    ],
+    "difference_pp": 20.454545454545453,
+    "adjusted_center_pp": 19.565217391304348,
+    "ci95_raw_pp": [
+      6.614142685652463,
+      32.516292096956235
+    ],
+    "ci95_display_pp": [
+      6.614142685652463,
+      32.516292096956235
+    ],
+    "p_exact_two_sided": 0.00390625,
+    "p_holm": 0.0078125,
+    "family_size": 2,
+    "family": "C1_within_condition_endpoints"
+  },
+  {
+    "condition": "MASK",
+    "N_total": 50,
+    "V": 47,
+    "D": 42,
+    "cells": {
+      "n11": 5,
+      "n10": 4,
+      "n01": 1,
+      "n00": 32
+    },
+    "composition": {
+      "invalid": 2,
+      "valid": 47,
+      "uncertain": 1
+    },
+    "attribute_success": 9,
+    "spatial_success": 6,
+    "attribute_uncertain_V": 5,
+    "spatial_uncertain_V": 0,
+    "fixed_V_sensitivity_pp": [
+      4.25531914893617,
+      14.893617021276595
+    ],
+    "difference_pp": 7.142857142857143,
+    "adjusted_center_pp": 6.8181818181818175,
+    "ci95_raw_pp": [
+      -4.793755169269011,
+      18.430118805632645
+    ],
+    "ci95_display_pp": [
+      -4.793755169269011,
+      18.430118805632645
+    ],
+    "p_exact_two_sided": 0.375,
+    "p_holm": 0.375,
+    "family_size": 2,
+    "family": "C1_within_condition_endpoints"
+  }
+]

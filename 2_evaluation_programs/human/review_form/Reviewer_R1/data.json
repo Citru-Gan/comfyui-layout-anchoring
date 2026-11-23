@@ -1,0 +1,1719 @@
+{
+  "package_id": "human-review41-public-v1",
+  "reviewer_id": "R1",
+  "instrument_version": "human-review-reuse41-v1",
+  "instructions": "独立完成47项。完整观察41项；仅区域观察6项。所有答案初始为空。",
+  "tasks": [
+    {
+      "id": "H41-5ed850d6692a06e3",
+      "profile": "C2_25",
+      "scope": "full",
+      "image": "assets/H41-5ed850d6692a06e3.jpg",
+      "image_sha256": "ada4df7d54b2cca71b19a795e010d5c8d05af5cb10253ed2fb7739b5991141b2",
+      "reference_image": "assets/H41-5ed850d6692a06e3.reference.png",
+      "reference_sha256": "cf6f41eac99fece4bab77935416a42dbb1f0b434550cb22a212c9f6b1477852a",
+      "reference_image_sha256": "cf6f41eac99fece4bab77935416a42dbb1f0b434550cb22a212c9f6b1477852a",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          192
+        ],
+        "overlap": [
+          192,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          448
+        ],
+        "unassigned": [
+          448,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-179107e196982763",
+      "profile": "B3",
+      "scope": "full",
+      "image": "assets/H41-179107e196982763.jpg",
+      "image_sha256": "0fe9f3f1bd9fb7802a7d7d0fcd93a7ec4d3361005e87ec1d9218df55171484d5"
+    },
+    {
+      "id": "H41-2bebd573db7fe83d",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-2bebd573db7fe83d.jpg",
+      "image_sha256": "03c96333053a0dd722ecddaaa5587d0a62837222bd5d760b280fe842103fbcde"
+    },
+    {
+      "id": "H41-6d9163aaa198c701",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-6d9163aaa198c701.jpg",
+      "image_sha256": "13f71b2dcc437ed7478dd4ccc8fbbc1dc7b95cd21711a5f5b5b288caf094fd21"
+    },
+    {
+      "id": "H41-618575b45acbabc4",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-618575b45acbabc4.jpg",
+      "image_sha256": "23fac7845b55670688e1115861d566d2317f2cfe7cc976c74b528412c667d656"
+    },
+    {
+      "id": "H41-d68f91a77e32ffcf",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-d68f91a77e32ffcf.jpg",
+      "image_sha256": "bdcdb06d47cb13cfb0c1b5e48e79eb75f26ea37887abf1922ffa1a87cb5b8ea9"
+    },
+    {
+      "id": "H41-f11816db2ad88185",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-f11816db2ad88185.jpg",
+      "image_sha256": "265928eba1c7e3677738923add948280b09210b88478ead62cbcd7abcb7b4ceb"
+    },
+    {
+      "id": "H41-14245587c5cdce27",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-14245587c5cdce27.jpg",
+      "image_sha256": "55a371a21de224c0e5aed07782b2a898c072f382106d9321623a0916698b1d91"
+    },
+    {
+      "id": "H41-5990650ccdb3f797",
+      "profile": "C2_25",
+      "scope": "leakage_only",
+      "image": "assets/H41-5990650ccdb3f797.jpg",
+      "image_sha256": "c536260b5a11ac4e9e8585e4cee7199497ef9d237c3eb723f4aa699c4b3d522e",
+      "reference_image": "assets/H41-5990650ccdb3f797.reference.png",
+      "reference_sha256": "4863a026464e47ee2eb7f63e1ab32e52b8d7f6f6aec50534f1ac9f58226c844c",
+      "reference_image_sha256": "4863a026464e47ee2eb7f63e1ab32e52b8d7f6f6aec50534f1ac9f58226c844c",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          192
+        ],
+        "overlap": [
+          192,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          448
+        ],
+        "unassigned": [
+          448,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-e44a9a162b22ca63",
+      "profile": "B5",
+      "scope": "full",
+      "image": "assets/H41-e44a9a162b22ca63.jpg",
+      "image_sha256": "d2f26ba897b36ccb0ce064ba7861103f72079060eed3ac27206932bfeceda6f0"
+    },
+    {
+      "id": "H41-1c23363382a89bff",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-1c23363382a89bff.jpg",
+      "image_sha256": "e9a5224c8223db5bed6eeb9876e0f0e395033b8ba3a3122330081c533fa03613"
+    },
+    {
+      "id": "H41-6cf186394b3ad685",
+      "profile": "B3",
+      "scope": "full",
+      "image": "assets/H41-6cf186394b3ad685.jpg",
+      "image_sha256": "962eb9497b03aab106f7a1fd3604f605ce3b673b51098406cf53903157ca92e2"
+    },
+    {
+      "id": "H41-c363d67deaf27a93",
+      "profile": "C2_25",
+      "scope": "leakage_only",
+      "image": "assets/H41-c363d67deaf27a93.jpg",
+      "image_sha256": "c8a90849776932c35a4220c8b50e6e37d8459f1b550087771f4922694dfcfadf",
+      "reference_image": "assets/H41-c363d67deaf27a93.reference.png",
+      "reference_sha256": "ae88370e8edc3b54646eb3b91bbe8fafd9268731af4df9ec6726749536732aa4",
+      "reference_image_sha256": "ae88370e8edc3b54646eb3b91bbe8fafd9268731af4df9ec6726749536732aa4",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          192
+        ],
+        "overlap": [
+          192,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          448
+        ],
+        "unassigned": [
+          448,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-cec513dab9d0b7e2",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-cec513dab9d0b7e2.jpg",
+      "image_sha256": "67e79fc771a4390a34307c125784cab2b6bd6fbfd356b0d272241ed6e92ebd61"
+    },
+    {
+      "id": "H41-06b3390dec69b77a",
+      "profile": "C2_75",
+      "scope": "full",
+      "image": "assets/H41-06b3390dec69b77a.jpg",
+      "image_sha256": "0f142d3e09db24d5debbd4d1c08bc42fe198fc7f2c4fecc79f6963cde40ce40d",
+      "reference_image": "assets/H41-06b3390dec69b77a.reference.png",
+      "reference_sha256": "637ee8fa2e6a2f4265a21327ad8b874561051cc6ec26d332d309d373e4c6806a",
+      "reference_image_sha256": "637ee8fa2e6a2f4265a21327ad8b874561051cc6ec26d332d309d373e4c6806a",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          64
+        ],
+        "overlap": [
+          64,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          320
+        ],
+        "unassigned": [
+          320,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-5d93b3db5c06ca01",
+      "profile": "C2_25",
+      "scope": "full",
+      "image": "assets/H41-5d93b3db5c06ca01.jpg",
+      "image_sha256": "e9c2c5fa5e691c17d821c5dc528ae5a4e9e96acd19e1644f410d975e4e1920bb",
+      "reference_image": "assets/H41-5d93b3db5c06ca01.reference.png",
+      "reference_sha256": "997e7014f619b49c64ba41767f99cbf30c8d340217f4a5620be704f5c02d3d8e",
+      "reference_image_sha256": "997e7014f619b49c64ba41767f99cbf30c8d340217f4a5620be704f5c02d3d8e",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          192
+        ],
+        "overlap": [
+          192,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          448
+        ],
+        "unassigned": [
+          448,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-d19de2d0ea08cb52",
+      "profile": "B5",
+      "scope": "full",
+      "image": "assets/H41-d19de2d0ea08cb52.jpg",
+      "image_sha256": "6669dec5c0e59d2fb30002bd0626fdfde0fa49180c8a9d3789f36dd479226c61"
+    },
+    {
+      "id": "H41-3d1fc1537f983ce7",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-3d1fc1537f983ce7.jpg",
+      "image_sha256": "ef81bb62cc13ff205ba842b57ede82ce61321f22b35a6fe2d0185488a032b659"
+    },
+    {
+      "id": "H41-bdff267c2e61fa93",
+      "profile": "C2_50",
+      "scope": "leakage_only",
+      "image": "assets/H41-bdff267c2e61fa93.jpg",
+      "image_sha256": "9f2c18b8005c7824136abd9cdcd7bb2317b585293fadbf43d4bc333225c3b186",
+      "reference_image": "assets/H41-bdff267c2e61fa93.reference.png",
+      "reference_sha256": "93bf1200fc7d4b7bd0c48711c77b22bbe8940c98ce6cb8da2a13798d383afc0c",
+      "reference_image_sha256": "93bf1200fc7d4b7bd0c48711c77b22bbe8940c98ce6cb8da2a13798d383afc0c",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          128
+        ],
+        "overlap": [
+          128,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          384
+        ],
+        "unassigned": [
+          384,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-cdb3bfed7651f7bc",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-cdb3bfed7651f7bc.jpg",
+      "image_sha256": "9bac0198110faffed7175fe278849a26dcc3bd481593aa79d16556701617f20e"
+    },
+    {
+      "id": "H41-65651df7a44f44db",
+      "profile": "C2_75",
+      "scope": "full",
+      "image": "assets/H41-65651df7a44f44db.jpg",
+      "image_sha256": "fdb2ab2101e3ca6c5ecf3eb3ccfce8ddc4d1b61ac59f3bdc584b7f1ed391d94b",
+      "reference_image": "assets/H41-65651df7a44f44db.reference.png",
+      "reference_sha256": "a440ee386d0f9917dab7300054b50c22990c66b3884c2403f166562d3e375db2",
+      "reference_image_sha256": "a440ee386d0f9917dab7300054b50c22990c66b3884c2403f166562d3e375db2",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          64
+        ],
+        "overlap": [
+          64,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          320
+        ],
+        "unassigned": [
+          320,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-da9753ccb1031e2f",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-da9753ccb1031e2f.jpg",
+      "image_sha256": "3c092478e682ce26ef456fb4d97c9797ef01640bfb268cd19db9baa7bb62d6b4"
+    },
+    {
+      "id": "H41-ba6866a1ee366bdb",
+      "profile": "B7",
+      "scope": "full",
+      "image": "assets/H41-ba6866a1ee366bdb.jpg",
+      "image_sha256": "d023aff54edb2ea23e269e18531cb8fb31840959182fc5647d49426fdc22ec9c"
+    },
+    {
+      "id": "H41-1c61763c9436aed2",
+      "profile": "C2_50",
+      "scope": "full",
+      "image": "assets/H41-1c61763c9436aed2.jpg",
+      "image_sha256": "a5310d4114fdd5fb320a70af1e293ba27fe7a4479a83853222c5f761982059e4",
+      "reference_image": "assets/H41-1c61763c9436aed2.reference.png",
+      "reference_sha256": "dc413882ed7c043b877b8c7c8ae70b0882ce0d2018b05cd554e72a430ac85411",
+      "reference_image_sha256": "dc413882ed7c043b877b8c7c8ae70b0882ce0d2018b05cd554e72a430ac85411",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          128
+        ],
+        "overlap": [
+          128,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          384
+        ],
+        "unassigned": [
+          384,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-f8d13e5d92b9d512",
+      "profile": "B3",
+      "scope": "full",
+      "image": "assets/H41-f8d13e5d92b9d512.jpg",
+      "image_sha256": "13cda50d5f7ee77ee8a8c0e25fb771f142a828585d7491e9d495468e705d29dc"
+    },
+    {
+      "id": "H41-f2948d2011a99be8",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-f2948d2011a99be8.jpg",
+      "image_sha256": "434cfe144a8702e89a12be1429c6fbda380bf7664e380617f02a7fc8b9412b63"
+    },
+    {
+      "id": "H41-520168555dae9566",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-520168555dae9566.jpg",
+      "image_sha256": "27a434d6a71c08e8c7f191f905e6808105633b13ee4f5e6ef1cc4dca932ff5d0"
+    },
+    {
+      "id": "H41-54ea886571c63fa9",
+      "profile": "B5",
+      "scope": "full",
+      "image": "assets/H41-54ea886571c63fa9.jpg",
+      "image_sha256": "deaa515ae8c2321d98567998575b24739f7d4d2f93745ad0237b6c75d4fe823b"
+    },
+    {
+      "id": "H41-13bafe8698b38cf3",
+      "profile": "B5",
+      "scope": "full",
+      "image": "assets/H41-13bafe8698b38cf3.jpg",
+      "image_sha256": "b400b1ee1966bfabd6e0d8148d4a0443f9d982b5e1fef46b6d2aa67305eb93f6"
+    },
+    {
+      "id": "H41-898c576201aabb00",
+      "profile": "B7",
+      "scope": "full",
+      "image": "assets/H41-898c576201aabb00.jpg",
+      "image_sha256": "0cd97adb43aa5cf91db2b0090711902338c78bf1bf2172afef2fe388e9dc826b"
+    },
+    {
+      "id": "H41-acc394fb4ba7d61d",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-acc394fb4ba7d61d.jpg",
+      "image_sha256": "269739542e343ded3a5be183d0ae1b3f32c8129db432d0e5aede96afdd5001d5"
+    },
+    {
+      "id": "H41-bdc3826375856a11",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-bdc3826375856a11.jpg",
+      "image_sha256": "e263274c2f78eaaeaa494ebae3a630b030f801073976aa79324cac235e5a9dea"
+    },
+    {
+      "id": "H41-0a04d383739a862b",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-0a04d383739a862b.jpg",
+      "image_sha256": "373d76d2aa3afa1b668a2389ed903ad00eb924c09c32d3fdd8abbd2eeaa82843"
+    },
+    {
+      "id": "H41-c90add42a8c62240",
+      "profile": "XY",
+      "scope": "full",
+      "image": "assets/H41-c90add42a8c62240.jpg",
+      "image_sha256": "3ba07e13e67f8ea47577e9f6b3251b6ec9c534890f03a2b0b1c5f77a26b33da8"
+    },
+    {
+      "id": "H41-60a045cdb58672ba",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-60a045cdb58672ba.jpg",
+      "image_sha256": "092a9cfceaa9fbeccb1587d5384e53ade26406e373b42b1b84c41f80567f8c63"
+    },
+    {
+      "id": "H41-c2610ede2430f803",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-c2610ede2430f803.jpg",
+      "image_sha256": "f877ff0c6c5d4a5e39ff7086ed24e60796d6aa1ba82a357958fff39d46c96918"
+    },
+    {
+      "id": "H41-4c4850589d79c7ce",
+      "profile": "C2_50",
+      "scope": "leakage_only",
+      "image": "assets/H41-4c4850589d79c7ce.jpg",
+      "image_sha256": "76272835ee6875cc8be6fd8198df524b7689e7bc46eaa207cf680829dbc0835a",
+      "reference_image": "assets/H41-4c4850589d79c7ce.reference.png",
+      "reference_sha256": "1e438a9efa096de403b12bd50bf351addc85fbebc1649231c6de6ac2aa1983d3",
+      "reference_image_sha256": "1e438a9efa096de403b12bd50bf351addc85fbebc1649231c6de6ac2aa1983d3",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          128
+        ],
+        "overlap": [
+          128,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          384
+        ],
+        "unassigned": [
+          384,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-54a8979a2a8b0ffa",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-54a8979a2a8b0ffa.jpg",
+      "image_sha256": "8941bc974ca2fd28f84414b6d7fff1f1e21d787b2994363b672ff674dedb2b68"
+    },
+    {
+      "id": "H41-9a78ca21b6af9de8",
+      "profile": "B7",
+      "scope": "full",
+      "image": "assets/H41-9a78ca21b6af9de8.jpg",
+      "image_sha256": "4da998897958fffaf14c8eb49ccdf2a59699b0de357bfc7aa223f47db18c8bed"
+    },
+    {
+      "id": "H41-887d5dda03ae8157",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-887d5dda03ae8157.jpg",
+      "image_sha256": "071c8c646fed10a0ed776e5d9dbf1b9819aa6375d3f425ea0bdd62d853fd4061"
+    },
+    {
+      "id": "H41-6ffe1441b24b19da",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-6ffe1441b24b19da.jpg",
+      "image_sha256": "99470555cb414f266a2f3afaaf419b585c77149e81561018b48ba18364c99329"
+    },
+    {
+      "id": "H41-12a8943777152b62",
+      "profile": "C2_75",
+      "scope": "leakage_only",
+      "image": "assets/H41-12a8943777152b62.jpg",
+      "image_sha256": "5aaf8f2a52d2cdd61b65553ed54d26254613c378eb6d99a1f6f5cb8cb0b3be39",
+      "reference_image": "assets/H41-12a8943777152b62.reference.png",
+      "reference_sha256": "e3b5b93e9bf51bccebf2f5519d5f5d97c02badef44189694cb3845b8b586ffbe",
+      "reference_image_sha256": "e3b5b93e9bf51bccebf2f5519d5f5d97c02badef44189694cb3845b8b586ffbe",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          64
+        ],
+        "overlap": [
+          64,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          320
+        ],
+        "unassigned": [
+          320,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-47952cedd3d7a95d",
+      "profile": "C2_50",
+      "scope": "full",
+      "image": "assets/H41-47952cedd3d7a95d.jpg",
+      "image_sha256": "00dd63dcd01068a83852ea23225ee0b913e03982e01e06233b52042889d72019",
+      "reference_image": "assets/H41-47952cedd3d7a95d.reference.png",
+      "reference_sha256": "22721916cbeab2870d40210466b800d7c65cd8924b6b3ef54d2920e476b41007",
+      "reference_image_sha256": "22721916cbeab2870d40210466b800d7c65cd8924b6b3ef54d2920e476b41007",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          128
+        ],
+        "overlap": [
+          128,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          384
+        ],
+        "unassigned": [
+          384,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-95d840ff47d7852a",
+      "profile": "C2_75",
+      "scope": "leakage_only",
+      "image": "assets/H41-95d840ff47d7852a.jpg",
+      "image_sha256": "7f85bbde95ff551100bd513b63478f4c236a139b492df3562078939e36db0fd0",
+      "reference_image": "assets/H41-95d840ff47d7852a.reference.png",
+      "reference_sha256": "cbd50530ef8a01cf996fad5cf653d7bff4d5fbdb524c8adf16a57bf912166d01",
+      "reference_image_sha256": "cbd50530ef8a01cf996fad5cf653d7bff4d5fbdb524c8adf16a57bf912166d01",
+      "geometry": {
+        "x_exclusive": [
+          0,
+          64
+        ],
+        "overlap": [
+          64,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          320
+        ],
+        "unassigned": [
+          320,
+          512
+        ]
+      }
+    },
+    {
+      "id": "H41-09a00f3af06e84a3",
+      "profile": "B3",
+      "scope": "full",
+      "image": "assets/H41-09a00f3af06e84a3.jpg",
+      "image_sha256": "201316fbb61d064fb9f8ada087ad97ce325c04d3507bc8514bb7f2cb26290a8f"
+    },
+    {
+      "id": "H41-f0628d7b6b37cce6",
+      "profile": "C1",
+      "scope": "full",
+      "image": "assets/H41-f0628d7b6b37cce6.jpg",
+      "image_sha256": "503b303ca09bc82f6167d2cf4e5f59899ebb70176204b9e815e3e871bd8ffc68"
+    },
+    {
+      "id": "H41-c509d854f4640657",
+      "profile": "B7",
+      "scope": "full",
+      "image": "assets/H41-c509d854f4640657.jpg",
+      "image_sha256": "f26b36b7edc34c1a1a78df446c2ceae25285a26953858664ba1f290e585466ce"
+    }
+  ],
+  "profiles": {
+    "XY": {
+      "id": "XY",
+      "label": "两人物颜色属性",
+      "target_count": 2,
+      "targets": [
+        {
+          "id": "X",
+          "attributes": [
+            {
+              "key": "Set_X_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_X_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_X_scarf_Correct",
+              "part": "scarf",
+              "color": "棕色",
+              "label": "棕色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "棕色围巾"
+            },
+            {
+              "key": "Set_X_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "Y",
+          "attributes": [
+            {
+              "key": "Set_Y_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_Y_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_Y_scarf_Correct",
+              "part": "scarf",
+              "color": "绿色",
+              "label": "绿色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "绿色围巾"
+            },
+            {
+              "key": "Set_Y_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "依据整体可见特征一对一匹配 X/Y，不按左右位置或单一发色指定身份。本任务不评价空间隔离。",
+      "leakage": [],
+      "geometry": null,
+      "expected_count": 2,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "B3": {
+      "id": "B3",
+      "label": "3人物颜色属性",
+      "target_count": 3,
+      "targets": [
+        {
+          "id": "A",
+          "attributes": [
+            {
+              "key": "Set_A_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_A_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_A_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "attributes": [
+            {
+              "key": "Set_B_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_B_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_B_sweater_Correct",
+              "part": "sweater",
+              "color": "黄色",
+              "label": "黄色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "黄色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "attributes": [
+            {
+              "key": "Set_C_Hair_Correct",
+              "part": "Hair",
+              "color": "绿色",
+              "label": "绿色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "绿色头发"
+            },
+            {
+              "key": "Set_C_eyes_Correct",
+              "part": "eyes",
+              "color": "紫色",
+              "label": "紫色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "紫色眼睛"
+            },
+            {
+              "key": "Set_C_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+      "leakage": [],
+      "geometry": null,
+      "expected_count": 3,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "B5": {
+      "id": "B5",
+      "label": "5人物颜色属性",
+      "target_count": 5,
+      "targets": [
+        {
+          "id": "A",
+          "attributes": [
+            {
+              "key": "Set_A_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_A_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_A_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "attributes": [
+            {
+              "key": "Set_B_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_B_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_B_sweater_Correct",
+              "part": "sweater",
+              "color": "黄色",
+              "label": "黄色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "黄色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "attributes": [
+            {
+              "key": "Set_C_Hair_Correct",
+              "part": "Hair",
+              "color": "绿色",
+              "label": "绿色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "绿色头发"
+            },
+            {
+              "key": "Set_C_eyes_Correct",
+              "part": "eyes",
+              "color": "紫色",
+              "label": "紫色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "紫色眼睛"
+            },
+            {
+              "key": "Set_C_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "attributes": [
+            {
+              "key": "Set_D_Hair_Correct",
+              "part": "Hair",
+              "color": "黄色",
+              "label": "黄色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "黄色头发"
+            },
+            {
+              "key": "Set_D_eyes_Correct",
+              "part": "eyes",
+              "color": "蓝色",
+              "label": "蓝色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "蓝色眼睛"
+            },
+            {
+              "key": "Set_D_sweater_Correct",
+              "part": "sweater",
+              "color": "紫色",
+              "label": "紫色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "紫色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "attributes": [
+            {
+              "key": "Set_E_Hair_Correct",
+              "part": "Hair",
+              "color": "紫色",
+              "label": "紫色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "紫色头发"
+            },
+            {
+              "key": "Set_E_eyes_Correct",
+              "part": "eyes",
+              "color": "红色",
+              "label": "红色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "红色眼睛"
+            },
+            {
+              "key": "Set_E_sweater_Correct",
+              "part": "sweater",
+              "color": "绿色",
+              "label": "绿色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "绿色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+      "leakage": [],
+      "geometry": null,
+      "expected_count": 5,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "B7": {
+      "id": "B7",
+      "label": "7人物颜色属性",
+      "target_count": 7,
+      "targets": [
+        {
+          "id": "A",
+          "attributes": [
+            {
+              "key": "Set_A_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_A_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_A_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "attributes": [
+            {
+              "key": "Set_B_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_B_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_B_sweater_Correct",
+              "part": "sweater",
+              "color": "黄色",
+              "label": "黄色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "黄色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "attributes": [
+            {
+              "key": "Set_C_Hair_Correct",
+              "part": "Hair",
+              "color": "绿色",
+              "label": "绿色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "绿色头发"
+            },
+            {
+              "key": "Set_C_eyes_Correct",
+              "part": "eyes",
+              "color": "紫色",
+              "label": "紫色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "紫色眼睛"
+            },
+            {
+              "key": "Set_C_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "attributes": [
+            {
+              "key": "Set_D_Hair_Correct",
+              "part": "Hair",
+              "color": "黄色",
+              "label": "黄色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "黄色头发"
+            },
+            {
+              "key": "Set_D_eyes_Correct",
+              "part": "eyes",
+              "color": "蓝色",
+              "label": "蓝色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "蓝色眼睛"
+            },
+            {
+              "key": "Set_D_sweater_Correct",
+              "part": "sweater",
+              "color": "紫色",
+              "label": "紫色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "紫色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "E",
+          "attributes": [
+            {
+              "key": "Set_E_Hair_Correct",
+              "part": "Hair",
+              "color": "紫色",
+              "label": "紫色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "紫色头发"
+            },
+            {
+              "key": "Set_E_eyes_Correct",
+              "part": "eyes",
+              "color": "红色",
+              "label": "红色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "红色眼睛"
+            },
+            {
+              "key": "Set_E_sweater_Correct",
+              "part": "sweater",
+              "color": "绿色",
+              "label": "绿色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "绿色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "F",
+          "attributes": [
+            {
+              "key": "Set_F_Hair_Correct",
+              "part": "Hair",
+              "color": "橙色",
+              "label": "橙色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "橙色头发"
+            },
+            {
+              "key": "Set_F_eyes_Correct",
+              "part": "eyes",
+              "color": "蓝色",
+              "label": "蓝色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "蓝色眼睛"
+            },
+            {
+              "key": "Set_F_sweater_Correct",
+              "part": "sweater",
+              "color": "粉色",
+              "label": "粉色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "粉色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "G",
+          "attributes": [
+            {
+              "key": "Set_G_Hair_Correct",
+              "part": "Hair",
+              "color": "粉色",
+              "label": "粉色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "粉色头发"
+            },
+            {
+              "key": "Set_G_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_G_sweater_Correct",
+              "part": "sweater",
+              "color": "橙色",
+              "label": "橙色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "橙色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "本任务只判断头发、眼睛和毛衣，不创建围巾或空间隔离问题。严格区分蓝/紫、绿/黄、红/橙、紫/粉；色类不足以判断记无法判断。人数不足不能按目标列表顺序指定谁缺失；整体身份未定的目标记对应未定。",
+      "leakage": [],
+      "geometry": null,
+      "expected_count": 7,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "C2_25": {
+      "id": "C2_25",
+      "label": "人物属性与指定区域观察（配置 1）",
+      "target_count": 2,
+      "targets": [
+        {
+          "id": "X",
+          "attributes": [
+            {
+              "key": "Set_X_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_X_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_X_scarf_Correct",
+              "part": "scarf",
+              "color": "棕色",
+              "label": "棕色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "棕色围巾"
+            },
+            {
+              "key": "Set_X_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "Y",
+          "attributes": [
+            {
+              "key": "Set_Y_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_Y_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_Y_scarf_Correct",
+              "part": "scarf",
+              "color": "绿色",
+              "label": "绿色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "绿色围巾"
+            },
+            {
+              "key": "Set_Y_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+      "leakage": [
+        {
+          "key": "X_Hair_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现红色头发",
+          "region": "Y"
+        },
+        {
+          "key": "X_eyes_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现绿色眼睛",
+          "region": "Y"
+        },
+        {
+          "key": "X_scarf_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现棕色围巾",
+          "region": "Y"
+        },
+        {
+          "key": "X_sweater_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现蓝色毛衣",
+          "region": "Y"
+        },
+        {
+          "key": "Y_Hair_In_X_Exclusive",
+          "label": "X 独占区内是否出现蓝色头发",
+          "region": "X"
+        },
+        {
+          "key": "Y_eyes_In_X_Exclusive",
+          "label": "X 独占区内是否出现棕色眼睛",
+          "region": "X"
+        },
+        {
+          "key": "Y_scarf_In_X_Exclusive",
+          "label": "X 独占区内是否出现绿色围巾",
+          "region": "X"
+        },
+        {
+          "key": "Y_sweater_In_X_Exclusive",
+          "label": "X 独占区内是否出现红色毛衣",
+          "region": "X"
+        }
+      ],
+      "geometry": {
+        "x_exclusive": [
+          0,
+          192
+        ],
+        "overlap": [
+          192,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          448
+        ],
+        "unassigned": [
+          448,
+          512
+        ]
+      },
+      "expected_count": 2,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "C2_50": {
+      "id": "C2_50",
+      "label": "人物属性与指定区域观察（配置 2）",
+      "target_count": 2,
+      "targets": [
+        {
+          "id": "X",
+          "attributes": [
+            {
+              "key": "Set_X_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_X_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_X_scarf_Correct",
+              "part": "scarf",
+              "color": "棕色",
+              "label": "棕色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "棕色围巾"
+            },
+            {
+              "key": "Set_X_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "Y",
+          "attributes": [
+            {
+              "key": "Set_Y_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_Y_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_Y_scarf_Correct",
+              "part": "scarf",
+              "color": "绿色",
+              "label": "绿色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "绿色围巾"
+            },
+            {
+              "key": "Set_Y_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+      "leakage": [
+        {
+          "key": "X_Hair_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现红色头发",
+          "region": "Y"
+        },
+        {
+          "key": "X_eyes_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现绿色眼睛",
+          "region": "Y"
+        },
+        {
+          "key": "X_scarf_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现棕色围巾",
+          "region": "Y"
+        },
+        {
+          "key": "X_sweater_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现蓝色毛衣",
+          "region": "Y"
+        },
+        {
+          "key": "Y_Hair_In_X_Exclusive",
+          "label": "X 独占区内是否出现蓝色头发",
+          "region": "X"
+        },
+        {
+          "key": "Y_eyes_In_X_Exclusive",
+          "label": "X 独占区内是否出现棕色眼睛",
+          "region": "X"
+        },
+        {
+          "key": "Y_scarf_In_X_Exclusive",
+          "label": "X 独占区内是否出现绿色围巾",
+          "region": "X"
+        },
+        {
+          "key": "Y_sweater_In_X_Exclusive",
+          "label": "X 独占区内是否出现红色毛衣",
+          "region": "X"
+        }
+      ],
+      "geometry": {
+        "x_exclusive": [
+          0,
+          128
+        ],
+        "overlap": [
+          128,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          384
+        ],
+        "unassigned": [
+          384,
+          512
+        ]
+      },
+      "expected_count": 2,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "C2_75": {
+      "id": "C2_75",
+      "label": "人物属性与指定区域观察（配置 3）",
+      "target_count": 2,
+      "targets": [
+        {
+          "id": "X",
+          "attributes": [
+            {
+              "key": "Set_X_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_X_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_X_scarf_Correct",
+              "part": "scarf",
+              "color": "棕色",
+              "label": "棕色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "棕色围巾"
+            },
+            {
+              "key": "Set_X_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "Y",
+          "attributes": [
+            {
+              "key": "Set_Y_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_Y_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_Y_scarf_Correct",
+              "part": "scarf",
+              "color": "绿色",
+              "label": "绿色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "绿色围巾"
+            },
+            {
+              "key": "Set_Y_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "先按整体特征、位置无关地匹配人物并评价属性，再独立检查指定区域中的对象—颜色片段。区域观察不由人物身份或属性正确性推断；忽略重叠区及右侧未分配区，不评价人物分离或人物间背景。",
+      "leakage": [
+        {
+          "key": "X_Hair_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现红色头发",
+          "region": "Y"
+        },
+        {
+          "key": "X_eyes_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现绿色眼睛",
+          "region": "Y"
+        },
+        {
+          "key": "X_scarf_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现棕色围巾",
+          "region": "Y"
+        },
+        {
+          "key": "X_sweater_In_Y_Exclusive",
+          "label": "Y 独占区内是否出现蓝色毛衣",
+          "region": "Y"
+        },
+        {
+          "key": "Y_Hair_In_X_Exclusive",
+          "label": "X 独占区内是否出现蓝色头发",
+          "region": "X"
+        },
+        {
+          "key": "Y_eyes_In_X_Exclusive",
+          "label": "X 独占区内是否出现棕色眼睛",
+          "region": "X"
+        },
+        {
+          "key": "Y_scarf_In_X_Exclusive",
+          "label": "X 独占区内是否出现绿色围巾",
+          "region": "X"
+        },
+        {
+          "key": "Y_sweater_In_X_Exclusive",
+          "label": "X 独占区内是否出现红色毛衣",
+          "region": "X"
+        }
+      ],
+      "geometry": {
+        "x_exclusive": [
+          0,
+          64
+        ],
+        "overlap": [
+          64,
+          256
+        ],
+        "y_exclusive": [
+          256,
+          320
+        ],
+        "unassigned": [
+          320,
+          512
+        ]
+      },
+      "expected_count": 2,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    },
+    "C1": {
+      "id": "C1",
+      "label": "两人物属性与人物关系",
+      "target_count": 2,
+      "targets": [
+        {
+          "id": "X",
+          "attributes": [
+            {
+              "key": "Set_X_Hair_Correct",
+              "part": "Hair",
+              "color": "红色",
+              "label": "红色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "红色头发"
+            },
+            {
+              "key": "Set_X_eyes_Correct",
+              "part": "eyes",
+              "color": "绿色",
+              "label": "绿色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "绿色眼睛"
+            },
+            {
+              "key": "Set_X_scarf_Correct",
+              "part": "scarf",
+              "color": "棕色",
+              "label": "棕色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "棕色围巾"
+            },
+            {
+              "key": "Set_X_sweater_Correct",
+              "part": "sweater",
+              "color": "蓝色",
+              "label": "蓝色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "蓝色毛衣"
+            }
+          ]
+        },
+        {
+          "id": "Y",
+          "attributes": [
+            {
+              "key": "Set_Y_Hair_Correct",
+              "part": "Hair",
+              "color": "蓝色",
+              "label": "蓝色头发",
+              "hint": "判断主体发色；正常光影不扣分。明确实质双色为不符合；光影与实质混色无法区分为无法判断。",
+              "expected": "蓝色头发"
+            },
+            {
+              "key": "Set_Y_eyes_Correct",
+              "part": "eyes",
+              "color": "棕色",
+              "label": "棕色眼睛",
+              "hint": "只判断虹膜。任一清楚虹膜明确不符即不符合；一眼明确符合、另一眼仅模糊且无反证可符合。",
+              "expected": "棕色眼睛"
+            },
+            {
+              "key": "Set_Y_scarf_Correct",
+              "part": "scarf",
+              "color": "绿色",
+              "label": "绿色围巾",
+              "hint": "须能辨认围巾类别、目标色面料与人物归属。确认缺围巾为不符合；遮挡不足以判断为无法判断。",
+              "expected": "绿色围巾"
+            },
+            {
+              "key": "Set_Y_sweater_Correct",
+              "part": "sweater",
+              "color": "红色",
+              "label": "红色毛衣",
+              "hint": "可辨认的针织上衣，包括套头衫、开衫、背心或短袖；目标色须在可辨衣片上。外套不能替代毛衣。",
+              "expected": "红色毛衣"
+            }
+          ]
+        }
+      ],
+      "extra_hint": "先按整个人物匹配身份，再分别记录人物关系和人物之间背景；身份未定不自动使两项空间观察未定。",
+      "leakage": [],
+      "geometry": null,
+      "is_c1": true,
+      "expected_count": 2,
+      "attribute_values": [
+        "yes",
+        "no",
+        "uncertain",
+        "not_applicable"
+      ]
+    }
+  },
+  "rules": "rules/index.html",
+  "planned_scope_counts": {
+    "full": 41,
+    "leakage_only": 6
+  },
+  "binding_sha256": "0525913f46bb8f8603b0a7a2ba959cf7da75eac549e2693184562b5c33b8a17c",
+  "bindings": {
+    "data_binding_sha256": "0525913f46bb8f8603b0a7a2ba959cf7da75eac549e2693184562b5c33b8a17c",
+    "core_sha256": "91303a4adfa5b1e0073fe0b1a7b4ae59b6483f100fd7009cb0b731cd5a3b111b",
+    "app_sha256": "b435509eabec8de80cf527219a4bdab5f2790ce9ed6fb4d99e4a898894e88e92",
+    "rules_text_sha256": "fb3f0953601df547c4894175f7245dd37ecacabc03bdccabc83a17c3d66599c5"
+  }
+}

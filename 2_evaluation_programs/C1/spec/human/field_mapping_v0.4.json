@@ -1,0 +1,139 @@
+{
+  "protocol_version": "common-rules-v0.4",
+  "fields": {
+    "Visible_Persons": {
+      "label": "Visible_Persons",
+      "options": null,
+      "required": true
+    },
+    "Character_Count": {
+      "label": "Character_Count",
+      "options": null,
+      "required": true
+    },
+    "Foreign_Figure_Present": {
+      "label": "Foreign_Figure_Present",
+      "options": {
+        "有": "yes",
+        "无": "no",
+        "无法判断": "uncertain"
+      },
+      "required": true
+    },
+    "Target_Assignment": {
+      "label": "Target_Assignment",
+      "options": null,
+      "required": true
+    },
+    "Set_X_Hair_Correct": {
+      "label": "X 红色头发",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_X_eyes_Correct": {
+      "label": "X 绿色眼睛",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_X_scarf_Correct": {
+      "label": "X 棕色围巾",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_X_sweater_Correct": {
+      "label": "X 蓝色毛衣",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_Y_Hair_Correct": {
+      "label": "Y 蓝色头发",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_Y_eyes_Correct": {
+      "label": "Y 棕色眼睛",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_Y_scarf_Correct": {
+      "label": "Y 绿色围巾",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Set_Y_sweater_Correct": {
+      "label": "Y 红色毛衣",
+      "options": {
+        "符合": "yes",
+        "不符合": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Spatial_Relationship": {
+      "label": "Spatial_Relationship",
+      "options": {
+        "分离": "separated",
+        "相邻或接触": "adjacent",
+        "融合": "merged",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    },
+    "Background_Between": {
+      "label": "Background_Between",
+      "options": {
+        "有": "yes",
+        "无": "no",
+        "无法判断": "uncertain",
+        "不适用": "not_applicable"
+      },
+      "required": true
+    }
+  },
+  "assignment_options": {
+    "匹配明确": "matched",
+    "无法判断": "uncertain",
+    "不适用（结构缺失）": "not_applicable"
+  },
+  "character_count": "nonnegative integer; explicit unknown=null; blank is incomplete",
+  "defaults": null,
+  "canonical_response_schema": "../VLM/c1_response_schema_v0.4.json",
+  "endpoints": "computed by shared code, not entered"
+}

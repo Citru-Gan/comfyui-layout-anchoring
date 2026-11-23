@@ -1,0 +1,300 @@
+{
+  "A": {
+    "targets": [
+      "X",
+      "Y"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        256,
+        0,
+        512
+      ],
+      [
+        256,
+        512,
+        0,
+        512
+      ]
+    ],
+    "pairs": [
+      "X-Y"
+    ],
+    "seam_boundaries_x": [
+      256
+    ],
+    "one_per_region": true,
+    "outside_union": null
+  },
+  "B3": {
+    "targets": [
+      "A",
+      "B",
+      "C"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        169,
+        0,
+        512
+      ],
+      [
+        169,
+        343,
+        0,
+        512
+      ],
+      [
+        343,
+        512,
+        0,
+        512
+      ]
+    ],
+    "pairs": [
+      "A-B",
+      "B-C"
+    ],
+    "seam_boundaries_x": [
+      169,
+      343
+    ],
+    "one_per_region": true,
+    "outside_union": null
+  },
+  "B5": {
+    "targets": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        102,
+        0,
+        512
+      ],
+      [
+        102,
+        205,
+        0,
+        512
+      ],
+      [
+        205,
+        307,
+        0,
+        512
+      ],
+      [
+        307,
+        410,
+        0,
+        512
+      ],
+      [
+        410,
+        512,
+        0,
+        512
+      ]
+    ],
+    "pairs": [
+      "A-B",
+      "B-C",
+      "C-D",
+      "D-E"
+    ],
+    "seam_boundaries_x": [
+      102,
+      205,
+      307,
+      410
+    ],
+    "one_per_region": true,
+    "outside_union": null
+  },
+  "B7": {
+    "targets": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        73,
+        0,
+        512
+      ],
+      [
+        73,
+        146,
+        0,
+        512
+      ],
+      [
+        146,
+        220,
+        0,
+        512
+      ],
+      [
+        220,
+        292,
+        0,
+        512
+      ],
+      [
+        292,
+        366,
+        0,
+        512
+      ],
+      [
+        366,
+        439,
+        0,
+        512
+      ],
+      [
+        439,
+        512,
+        0,
+        512
+      ]
+    ],
+    "pairs": [
+      "A-B",
+      "B-C",
+      "C-D",
+      "D-E",
+      "E-F",
+      "F-G"
+    ],
+    "seam_boundaries_x": [
+      73,
+      146,
+      220,
+      292,
+      366,
+      439
+    ],
+    "one_per_region": true,
+    "outside_union": null
+  },
+  "C1": {
+    "targets": [
+      "X",
+      "Y"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        51,
+        179,
+        102,
+        410
+      ],
+      [
+        333,
+        461,
+        102,
+        410
+      ]
+    ],
+    "pairs": [],
+    "seam_boundaries_x": [],
+    "one_per_region": true,
+    "outside_union": "c1"
+  },
+  "C2_25": {
+    "targets": [
+      "X",
+      "Y"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        256,
+        0,
+        512
+      ],
+      [
+        192,
+        448,
+        0,
+        512
+      ]
+    ],
+    "pairs": [],
+    "seam_boundaries_x": [],
+    "one_per_region": false,
+    "outside_union": [
+      448,
+      512
+    ]
+  },
+  "C2_50": {
+    "targets": [
+      "X",
+      "Y"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        256,
+        0,
+        512
+      ],
+      [
+        128,
+        384,
+        0,
+        512
+      ]
+    ],
+    "pairs": [],
+    "seam_boundaries_x": [],
+    "one_per_region": false,
+    "outside_union": [
+      384,
+      512
+    ]
+  },
+  "C2_75": {
+    "targets": [
+      "X",
+      "Y"
+    ],
+    "boxes_512_x0_x1_y0_y1": [
+      [
+        0,
+        256,
+        0,
+        512
+      ],
+      [
+        64,
+        320,
+        0,
+        512
+      ]
+    ],
+    "pairs": [],
+    "seam_boundaries_x": [],
+    "one_per_region": false,
+    "outside_union": [
+      320,
+      512
+    ]
+  }
+}

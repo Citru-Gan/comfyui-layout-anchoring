@@ -1,0 +1,232 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Human choice observations: C2_75",
+  "description": "Adapted from common-rules-v0.4. Structure only; cross-field validator required before execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "Visible_Persons",
+    "Character_Count",
+    "Foreign_Figure_Present",
+    "Target_Assignment",
+    "Set_X_Hair_Correct",
+    "Set_X_eyes_Correct",
+    "Set_X_scarf_Correct",
+    "Set_X_sweater_Correct",
+    "Set_Y_Hair_Correct",
+    "Set_Y_eyes_Correct",
+    "Set_Y_scarf_Correct",
+    "Set_Y_sweater_Correct",
+    "X_Hair_In_Y_Exclusive",
+    "X_eyes_In_Y_Exclusive",
+    "X_scarf_In_Y_Exclusive",
+    "X_sweater_In_Y_Exclusive",
+    "Y_Hair_In_X_Exclusive",
+    "Y_eyes_In_X_Exclusive",
+    "Y_scarf_In_X_Exclusive",
+    "Y_sweater_In_X_Exclusive"
+  ],
+  "properties": {
+    "Visible_Persons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "person_id",
+          "location"
+        ],
+        "properties": {
+          "person_id": {
+            "$ref": "#/definitions/personId"
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "Character_Count": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Foreign_Figure_Present": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "Target_Assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "X",
+        "Y"
+      ],
+      "properties": {
+        "X": {
+          "$ref": "#/definitions/assignment"
+        },
+        "Y": {
+          "$ref": "#/definitions/assignment"
+        }
+      }
+    },
+    "Set_X_Hair_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_X_eyes_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_X_scarf_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_X_sweater_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_Y_Hair_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_Y_eyes_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_Y_scarf_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "Set_Y_sweater_Correct": {
+      "$ref": "#/definitions/observation"
+    },
+    "X_Hair_In_Y_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "X_eyes_In_Y_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "X_scarf_In_Y_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "X_sweater_In_Y_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "Y_Hair_In_X_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "Y_eyes_In_X_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "Y_scarf_In_X_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    },
+    "Y_sweater_In_X_Exclusive": {
+      "$ref": "#/definitions/yesNoUnknown"
+    }
+  },
+  "definitions": {
+    "personId": {
+      "type": "string",
+      "pattern": "^P[1-9][0-9]*$"
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "uncertain",
+            "not_applicable"
+          ]
+        }
+      }
+    },
+    "yesNoUnknown": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "uncertain"
+          ]
+        }
+      }
+    },
+    "assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "person_id"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "matched",
+            "uncertain",
+            "not_applicable"
+          ]
+        },
+        "person_id": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/personId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "matched"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "person_id": {
+                "$ref": "#/definitions/personId"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "person_id": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,416 @@
+[
+  {
+    "family": "A_family_1",
+    "comparison": "WAI v17:COUPLE-minus-Baseline",
+    "rank": 1,
+    "internal_p": 5.684341886080802e-14,
+    "placeholder": false,
+    "multiplier": 4,
+    "adjusted_internal": 2.2737367544323206e-13
+  },
+  {
+    "family": "A_family_1",
+    "comparison": "JANKU v7.77:COUPLE-minus-Baseline",
+    "rank": 2,
+    "internal_p": 1.4551915228366852e-11,
+    "placeholder": false,
+    "multiplier": 3,
+    "adjusted_internal": 4.3655745685100555e-11
+  },
+  {
+    "family": "A_family_1",
+    "comparison": "Hassaku XL v3.4:COUPLE-minus-Baseline",
+    "rank": 3,
+    "internal_p": 1.4901161193847656e-08,
+    "placeholder": false,
+    "multiplier": 2,
+    "adjusted_internal": 2.9802322387695312e-08
+  },
+  {
+    "family": "A_family_1",
+    "comparison": "Illustrious XL v0.1:COUPLE-minus-Baseline",
+    "rank": 4,
+    "internal_p": 0.0390625,
+    "placeholder": false,
+    "multiplier": 1,
+    "adjusted_internal": 0.0390625
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "WAI v17:COUPLE-minus-MASK",
+    "rank": 1,
+    "internal_p": 0.00341796875,
+    "placeholder": false,
+    "multiplier": 8,
+    "adjusted_internal": 0.02734375
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "JANKU v7.77:COUPLE-minus-MASK",
+    "rank": 2,
+    "internal_p": 0.004180908203125,
+    "placeholder": false,
+    "multiplier": 7,
+    "adjusted_internal": 0.029266357421875
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "Hassaku XL v3.4:COUPLE-minus-MASK",
+    "rank": 3,
+    "internal_p": 0.109375,
+    "placeholder": false,
+    "multiplier": 6,
+    "adjusted_internal": 0.65625
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "Illustrious XL v0.1:COUPLE-minus-AREA",
+    "rank": 4,
+    "internal_p": 0.25,
+    "placeholder": false,
+    "multiplier": 5,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "JANKU v7.77:COUPLE-minus-AREA",
+    "rank": 5,
+    "internal_p": 0.5,
+    "placeholder": false,
+    "multiplier": 4,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "Hassaku XL v3.4:COUPLE-minus-AREA",
+    "rank": 6,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 3,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "Illustrious XL v0.1:COUPLE-minus-MASK",
+    "rank": 7,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 2,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "A_family_2",
+    "comparison": "WAI v17:COUPLE-minus-AREA",
+    "rank": 8,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 1,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "C1_within_condition_endpoints",
+    "comparison": "COUPLE",
+    "rank": 1,
+    "internal_p": 0.00390625,
+    "placeholder": false,
+    "multiplier": 2,
+    "adjusted_internal": 0.0078125
+  },
+  {
+    "family": "C1_within_condition_endpoints",
+    "comparison": "MASK",
+    "rank": 2,
+    "internal_p": 0.375,
+    "placeholder": false,
+    "multiplier": 1,
+    "adjusted_internal": 0.375
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 29,
+    "rank": 1,
+    "internal_p": 3.552713678800501e-15,
+    "placeholder": false,
+    "multiplier": 32,
+    "adjusted_internal": 1.1368683772161603e-13
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 25,
+    "rank": 2,
+    "internal_p": 2.3283064365386963e-10,
+    "placeholder": false,
+    "multiplier": 31,
+    "adjusted_internal": 7.2177499532699585e-09
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 8,
+    "rank": 3,
+    "internal_p": 7.450580596923828e-09,
+    "placeholder": false,
+    "multiplier": 30,
+    "adjusted_internal": 2.2351741790771484e-07
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 14,
+    "rank": 4,
+    "internal_p": 4.76837158203125e-07,
+    "placeholder": false,
+    "multiplier": 29,
+    "adjusted_internal": 1.3828277587890625e-05
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 10,
+    "rank": 5,
+    "internal_p": 0.0001220703125,
+    "placeholder": false,
+    "multiplier": 28,
+    "adjusted_internal": 0.00341796875
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 22,
+    "rank": 6,
+    "internal_p": 0.001953125,
+    "placeholder": false,
+    "multiplier": 27,
+    "adjusted_internal": 0.052734375
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 13,
+    "rank": 7,
+    "internal_p": 0.0078125,
+    "placeholder": false,
+    "multiplier": 26,
+    "adjusted_internal": 0.203125
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 28,
+    "rank": 8,
+    "internal_p": 0.021484375,
+    "placeholder": false,
+    "multiplier": 25,
+    "adjusted_internal": 0.537109375
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 31,
+    "rank": 9,
+    "internal_p": 0.03125,
+    "placeholder": false,
+    "multiplier": 24,
+    "adjusted_internal": 0.75
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 27,
+    "rank": 10,
+    "internal_p": 0.11846923828125,
+    "placeholder": false,
+    "multiplier": 23,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 18,
+    "rank": 11,
+    "internal_p": 0.125,
+    "placeholder": false,
+    "multiplier": 22,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 32,
+    "rank": 12,
+    "internal_p": 0.125,
+    "placeholder": false,
+    "multiplier": 21,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 1,
+    "rank": 13,
+    "internal_p": 0.25,
+    "placeholder": false,
+    "multiplier": 20,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 5,
+    "rank": 14,
+    "internal_p": 0.3876953125,
+    "placeholder": false,
+    "multiplier": 19,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 7,
+    "rank": 15,
+    "internal_p": 0.548828125,
+    "placeholder": false,
+    "multiplier": 18,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 26,
+    "rank": 16,
+    "internal_p": 0.625,
+    "placeholder": false,
+    "multiplier": 17,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 9,
+    "rank": 17,
+    "internal_p": 0.6875,
+    "placeholder": false,
+    "multiplier": 16,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 2,
+    "rank": 18,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 15,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 3,
+    "rank": 19,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 14,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 4,
+    "rank": 20,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 13,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 6,
+    "rank": 21,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 12,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 11,
+    "rank": 22,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 11,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 12,
+    "rank": 23,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 10,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 15,
+    "rank": 24,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 9,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 16,
+    "rank": 25,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 8,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 17,
+    "rank": 26,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 7,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 19,
+    "rank": 27,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 6,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 20,
+    "rank": 28,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 5,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 21,
+    "rank": 29,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 4,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 23,
+    "rank": 30,
+    "internal_p": 1.0,
+    "placeholder": true,
+    "multiplier": 3,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 24,
+    "rank": 31,
+    "internal_p": 1.0,
+    "placeholder": true,
+    "multiplier": 2,
+    "adjusted_internal": 1.0
+  },
+  {
+    "family": "method_comparisons_32",
+    "comparison": 30,
+    "rank": 32,
+    "internal_p": 1.0,
+    "placeholder": false,
+    "multiplier": 1,
+    "adjusted_internal": 1.0
+  }
+]

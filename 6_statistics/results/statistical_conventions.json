@@ -1,0 +1,25 @@
+{
+  "confidence_level": 0.95,
+  "normal_quantile": 1.9599639845400536,
+  "interval": "Bonett-Price adjusted-Wald",
+  "interval_multiplicity_adjusted": false,
+  "difference_units": "percentage points for fields ending in _pp",
+  "experiment_a_bp95_units": "proportion; multiply raw_interval and display_interval by 100 for percentage points",
+  "experiment_a_direction": "COUPLE success minus comparator success",
+  "experiment_c1_direction": "attribute success minus spatial success within the same image",
+  "method_cell_order": "method_native",
+  "method_direction": "preferred_difference in analysis_plan.json",
+  "mcnemar": "exact two-sided binomial conditional on discordant pairs",
+  "zero_eligible": "not estimable; effect, interval, raw p and adjusted p remain null",
+  "positive_eligible_zero_discordant": "exact p = 1",
+  "holm_families": [
+    4,
+    8,
+    2,
+    32
+  ],
+  "holm_missing": "p = 1 placeholders only within the correction trace; the family remains 32",
+  "full50": "Four distinct states; logical uncertainty ranges are not confidence intervals",
+  "plan_timing": "after_descriptive_summaries_before_any_new_p_values_or_confidence_intervals",
+  "preregistered": false
+}

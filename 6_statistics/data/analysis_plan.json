@@ -1,0 +1,283 @@
+{
+  "timing": "after_descriptive_summaries_before_any_new_p_values_or_confidence_intervals",
+  "preregistered": false,
+  "inference": {
+    "family_size": 32,
+    "comparisons": [
+      {
+        "id": 1,
+        "condition": "A_Illustrious",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 2,
+        "condition": "A_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 3,
+        "condition": "A_Hassaku",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 4,
+        "condition": "A_JANKU",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 5,
+        "condition": "B3_Illustrious",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 6,
+        "condition": "B3_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 7,
+        "condition": "B5_Illustrious",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 8,
+        "condition": "B5_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 9,
+        "condition": "B7_Illustrious",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 10,
+        "condition": "B7_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 11,
+        "condition": "C1_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 12,
+        "condition": "C2_25_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 13,
+        "condition": "C2_50_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 14,
+        "condition": "C2_75_WAI",
+        "endpoint": "composition_failure",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_determinate"
+      },
+      {
+        "id": 15,
+        "condition": "A_Illustrious",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 16,
+        "condition": "A_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 17,
+        "condition": "A_Hassaku",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 18,
+        "condition": "A_JANKU",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 19,
+        "condition": "B3_Illustrious",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 20,
+        "condition": "B3_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 21,
+        "condition": "B5_Illustrious",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 22,
+        "condition": "B5_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 23,
+        "condition": "B7_Illustrious",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 24,
+        "condition": "B7_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 25,
+        "condition": "C1_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 26,
+        "condition": "C2_25_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 27,
+        "condition": "C2_50_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 28,
+        "condition": "C2_75_WAI",
+        "endpoint": "strict_attribute",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_attribute_determinate"
+      },
+      {
+        "id": 29,
+        "condition": "C1_WAI",
+        "endpoint": "spatial_separation",
+        "preferred_difference": "method_minus_native",
+        "eligibility": "both_composition_valid_and_spatial_determinate"
+      },
+      {
+        "id": 30,
+        "condition": "C2_25_WAI",
+        "endpoint": "any_direction_leakage",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_valid_and_any_leakage_determinate"
+      },
+      {
+        "id": 31,
+        "condition": "C2_50_WAI",
+        "endpoint": "any_direction_leakage",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_valid_and_any_leakage_determinate"
+      },
+      {
+        "id": 32,
+        "condition": "C2_75_WAI",
+        "endpoint": "any_direction_leakage",
+        "preferred_difference": "native_minus_method",
+        "eligibility": "both_composition_valid_and_any_leakage_determinate"
+      }
+    ],
+    "test": "two_sided_exact_McNemar",
+    "interval": "Bonett_Price_adjusted_Wald_95pct_per_comparison",
+    "multiplicity": "Holm",
+    "alpha": 0.05,
+    "zero_eligible_pairs": "not_estimable_no_effect_ci_or_p_keep_family_size_32",
+    "positive_N_zero_discordant_pairs": "exact_p_1"
+  },
+  "descriptive": {
+    "additional_endpoint": "composition_valid_and_strict_attribute_success",
+    "states": [
+      "confirmed_success",
+      "confirmed_failure",
+      "uncertain",
+      "data_or_technical_missing"
+    ],
+    "planned_denominator_per_side": 50,
+    "uncertain_is_failure": false,
+    "in_inferential_family": false,
+    "state_rule_priority": [
+      {
+        "when": "technical_available != '1' or structure_available != '1'",
+        "state": "data_or_technical_missing"
+      },
+      {
+        "when": "composition_status == 'invalid'",
+        "state": "confirmed_failure"
+      },
+      {
+        "when": "composition_status == 'uncertain'",
+        "state": "uncertain"
+      },
+      {
+        "when": "composition_status == 'valid' and attribute_value == '1'",
+        "state": "confirmed_success"
+      },
+      {
+        "when": "composition_status == 'valid' and attribute_value == '0'",
+        "state": "confirmed_failure"
+      },
+      {
+        "when": "composition_status == 'valid' and attribute_status == 'uncertain'",
+        "state": "uncertain"
+      }
+    ],
+    "possible_range": {
+      "low_percent": "100 * confirmed_success / planned_denominator_per_side",
+      "high_percent": "100 * (confirmed_success + uncertain) / planned_denominator_per_side",
+      "when_data_or_technical_missing_positive": "Both range endpoints are null",
+      "interpretation": "Logical range, not a confidence interval"
+    }
+  }
+}

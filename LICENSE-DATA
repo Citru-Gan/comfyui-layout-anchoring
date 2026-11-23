@@ -1,0 +1,12 @@
+SPDX-License-Identifier: CC-BY-4.0
+
+The original evaluation prompts, schemas, experiment-input text, public categorical judgments, and statistical data/results in this repository are licensed by Citru-Gan under the Creative Commons Attribution 4.0 International license.
+
+License and legal terms:
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Credit: Citru-Gan, comfyui-layout-anchoring.
+Indicate modifications when sharing adapted material.
+
+Program code and executable workflow configuration are covered by the repository's GNU GPL version 3 license instead. Existing third-party copyright and license notices retain their original scope. Image files, model weights and full raw evaluation responses are not distributed under this repository license.

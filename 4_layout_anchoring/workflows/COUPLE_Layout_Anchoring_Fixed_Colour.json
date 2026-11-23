@@ -1,0 +1,1112 @@
+{
+  "id": "6dfc316e-666b-5275-ac0f-5626c6345561",
+  "revision": 0,
+  "last_node_id": 52,
+  "last_link_id": 30,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        20,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 2,
+          "links": [
+            6,
+            17
+          ]
+        }
+      ],
+      "title": "checkpoint",
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "widgets_values": [
+        "Illustrious\\WAI_v17_illustrious.safetensors"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "PCLazyTextEncode",
+      "pos": [
+        20,
+        480
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            9,
+            13
+          ]
+        }
+      ],
+      "title": "PC: Schedule Prompt (positive)",
+      "properties": {
+        "Node name for S&R": "PCLazyTextEncode"
+      },
+      "widgets_values": [
+        "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "PCLazyLoraLoader",
+      "pos": [
+        20,
+        260
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 3
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 21
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            8,
+            12
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": [
+            1,
+            4
+          ]
+        }
+      ],
+      "title": "PC: Schedule LoRAs",
+      "properties": {
+        "Node name for S&R": "PCLazyLoraLoader"
+      },
+      "widgets_values": [
+        "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "PrimitiveNode",
+      "pos": [
+        -600,
+        40
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "links": [
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "title": "Shared positive prompt (COUPLE regions)",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "PrimitiveNode",
+      "pos": [
+        -600,
+        320
+      ],
+      "size": [
+        520,
+        200
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "links": [
+            24
+          ]
+        }
+      ],
+      "title": "negative prompt (empty)",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 7,
+      "type": "PCLazyTextEncode",
+      "pos": [
+        20,
+        700
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 4
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 24
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            10,
+            14
+          ]
+        }
+      ],
+      "title": "PC: Schedule Prompt (negative)",
+      "properties": {
+        "Node name for S&R": "PCLazyTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 9,
+      "type": "EmptyLatentImage",
+      "pos": [
+        380,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            16
+          ]
+        }
+      ],
+      "title": "image size",
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "type": "VAEDecode",
+      "pos": [
+        1660,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 5
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 6
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            7
+          ]
+        }
+      ],
+      "title": "VAE decode",
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 18,
+      "type": "SaveImage",
+      "pos": [
+        1880,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 7
+        }
+      ],
+      "outputs": [],
+      "title": "save",
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "COUPLE_Layout_Anchoring/fixed/seed%stage1_anchored.noise_seed%"
+      ]
+    },
+    {
+      "id": 30,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        760,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 8
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 9
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 10
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 11
+        },
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": 25
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": 27
+        },
+        {
+          "name": "end_at_step",
+          "type": "INT",
+          "widget": {
+            "name": "end_at_step"
+          },
+          "link": 29
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            18
+          ]
+        }
+      ],
+      "title": "stage1_anchored",
+      "properties": {
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        50960261244645,
+        "fixed",
+        30,
+        5.0,
+        "euler",
+        "simple",
+        0,
+        10,
+        "enable"
+      ]
+    },
+    {
+      "id": 33,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        1320,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 12
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 13
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 14
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 15
+        },
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "link": 26
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": 28
+        },
+        {
+          "name": "start_at_step",
+          "type": "INT",
+          "widget": {
+            "name": "start_at_step"
+          },
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            5
+          ]
+        }
+      ],
+      "title": "stage 2 (released)",
+      "properties": {
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "disable",
+        50960261244645,
+        "fixed",
+        30,
+        5.0,
+        "euler",
+        "simple",
+        10,
+        10000,
+        "disable"
+      ]
+    },
+    {
+      "id": 40,
+      "type": "CoupleLayoutAnchorV2",
+      "pos": [
+        380,
+        260
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 16
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 17
+        },
+        {
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            11
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": [
+            19
+          ]
+        }
+      ],
+      "title": "PC: COUPLE Layout Anchor (v2)",
+      "properties": {
+        "Node name for S&R": "CoupleLayoutAnchorV2"
+      },
+      "widgets_values": [
+        "2girls, simple background, white background, looking at viewer, COUPLE(0.10 0.35, 0.20 0.80, 1.00) ((girlA:1.1), red hair, green eyes, brown scarf, blue sweater), COUPLE(0.65 0.90, 0.20 0.80, 1.00) ((girlB:1.1), blue hair, brown eyes, green scarf, red sweater)",
+        16777215,
+        0.03
+      ]
+    },
+    {
+      "id": 41,
+      "type": "CoupleLayoutReleaseV2",
+      "pos": [
+        1100,
+        40
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 18
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "title": "PC: COUPLE Layout Release (v2)",
+      "properties": {
+        "Node name for S&R": "CoupleLayoutReleaseV2"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 43,
+      "type": "MaskToImage",
+      "pos": [
+        380,
+        520
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            20
+          ]
+        }
+      ],
+      "title": "layout mask (check)",
+      "properties": {
+        "Node name for S&R": "MaskToImage"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 44,
+      "type": "PreviewImage",
+      "pos": [
+        380,
+        680
+      ],
+      "size": [
+        320,
+        130
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 20
+        }
+      ],
+      "outputs": [],
+      "title": "preview: white = generated, black = anchored (outside + gutters)",
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 50,
+      "type": "PrimitiveNode",
+      "pos": [
+        -600,
+        480
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "widget": {
+            "name": "noise_seed"
+          },
+          "links": [
+            25,
+            26
+          ]
+        }
+      ],
+      "title": "Shared fixed seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        50960261244645,
+        "fixed"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "PrimitiveNode",
+      "pos": [
+        -600,
+        600
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "links": [
+            27,
+            28
+          ]
+        }
+      ],
+      "title": "steps (30)",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        30,
+        "fixed"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "PrimitiveNode",
+      "pos": [
+        -600,
+        720
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "widget": {
+            "name": "end_at_step"
+          },
+          "links": [
+            29,
+            30
+          ]
+        }
+      ],
+      "title": "anchor until step (10)",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        10,
+        "fixed"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      3,
+      1,
+      2,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      1,
+      0,
+      3,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      1,
+      1,
+      3,
+      1,
+      "CLIP"
+    ],
+    [
+      4,
+      3,
+      1,
+      7,
+      0,
+      "CLIP"
+    ],
+    [
+      5,
+      33,
+      0,
+      10,
+      0,
+      "LATENT"
+    ],
+    [
+      6,
+      1,
+      2,
+      10,
+      1,
+      "VAE"
+    ],
+    [
+      7,
+      10,
+      0,
+      18,
+      0,
+      "IMAGE"
+    ],
+    [
+      8,
+      3,
+      0,
+      30,
+      0,
+      "MODEL"
+    ],
+    [
+      9,
+      2,
+      0,
+      30,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      7,
+      0,
+      30,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      40,
+      0,
+      30,
+      3,
+      "LATENT"
+    ],
+    [
+      12,
+      3,
+      0,
+      33,
+      0,
+      "MODEL"
+    ],
+    [
+      13,
+      2,
+      0,
+      33,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      14,
+      7,
+      0,
+      33,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      15,
+      41,
+      0,
+      33,
+      3,
+      "LATENT"
+    ],
+    [
+      16,
+      9,
+      0,
+      40,
+      0,
+      "LATENT"
+    ],
+    [
+      17,
+      1,
+      2,
+      40,
+      1,
+      "VAE"
+    ],
+    [
+      18,
+      30,
+      0,
+      41,
+      0,
+      "LATENT"
+    ],
+    [
+      19,
+      40,
+      1,
+      43,
+      0,
+      "MASK"
+    ],
+    [
+      20,
+      43,
+      0,
+      44,
+      0,
+      "IMAGE"
+    ],
+    [
+      21,
+      5,
+      0,
+      3,
+      2,
+      "STRING"
+    ],
+    [
+      22,
+      5,
+      0,
+      2,
+      1,
+      "STRING"
+    ],
+    [
+      23,
+      5,
+      0,
+      40,
+      2,
+      "STRING"
+    ],
+    [
+      24,
+      6,
+      0,
+      7,
+      1,
+      "STRING"
+    ],
+    [
+      25,
+      50,
+      0,
+      30,
+      4,
+      "INT"
+    ],
+    [
+      26,
+      50,
+      0,
+      33,
+      4,
+      "INT"
+    ],
+    [
+      27,
+      51,
+      0,
+      30,
+      5,
+      "INT"
+    ],
+    [
+      28,
+      51,
+      0,
+      33,
+      5,
+      "INT"
+    ],
+    [
+      29,
+      52,
+      0,
+      30,
+      6,
+      "INT"
+    ],
+    [
+      30,
+      52,
+      0,
+      33,
+      6,
+      "INT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "W05 | C1_WAI | v1 background anchor (white outside the regions, anchored steps 0-10 of 30; regions do not touch -> no gutters)",
+      "bounding": [
+        0,
+        0,
+        2600,
+        1240
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5,
+      "offset": [
+        30,
+        50
+      ]
+    }
+  },
+  "version": 0.4
+}
