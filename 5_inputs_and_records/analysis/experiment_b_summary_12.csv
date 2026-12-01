@@ -1,0 +1,13 @@
+﻿condition,checkpoint,method,expected_persons,N,V,I,U_c,CFR_numerator,CFR_denominator,CFR_percent,attribute_success,attribute_failure,U_attr,D_attr,SAFR_numerator,SAFR_denominator,SAFR_percent
+B3_Illustrious,Illustrious v0.1,BASELINE,3,50,34,15,1,15,49,30.61,0,23,11,23,23,23,100.00
+B3_Illustrious,Illustrious v0.1,COUPLE,3,50,29,20,1,20,49,40.82,3,25,1,28,25,28,89.29
+B3_WAI,WAI v17,BASELINE,3,50,49,1,0,1,50,2.00,0,37,12,37,37,37,100.00
+B3_WAI,WAI v17,COUPLE,3,50,50,0,0,0,50,0.00,48,2,0,50,2,50,4.00
+B5_Illustrious,Illustrious v0.1,BASELINE,5,50,5,45,0,45,50,90.00,0,4,1,4,4,4,100.00
+B5_Illustrious,Illustrious v0.1,COUPLE,5,50,6,42,2,42,48,87.50,0,6,0,6,6,6,100.00
+B5_WAI,WAI v17,BASELINE,5,50,10,40,0,40,50,80.00,0,7,3,7,7,7,100.00
+B5_WAI,WAI v17,COUPLE,5,50,17,33,0,33,50,66.00,5,12,0,17,12,17,70.59
+B7_Illustrious,Illustrious v0.1,BASELINE,7,50,7,43,0,43,50,86.00,0,6,1,6,6,6,100.00
+B7_Illustrious,Illustrious v0.1,COUPLE,7,50,4,44,2,44,48,91.67,0,4,0,4,4,4,100.00
+B7_WAI,WAI v17,BASELINE,7,50,20,30,0,30,50,60.00,0,15,5,15,15,15,100.00
+B7_WAI,WAI v17,COUPLE,7,50,0,50,0,50,50,100.00,0,0,0,0,0,0,

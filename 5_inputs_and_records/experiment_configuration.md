@@ -61,7 +61,7 @@ C1 uses fixed white and anchors outside the two-region union. With its separated
 
 ## Regional-method references and supplementary tasks
 
-A references use the four checkpoints above; B references use WAI17 and ILL01; C1 and S1 use WAI17; S2 uses ILL01. These input definitions do not extend the scope of the two public item-judgment tables.
+A references use the four checkpoints above; B references use WAI17 and ILL01; C1 and S1 use WAI17; S2 uses ILL01. The two public item-judgment tables contain 1,400 GPT observations and 176 human observations for 41 pairs (82 images). The separate [Experiment B analysis index](analysis/README.md) contains derived outcomes for 600 images across twelve condition–method combinations.
 
 | Experiment | Method | Prompt ID |
 |---|---|---|
@@ -78,7 +78,7 @@ A references use the four checkpoints above; B references use WAI17 and ILL01; C
 | S2 | BASELINE | P_S2_BASELINE |
 | S2 | COUPLE | P_S2_COUPLE |
 
-C1 BASELINE is a diagnostic reference. Its prompt text is identical to S1 BASELINE and is stored once. For the Illustrious B5/B7 and WAI B7 BASELINE conditions, the thesis reports composition screening summaries; the public package does not create additional visual judgments for unassessed outputs.
+C1 BASELINE is a diagnostic reference. Its prompt text is identical to S1 BASELINE and is stored once. Experiment B has GPT image-level evaluations for all twelve condition–method combinations. Its 600-image derived analysis index supports reproduction of the counts and denominators in Table 15; item-level judgments for the 300 COUPLE images are included in the existing public GPT table, while item-level judgments for the 300 Baseline images are retained by the author.
 
 ## Complete positive prompts
 

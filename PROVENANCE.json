@@ -1,7 +1,7 @@
 {
   "format_version": "1.0",
   "package": "comfyui-layout-anchoring",
-  "file_count": 228,
+  "file_count": 233,
   "policy": "Source aliases are per-file provenance references, not evaluation-batch identifiers. Private filesystem locations and old-public ID crosswalks are retained separately.",
   "original_records_unchanged": true,
   "files": [
@@ -2134,9 +2134,72 @@
     {
       "path": "5_inputs_and_records/README.md",
       "category": "new",
+      "sources": [
+        {
+          "alias": "previous_public_inputs_readme",
+          "sha256": "16d4297549c9fdf6e017cc90cbc073befa616e8cde1c786623cdff4dccd029d2"
+        }
+      ],
+      "published_sha256": "a4e98e9694bdef350021d88db9b601f1b287bf810b1e86b86c584e009c4274b5",
+      "change": "Update public material scope and the separate Experiment B descriptive reproduction entry. Existing prompts, generation settings and categorical judgments are unchanged."
+    },
+    {
+      "path": "5_inputs_and_records/analysis/README.md",
+      "category": "new",
       "sources": [],
-      "published_sha256": "16d4297549c9fdf6e017cc90cbc073befa616e8cde1c786623cdff4dccd029d2",
-      "change": "New public documentation or packaging metadata."
+      "published_sha256": "c9873dc6785958f3b98e8dba1e22e96694a4ea657cbc941c9730d9faf441fa28",
+      "change": "Document derived Experiment B fields, denominator rules and reproduction scope."
+    },
+    {
+      "path": "5_inputs_and_records/analysis/experiment_b_index_600.csv",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "confirmed_experiment_b_index",
+          "sha256": "7cef7ab6f28e5417a58a1ac090a960f930e805999e6655fb3436286de57e587f"
+        }
+      ],
+      "published_sha256": "49fef598a7f17e87058502155d59bd167bcdba7c14f0f8e96edf8106acc54c73",
+      "change": "Derived Experiment B analysis index from confirmed image-level judgments; public IDs and approved fields only."
+    },
+    {
+      "path": "5_inputs_and_records/analysis/experiment_b_summary_12.csv",
+      "category": "extracted",
+      "sources": [
+        {
+          "alias": "confirmed_experiment_b_summary",
+          "sha256": "2730786a454808a4bf749051f758c745b6da490916f43f82a63c7a46e56d0705"
+        }
+      ],
+      "published_sha256": "991d2e207bf06003c8f803321399d7b7d4ddbc88f0a973b76b3c8bf546f21c68",
+      "change": "Twelve reference summaries from confirmed Experiment B outcomes; no new significance comparisons."
+    },
+    {
+      "path": "5_inputs_and_records/analysis/reproduce_experiment_b.py",
+      "category": "new",
+      "sources": [],
+      "published_sha256": "1e1e55ae75c1540f64cd45b0cda26822e4c6936c68c5bde8d24e0bce09d127ea",
+      "change": "Reproduce and verify Experiment B descriptive counts and denominators from public derived outcomes."
+    },
+    {
+      "path": "5_inputs_and_records/analysis/validation_report.json",
+      "category": "new",
+      "sources": [
+        {
+          "alias": "public_experiment_b_index",
+          "sha256": "49fef598a7f17e87058502155d59bd167bcdba7c14f0f8e96edf8106acc54c73"
+        },
+        {
+          "alias": "public_experiment_b_summary",
+          "sha256": "991d2e207bf06003c8f803321399d7b7d4ddbc88f0a973b76b3c8bf546f21c68"
+        },
+        {
+          "alias": "public_experiment_b_program",
+          "sha256": "1e1e55ae75c1540f64cd45b0cda26822e4c6936c68c5bde8d24e0bce09d127ea"
+        }
+      ],
+      "published_sha256": "9691b05d70c4e75fb2648e71553480bc11a95fd15e537fef17aa68d6048af96b",
+      "change": "Deterministic validation of the Experiment B index, shared records, seeds and descriptive summaries."
     },
     {
       "path": "5_inputs_and_records/experiment_configuration.md",
@@ -2201,10 +2264,14 @@
         {
           "alias": "artifact_145",
           "sha256": "19f620b073f6ab72b4cab13f688f5098272e3369fd51cdd3ac05028c56dc6bf5"
+        },
+        {
+          "alias": "previous_public_experiment_configuration",
+          "sha256": "b3d7caf6e24320fc05731aa3c67d8198fa0b43f1c7b7e5471a1ed1505c279323"
         }
       ],
-      "published_sha256": "b3d7caf6e24320fc05731aa3c67d8198fa0b43f1c7b7e5471a1ed1505c279323",
-      "change": "Deduplicate complete source prompt text and consolidate experiment settings; text hashes independently matched."
+      "published_sha256": "d35a70fe18183cbe428eafecb67ea25bdf34ad12258e0f923ca7cf9cf4348d4b",
+      "change": "Update public material scope and the separate Experiment B descriptive reproduction entry. Existing prompts, generation settings and categorical judgments are unchanged."
     },
     {
       "path": "5_inputs_and_records/judgments/GPT_FIELDS.md",
@@ -2893,29 +2960,39 @@
       "category": "new",
       "sources": [],
       "published_sha256": null,
-      "change": "New public documentation or packaging metadata.",
+      "change": "Register the public file scope and content integrity.",
       "hash_note": "Recorded by the root hash list or excluded to avoid self-reference."
     },
     {
       "path": "README.md",
       "category": "new",
-      "sources": [],
-      "published_sha256": "676d5b0f91db840ea49e707563641bb8a90dbb96912ef0f978705ab94473aed2",
-      "change": "New public documentation or packaging metadata."
+      "sources": [
+        {
+          "alias": "previous_public_readme_en",
+          "sha256": "676d5b0f91db840ea49e707563641bb8a90dbb96912ef0f978705ab94473aed2"
+        }
+      ],
+      "published_sha256": "61299851859eaf28e858be7d193457ff69a3a55efa46c8a36cd5d4bd787e2193",
+      "change": "Update public material scope and the separate Experiment B descriptive reproduction entry. Existing prompts, generation settings and categorical judgments are unchanged."
     },
     {
       "path": "README_zh-CN.md",
       "category": "new",
-      "sources": [],
-      "published_sha256": "a7f327cdc76886aa2ede061f89afcd0b4b00dd0386063714f5aae22f5da73b7f",
-      "change": "New public documentation or packaging metadata."
+      "sources": [
+        {
+          "alias": "previous_public_readme_zh",
+          "sha256": "a7f327cdc76886aa2ede061f89afcd0b4b00dd0386063714f5aae22f5da73b7f"
+        }
+      ],
+      "published_sha256": "b5c7ae9b7744003d93a0ad4b1e8948be4af7b92d683794fdf1eb820ef717fa2b",
+      "change": "Update public material scope and the separate Experiment B descriptive reproduction entry. Existing prompts, generation settings and categorical judgments are unchanged."
     },
     {
       "path": "SHA256SUMS.txt",
       "category": "new",
       "sources": [],
       "published_sha256": null,
-      "change": "New public documentation or packaging metadata.",
+      "change": "Register the public file scope and content integrity.",
       "hash_note": "Recorded by the root hash list or excluded to avoid self-reference."
     },
     {

@@ -16,6 +16,10 @@ GPT逐项表有1400条观察；人工逐项表有176条观察，对应41对、82
 
 公开图像编号采用IMG_实验_检查点_方法_Snnn。S001—S050与真实随机种子的对应不变。同一图像的GPT与人工观察共用同一图像编号；问卷任务编号保留匿名显示用途。详细范围和字段见5_inputs_and_records/judgments下两份说明。
 
+[实验B派生分析索引](5_inputs_and_records/analysis/README.md)包含十二个条件—方法组合共600张图像的派生结果，每组50张，包括300张COUPLE和300张Baseline。其中300张COUPLE复用已有1400条GPT逐项表中的图像编号；300张Baseline在索引中公开派生结果，其逐项判定由作者保存。原`6_statistics/`文件涉及2050个逻辑图像编号，与新索引取并集后共有2350个独立编号。
+
+公开人工范围仍为41对、82张图像，不覆盖论文中的全部人工分析。公开子集之外的人工记录及固定实验B人工样本的一致性计算明细由作者保存。
+
 从仓库根运行：
 
 ~~~text
@@ -23,6 +27,16 @@ python 6_statistics/scripts/reproduce_statistics.py
 ~~~
 
 程序复算4、8、2、32项比较族及全50张描述量，并核对参考结果。数据保留失败、未定及不利结果。完整统计规则见6_statistics/README_zh-CN.md。
+
+实验B表15的描述量从仓库根单独运行：
+
+~~~text
+python 5_inputs_and_records/analysis/reproduce_experiment_b.py
+~~~
+
+该程序从600张派生索引复算表15的计数、分母和描述比例，并核对十二组汇总；不重新判断图像或进行显著性检验。构图无效、未定及不利结果均予保留。字段、资格规则和计数口径见[analysis说明](5_inputs_and_records/analysis/README.md)。
+
+公开编号和数据文件不包含执行日期与评价批次字段。原始执行记录与来源映射由作者保存。
 
 ## 其他材料
 
